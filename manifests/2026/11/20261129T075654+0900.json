@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261129T075654+0900",
+  "scheduled_at": "2026-11-29T08:00:00+09:00",
+  "cutoff_at": "2026-11-29T08:00:00+09:00",
+  "started_at": "2026-11-29T07:56:54+09:00",
+  "collection_completed_at": "2026-11-29T08:00:03+09:00",
+  "search_window": {
+    "start": "2026-11-28T08:00:00+09:00",
+    "end": "2026-11-29T08:00:00+09:00",
+    "timezone": "Asia/Seoul"
+  },
+  "supplement_windows": [
+    {
+      "type": "7d_and_ongoing_notice",
+      "start": "2026-11-22T08:00:00+09:00",
+      "end": "2026-11-29T08:00:00+09:00",
+      "reason": "직접 신규자료가 부족해 타 대학 교육과정과 마감 임박 공고를 보완"
+    }
+  ],
+  "search_status": "completed",
+  "queries": [
+    "[직접·정책] 교육부·KIAT 첨단산업 인재양성 부트캠프 AI 2026-11-28",
+    "[직접·지역] 국립한국교통대학교 AI 부트캠프 2026-11-28",
+    "[직접 결과] AI Bootcamp Innovation Challenger 2026 수상 결과",
+    "[지역] 충북 충주 AI 인재양성 제조AX 로봇 모빌리티",
+    "[전국 정책] AI 인재양성 RISE 대학 기업 공동교육 현장실습",
+    "[대학 공식] 대학 AI 산학협력 인턴십 공동프로젝트",
+    "[전국 산업] 제조AX AI 인력양성 로봇 모빌리티",
+    "[대학 교차] site:ac.kr AI 부트캠프 공고 2026-11-28",
+    "[공식 교차] korea.kr·bizinfo.go.kr·moel.go.kr·kiat.or.kr AI 인재양성",
+    "[채용] official careers Korea AI robotics autonomous systems internship November 28 2026",
+    "[채용] NAVER Careers·Hyundai Careers·나라일터 AI 로봇 자율주행",
+    "[해외 OECD] artificial intelligence skills workforce training November 28 2026",
+    "[해외 EU] AI skills academy workforce university industry November 28 2026",
+    "[해외 대학] AI industry partnership internship workforce training November 28 2026",
+    "[해외 채용] official AI robotics autonomous mobility internship November 28 2026",
+    "[기준시각 경계] 첨단산업 부트캠프·AI 인재양성·제조AI·로봇·영문 AI skills 2026-11-29",
+    "[대학 날짜 교차] site:ac.kr 2026.11.28 AI 부트캠프·인턴십·로봇 AI·제조 AI"
+  ],
+  "checked_official_sites": [
+    "대상 ChatGPT Page 및 Agent Instructions(별도 instruction 블록 없음)",
+    "GitHub Nawii06/boot_news 공개 저장소·기본 브랜치 main·월별 색인·직전 report·manifest·기존 이슈",
+    "교육부·한국산업기술진흥원·정책브리핑·고용노동부 공식자료",
+    "AI Bootcamp Innovation Challenger 2026 공식 페이지",
+    "국립한국교통대학교·충청북도·충주시 공식자료",
+    "전주대학교 첨단산업인재양성 부트캠프사업단 공식 교육과정",
+    "부산대학교 AI융합교육원 공식 공지",
+    "AUMOVIO Korea·NAVER Careers 공식 채용페이지",
+    "OECD·European Commission 공식자료",
+    "MIT Career Advising & Professional Development 공식 인턴십 페이지"
+  ],
+  "verification_failures": [
+    {
+      "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000160530279",
+      "reason": "공식 원문 open 차단으로 게시일·근무지·지원자격·마감 상태를 완전 검증하지 못해 제외"
+    },
+    {
+      "url": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Intern--World-Models-and-Synthetic-Data-for-Autonomous-Driving---Summer-2027_JR2026839-1",
+      "reason": "공식 페이지 본문이 비어 게시일·마감 상태를 확정하지 못해 제외"
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://capd.mit.edu/jobs/misti-mit-korea-program-robotics-software-engineering-mechanical-design-internships-at-bear-robotics-seoul-south-korea/",
+      "reason": "MIT 학생 대상·9월 모집 개시로 이번 회차 신규가 아님"
+    },
+    {
+      "url": "https://capd.mit.edu/jobs/misti-mit-korea-program-robotics-ai-autonomous-systems-internships-at-hd-hyundai-seongnam-south-korea/",
+      "reason": "MIT 석·박사 대상·10월 모집 개시 기존 공고"
+    },
+    {
+      "url": "https://www.oecd.org/en/publications/skills-in-the-ai-age_972bd15e-en/full-report/component-4.html",
+      "reason": "2026년 7월 기존 정책 참고자료"
+    },
+    {
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-talent-skills-and-literacy",
+      "reason": "기존 EU 정책 참고자료로 24시간 신규 변경 없음"
+    },
+    {
+      "url": "https://biz.korea.ac.kr/cdc/student/lecture_view.html?cate=&key=&keyfield=&no=4006&page=1",
+      "reason": "9월 공개 민간 프로그램이며 정부 첨단산업 부트캠프와 무관"
+    }
+  ],
+  "previous_success_run_id": "20261128T080131+0900",
+  "coverage_gaps": [
+    "교육부·KIAT 신규 사업공고·운영지침 변경 미확인(절대적 부재 의미 아님)",
+    "충북·충주 공식자료에서 기준시각 이전 적격 신규 지역정책 미채택",
+    "기업·공공기관 채용 검색은 전체 시장을 포괄하지 않음",
+    "해외 검색에서 24시간 신규와 국내 적용조건을 함께 검증한 적격 항목 없음",
+    "11월 29일 당일 게시자료는 공개시각 미확인 시 기준시각 이전 신규로 확정하지 않음"
+  ],
+  "search_coverage": {
+    "direct_local": {
+      "queries": 5,
+      "candidates_reviewed": 9,
+      "adopted": 0,
+      "updated": 0,
+      "unchanged": 1
+    },
+    "national_policy_university": {
+      "queries": 7,
+      "candidates_reviewed": 16,
+      "adopted": 1,
+      "updated": 0,
+      "unchanged": 1
+    },
+    "enterprise_industry": {
+      "queries": 4,
+      "candidates_reviewed": 9,
+      "adopted": 0,
+      "updated": 0,
+      "unchanged": 0
+    },
+    "official_jobs": {
+      "queries": 4,
+      "candidates_reviewed": 10,
+      "adopted": 0,
+      "updated": 0,
+      "unchanged": 1
+    },
+    "international": {
+      "queries": 4,
+      "candidates_reviewed": 10,
+      "adopted": 0,
+      "updated": 0,
+      "unchanged": 0
+    }
+  },
+  "issue_ids": {
+    "NEWS-20261129-001": "new",
+    "NEWS-20261128-001": "unchanged",
+    "NEWS-20261128-002": "unchanged"
+  },
+  "counts": {
+    "new": 1,
+    "collected_new": 1,
+    "event_new": 0,
+    "published_new_24h": 0,
+    "updated": 0,
+    "unchanged": 2,
+    "correction": 0,
+    "duplicate_review": 0,
+    "unprocessed": 0
+  },
+  "report_path": "reports/2026/11/2026-11-29.md",
+  "changed_paths": [
+    "reports/2026/11/2026-11-29.md",
+    "records/2026/NEWS-20261129-001.json",
+    "indexes/2026-11.md",
+    "manifests/2026/11/20261129T075654+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

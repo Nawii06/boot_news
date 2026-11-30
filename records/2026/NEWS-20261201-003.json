@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261201-003",
+  "title": "EU 공동고용보고서안, AI 활용 확산과 직무교육 격차 제시",
+  "category": "technology_curriculum",
+  "priority": "B",
+  "priority_reason": "해외 공식 정책자료로서 AI 활용, 역량격차, 고용주 주도 학습 및 모듈형 교육의 근거를 제공하나 한국 기업 수요로 직접 일반화할 수 없어 비교자료로 분류한다.",
+  "first_seen_at": "2026-12-01T08:01:19+09:00",
+  "last_verified_at": "2026-12-01T08:06:00+09:00",
+  "published_date": "2026-11-24",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "supplement_7d",
+  "change_status": "new",
+  "organizations": [
+    "European Commission",
+    "Council of the European Union",
+    "Cedefop"
+  ],
+  "regions": [
+    "유럽연합"
+  ],
+  "sectors": [
+    "AI 인력양성",
+    "재직자교육",
+    "고용정책"
+  ],
+  "keywords": [
+    "AI skills",
+    "직무교육",
+    "고용주 주도 학습",
+    "모듈형 교육",
+    "SME"
+  ],
+  "program_year": 2027,
+  "notice_number": "COM(2026) 958 final",
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F-001",
+      "text": "유럽위원회의 2027년 공동고용보고서안은 2024년 11개 회원국 Cedefop 조사에서 응답자의 42%가 AI 활용을 위한 역량 부족을 보고했고 15%만 AI 교육에 참여했다고 제시했다.",
+      "source_urls": [
+        "https://reforms-investments.ec.europa.eu/document/download/a9e7dae8-c45a-41b5-9502-16132f6f269e_en?filename=COM_2026_958_1_EN_ACT_part1_v3.pdf"
+      ],
+      "evidence_locator": "PDF 본문 AI 활용·훈련 격차 단락",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F-002",
+      "text": "보고서안은 2026년 18개 회원국 조사에서 응답자의 54%가 AI를 사용하고, 약 4명 중 1명이 업무에서 사용하며, 업무 사용자의 91%가 더 빠르게 일한다고 답했다고 제시했다.",
+      "source_urls": [
+        "https://reforms-investments.ec.europa.eu/document/download/a9e7dae8-c45a-41b5-9502-16132f6f269e_en?filename=COM_2026_958_1_EN_ACT_part1_v3.pdf"
+      ],
+      "evidence_locator": "PDF 본문 AI 사용·생산성 단락",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F-003",
+      "text": "성인학습은 고용주가 65.6%를 시작하고 비용의 대부분도 고용주가 부담했으며, 업무량·시간 부족과 중소기업의 제한된 역량이 참여 장벽으로 제시됐다.",
+      "source_urls": [
+        "https://reforms-investments.ec.europa.eu/document/download/a9e7dae8-c45a-41b5-9502-16132f6f269e_en?filename=COM_2026_958_1_EN_ACT_part1_v3.pdf"
+      ],
+      "evidence_locator": "PDF 본문 adult learning 참여·장벽 단락",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F-004",
+      "text": "룩셈부르크 Skillsbridges는 전문가 대상 40~240시간 AI 교육을 제공하고, 루마니아 HRIA 컨소시엄은 7개 대학과 8개 중소기업이 참여하는 사례로 소개됐다.",
+      "source_urls": [
+        "https://reforms-investments.ec.europa.eu/document/download/a9e7dae8-c45a-41b5-9502-16132f6f269e_en?filename=COM_2026_958_1_EN_ACT_part1_v3.pdf"
+      ],
+      "evidence_locator": "PDF 본문 회원국 프로그램 사례",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Proposal for a Joint Employment Report from the Commission and the Council",
+      "publisher": "European Commission",
+      "source_type": "official",
+      "url": "https://reforms-investments.ec.europa.eu/document/download/a9e7dae8-c45a-41b5-9502-16132f6f269e_en?filename=COM_2026_958_1_EN_ACT_part1_v3.pdf",
+      "normalized_url": "https://reforms-investments.ec.europa.eu/document/download/a9e7dae8-c45a-41b5-9502-16132f6f269e_en?filename=COM_2026_958_1_EN_ACT_part1_v3.pdf",
+      "published_date": "2026-11-24",
+      "accessed_at": "2026-12-01T08:06:00+09:00",
+      "verification_scope": "AI 사용률·역량격차·훈련참여, 고용주 주도 학습, 참여장벽, 회원국 사례 확인",
+      "evidence_locator": "COM(2026) 958 final, AI skills and adult learning sections"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": null,
+    "deadline": null,
+    "application_url": null,
+    "current_status": "policy_proposal_published",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "기업 수요를 반영한 모듈형 AI 교육과 재직자교육 설계 시 조사문항과 운영조건을 검토하는 해외 비교 근거가 된다.",
+    "interpretations": [
+      "수치는 EU 회원국 조사이므로 국내 기업·학생 수요나 사업단 성과목표로 직접 사용할 수 없다.",
+      "교육 참여 장벽을 낮추려면 시간·업무량·중소기업의 교육 운영역량을 함께 고려해야 한다."
+    ],
+    "proposed_action": "지역기업을 대상으로 AI 활용직무, 역량격차, 교육 가능시간, 기업의 문제·데이터 제공 의향을 함께 묻는 수요조사와 단기·중기 모듈형 교육과정의 적용 가능성을 검토한다.",
+    "prerequisites": [
+      "국내·지역 표본 설계",
+      "기업 응답과 실제 채용·프로젝트 수요의 교차검증",
+      "교원·강사와 실습환경 확보",
+      "개인정보·기업기밀 보호"
+    ],
+    "limitations": [
+      "EU 정책제안과 조사결과로 국내 제도·예산에 직접 적용할 수 없다.",
+      "보고서가 인용한 조사마다 연도와 회원국 범위가 다르다."
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "재직자교육",
+      "기업수요조사",
+      "성과관리"
+    ],
+    "transferable_mechanism": "기업이 직무 기반 학습을 시작·지원하고 대학·기업 컨소시엄이 모듈형 교육을 제공하는 구조",
+    "evidence_fact_ids": [
+      "F-001",
+      "F-003",
+      "F-004"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "기업 수요조사",
+      "모듈형 콘텐츠",
+      "현장 과제·데이터",
+      "강사와 실습 인프라"
+    ],
+    "eligibility_checks": [
+      "부트캠프 사업비의 재직자교육·기업교육 인정범위",
+      "학점·비교과 운영기준"
+    ],
+    "evidence_gaps": [
+      "국내 지역기업의 실제 수요",
+      "국내 교육비용·참여시간",
+      "교육 이수 후 성과"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-01.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-01T08:06:00+09:00",
+      "run_id": "20261201T080119+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 등록",
+      "reason": "직접 관련 자료 부족에 따른 7일 보완기간에서 처음 수집한 해외 공식 정책근거",
+      "source_urls": [
+        "https://reforms-investments.ec.europa.eu/document/download/a9e7dae8-c45a-41b5-9502-16132f6f269e_en?filename=COM_2026_958_1_EN_ACT_part1_v3.pdf"
+      ]
+    }
+  ]
+}

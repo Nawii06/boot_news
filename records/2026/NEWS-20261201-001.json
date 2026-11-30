@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261201-001",
+  "title": "국토교통부, AI·스마트시티 혁신인재육성사업 수행대학 4곳 선정",
+  "category": "policy_region",
+  "priority": "B",
+  "priority_reason": "부트캠프 직접 공고는 아니지만 기업·지자체 현안 기반 프로젝트, 현장실습·인턴십을 결합한 대학 인재양성 구조가 교육·산학협력 설계에 참고된다.",
+  "first_seen_at": "2026-12-01T08:01:19+09:00",
+  "last_verified_at": "2026-12-01T08:06:00+09:00",
+  "published_date": "2026-11-30",
+  "modified_date": null,
+  "event_date": "2026-11-30",
+  "effective_date": null,
+  "freshness": "new_24h",
+  "change_status": "new",
+  "organizations": [
+    "국토교통부",
+    "서울시립대학교",
+    "부산대학교",
+    "성균관대학교",
+    "한국과학기술원"
+  ],
+  "regions": [
+    "전국"
+  ],
+  "sectors": [
+    "스마트시티",
+    "인공지능",
+    "도시·모빌리티"
+  ],
+  "keywords": [
+    "AI",
+    "스마트시티",
+    "산학협력",
+    "프로젝트 기반 교육",
+    "현장실습",
+    "인턴십"
+  ],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "mixed",
+  "verified_facts": [
+    {
+      "fact_id": "F-001",
+      "text": "국토교통부는 AI·스마트시티 혁신인재육성사업 수행대학으로 서울시립대학교, 부산대학교, 성균관대학교, 한국과학기술원 등 4곳을 선정했다.",
+      "source_urls": [
+        "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092662",
+        "https://zdnet.co.kr/view/?no=20261130111849"
+      ],
+      "evidence_locator": "국토교통부 보도자료 제목·등록일 및 지디넷코리아 본문 선정 결과",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F-002",
+      "text": "사업 기간은 2026년부터 2028년까지 3년이며, AI·스마트시티 특화 교과 개발, 국내외 인턴십, 산학협력, 프로젝트 기반 교육과 현장실습을 추진할 계획이다.",
+      "source_urls": [
+        "https://zdnet.co.kr/view/?no=20261130111849"
+      ],
+      "evidence_locator": "본문 사업기간 및 교육·산학협력 계획 단락",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F-003",
+      "text": "기업·지자체가 실제 도시문제를 제시하고 학생이 해결방안을 도출하는 프로젝트형 교육을 운영할 계획이다.",
+      "source_urls": [
+        "https://zdnet.co.kr/view/?no=20261130111849"
+      ],
+      "evidence_locator": "본문 기업·지자체 현안 제시와 프로젝트 교육 단락",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F-004",
+      "text": "12개 대학이 신청했고 서면·발표·현장평가를 거쳐 4개 대학이 선정됐다.",
+      "source_urls": [
+        "https://zdnet.co.kr/view/?no=20261130111849"
+      ],
+      "evidence_locator": "본문 신청·평가·선정 단락",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI·스마트시티 혁신인재 육성할 4개 대학 선정",
+      "publisher": "국토교통부",
+      "source_type": "official",
+      "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092662",
+      "normalized_url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092662",
+      "published_date": "2026-11-30",
+      "accessed_at": "2026-12-01T08:06:00+09:00",
+      "verification_scope": "공식 제목·등록일·선정기관 확인. 본문 직접 열람은 리디렉션 오류로 실패.",
+      "evidence_locator": "국토교통부 뉴스 검색결과·보도자료 메타데이터"
+    },
+    {
+      "title": "국토부, AI·스마트시티 혁신인재 육성 4개 대학 선정",
+      "publisher": "지디넷코리아",
+      "source_type": "media",
+      "url": "https://zdnet.co.kr/view/?no=20261130111849",
+      "normalized_url": "https://zdnet.co.kr/view/?no=20261130111849",
+      "published_date": "2026-11-30",
+      "accessed_at": "2026-12-01T08:06:00+09:00",
+      "verification_scope": "선정대학, 신청대학 수, 사업기간, 교육·산학협력 방식 확인",
+      "evidence_locator": "기사 본문"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": "선정된 4개 대학의 AI·스마트시티 특화 교육, 인턴십, 산학협력 운영 지원 계획",
+    "deadline": null,
+    "application_url": null,
+    "current_status": "selection_completed",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "기업·지자체 현안→프로젝트 교육→현장실습·인턴십으로 이어지는 구조가 사업단 산학프로젝트 설계에 참고된다.",
+    "interpretations": [
+      "스마트시티 사업은 첨단산업 인재양성 부트캠프와 별도 사업이므로 지원자격·사업비·성과지표를 그대로 적용할 수 없다.",
+      "실제 도시문제와 데이터 제공 주체를 교육과정에 연결하는 구조가 핵심 비교 요소다."
+    ],
+    "proposed_action": "충북·충주의 교통·모빌리티·도시운영 현안 중 교육용 데이터와 기업·지자체 멘토를 함께 확보할 수 있는 과제를 예비 목록화하는 방안을 검토한다.",
+    "prerequisites": [
+      "사업 지침상 산학프로젝트 인정범위 확인",
+      "지자체·기업의 데이터 제공 및 보안 조건 확인",
+      "교원·멘토·현장실습 예산과 학사일정 확인"
+    ],
+    "limitations": [
+      "선정대학 운영성과는 아직 확인되지 않았고 계획 단계다.",
+      "국립한국교통대학교의 본 사업 참여자격은 확인되지 않았다."
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "산학프로젝트",
+      "현장실습인턴십",
+      "성과관리"
+    ],
+    "transferable_mechanism": "지역 현안 제안기관이 과제를 제공하고 대학이 교과·프로젝트·현장실습으로 단계화하는 구조",
+    "evidence_fact_ids": [
+      "F-002",
+      "F-003"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "현안·데이터 제공기관",
+      "기업·지자체 멘토",
+      "프로젝트 평가기준",
+      "현장실습 운영예산"
+    ],
+    "eligibility_checks": [
+      "첨단산업 인재양성 부트캠프 지침상 인정 가능 범위",
+      "학점·현장실습 규정"
+    ],
+    "evidence_gaps": [
+      "선정대학별 예산",
+      "학생 선발·지원 조건",
+      "성과지표와 세부 운영일정"
+    ],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-01.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-01T08:06:00+09:00",
+      "run_id": "20261201T080119+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 등록",
+      "reason": "기본 검색기간 내 공개된 신규 정책·선정 이슈를 공식 메타데이터와 동일 사건 보도로 교차 확인",
+      "source_urls": [
+        "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092662",
+        "https://zdnet.co.kr/view/?no=20261130111849"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261201-002",
+  "title": "제주대학교 앵커사업단·한국항공대학교 앵커사업단, 초광역 인재양성 업무협약",
+  "category": "policy_region",
+  "priority": "B",
+  "priority_reason": "7일 보완수집 자료로, 항공·모빌리티 분야에서 권역 간 교육·연구·실증 인프라를 공유하는 구조가 산학협력 프로그램 설계에 참고된다.",
+  "first_seen_at": "2026-12-01T08:01:19+09:00",
+  "last_verified_at": "2026-12-01T08:06:00+09:00",
+  "published_date": "2026-11-26",
+  "modified_date": null,
+  "event_date": "2026-11-25",
+  "effective_date": null,
+  "freshness": "supplement_7d",
+  "change_status": "new",
+  "organizations": [
+    "제주대학교 RISE사업단",
+    "한국항공대학교 RISE사업단",
+    "제주특별자치도",
+    "제주RISE센터"
+  ],
+  "regions": [
+    "제주",
+    "경기"
+  ],
+  "sectors": [
+    "항공",
+    "모빌리티",
+    "RISE",
+    "산학연협력"
+  ],
+  "keywords": [
+    "초광역",
+    "앵커사업",
+    "공동교육",
+    "실증 인프라",
+    "현장실무교육",
+    "런케이션"
+  ],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F-001",
+      "text": "제주대학교 앵커사업단과 한국항공대학교 앵커사업단은 2026년 11월 25일 지역 성장산업 인재양성과 제주·경기 간 초광역 교육·연구 협력을 위한 업무협약을 체결했다.",
+      "source_urls": [
+        "https://jejunu.jejurise.kr/news/news.htm?act=view&seq=3150",
+        "https://kaunews.kau.ac.kr/pages/press.php?code=s1301&mode=read&page=&searchkey=&searchvalue=&selenddate=&selstrdate=&seq=4111"
+      ],
+      "evidence_locator": "제주대학교 RISE사업단 본문 및 한국항공대학교 보도자료",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F-002",
+      "text": "협력 분야에는 기업·연구기관 연계 교육과정 및 공동연구, 실증 인프라 활용 현장·실무교육, 초광역 산학연 네트워크 구축, 시설·장비·데이터·전문가 공동 활용, 런케이션 프로그램이 포함됐다.",
+      "source_urls": [
+        "https://jejunu.jejurise.kr/news/news.htm?act=view&seq=3150"
+      ],
+      "evidence_locator": "본문 협력 분야 열거 단락",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F-003",
+      "text": "한국항공대학교는 서귀포시 정석비행장을 활용한 공동 인재양성·연구와 현장실습 확대 계획을 밝혔다.",
+      "source_urls": [
+        "https://kaunews.kau.ac.kr/pages/press.php?code=s1301&mode=read&page=&searchkey=&searchvalue=&selenddate=&selstrdate=&seq=4111"
+      ],
+      "evidence_locator": "보도자료 본문 협력 계획",
+      "claim_type": "announced_plan"
+    }
+  ],
+  "sources": [
+    {
+      "title": "제주대-한국항공대, 지역 성장산업 인재양성 및 초광역 협력 MOU 체결",
+      "publisher": "제주대학교 RISE사업단",
+      "source_type": "official",
+      "url": "https://jejunu.jejurise.kr/news/news.htm?act=view&seq=3150",
+      "normalized_url": "https://jejunu.jejurise.kr/news/news.htm?act=view&seq=3150",
+      "published_date": "2026-11-26",
+      "accessed_at": "2026-12-01T08:06:00+09:00",
+      "verification_scope": "협약일, 목적, 협력 분야, 지원체계 확인",
+      "evidence_locator": "공지 본문"
+    },
+    {
+      "title": "한국항공대학교-제주대학교, 초광역 인재양성 및 공동 연구 협력",
+      "publisher": "한국항공대학교",
+      "source_type": "official",
+      "url": "https://kaunews.kau.ac.kr/pages/press.php?code=s1301&mode=read&page=&searchkey=&searchvalue=&selenddate=&selstrdate=&seq=4111",
+      "normalized_url": "https://kaunews.kau.ac.kr/pages/press.php?code=s1301&mode=read&page=&searchkey=&searchvalue=&selenddate=&selstrdate=&seq=4111",
+      "published_date": "2026-11-26",
+      "accessed_at": "2026-12-01T08:06:00+09:00",
+      "verification_scope": "협약 당사자와 정석비행장 활용·현장실습 확대 계획 교차 확인",
+      "evidence_locator": "보도자료 본문"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": null,
+    "deadline": null,
+    "application_url": null,
+    "current_status": "mou_announced",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "항공·모빌리티 분야에서 서로 다른 권역의 시설·장비·데이터·전문가를 공동 활용하는 구조는 사업단의 외부 실습·공동프로젝트 설계에 비교 근거가 된다.",
+    "interpretations": [
+      "협약은 협력 계획이며 학생 참여 규모·성과·비용 분담이 확정된 운영성과는 아니다.",
+      "제주·경기 RISE 구조를 충북 또는 부트캠프에 적용하려면 별도 재원·협약·학사 규정 검토가 필요하다."
+    ],
+    "proposed_action": "항공·철도·모빌리티 실증시설을 보유한 타 기관과 공동 모듈을 설계할 수 있는지 기초 타당성 검토를 실시한다.",
+    "prerequisites": [
+      "상호 학점 인정 또는 비교과 인정 기준",
+      "시설 안전·보험·보안 규정",
+      "이동·숙박·장비사용 비용",
+      "데이터와 지식재산권 처리"
+    ],
+    "limitations": [
+      "공개자료에서 학생 선발, 운영 횟수, 예산, 성과지표는 확인되지 않았다.",
+      "국립한국교통대학교와의 협력 가능성은 별도 확인이 필요하다."
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "신규사업기획",
+      "교육과정",
+      "산학프로젝트",
+      "현장실습인턴십"
+    ],
+    "transferable_mechanism": "권역별 대학·기업·연구기관이 보유한 실증시설·장비·데이터·전문가를 공동교육과 현장실무에 연결하는 초광역 구조",
+    "evidence_fact_ids": [
+      "F-002",
+      "F-003"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "기관 간 협약",
+      "시설·장비 사용계획",
+      "안전·보험 체계",
+      "학생 이동비와 운영인력"
+    ],
+    "eligibility_checks": [
+      "RISE·부트캠프 재원 간 중복지원 여부",
+      "학점 및 비교과 인정 규정"
+    ],
+    "evidence_gaps": [
+      "세부 교육과정",
+      "참여학생 규모",
+      "비용 분담",
+      "실제 성과"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-01.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-01T08:06:00+09:00",
+      "run_id": "20261201T080119+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 등록",
+      "reason": "직접 관련 자료 부족에 따른 7일 보완기간에서 처음 수집한 공식 초광역 협력사례",
+      "source_urls": [
+        "https://jejunu.jejurise.kr/news/news.htm?act=view&seq=3150",
+        "https://kaunews.kau.ac.kr/pages/press.php?code=s1301&mode=read&page=&searchkey=&searchvalue=&selenddate=&selstrdate=&seq=4111"
+      ]
+    }
+  ]
+}

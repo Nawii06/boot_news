@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261201T080119+0900",
+  "scheduled_at": "2026-12-01T08:00:00+09:00",
+  "cutoff_at": "2026-12-01T08:00:00+09:00",
+  "started_at": "2026-12-01T08:01:19+09:00",
+  "collection_completed_at": "2026-12-01T08:06:00+09:00",
+  "search_window": {
+    "start": "2026-11-30T08:00:00+09:00",
+    "end": "2026-12-01T08:00:00+09:00",
+    "timezone": "Asia/Seoul"
+  },
+  "supplement_windows": [
+    {
+      "start": "2026-11-24T08:00:00+09:00",
+      "end": "2026-12-01T08:00:00+09:00",
+      "type": "supplement_7d",
+      "reason": "직접·지역 분야 적격 자료 부족 및 전국·해외·채용 편중 방지. 보완기간 첫 수집은 사건 신규와 구분."
+    }
+  ],
+  "search_status": "completed_with_gaps",
+  "queries": [
+    {
+      "group": "direct_local",
+      "query": "국립한국교통대학교 부트캠프 AI / 한국교통대 인공지능 부트캠프 / 충북 충주 AI 인재양성 산학협력",
+      "status": "completed",
+      "result": "적격 신규 직접 이슈 없음"
+    },
+    {
+      "group": "national_policy",
+      "query": "첨단산업 인재양성 부트캠프 교육부 / AI 부트캠프 공고 운영 선정 / AI 인재양성 대학 산학협력",
+      "status": "completed",
+      "result": "AI·스마트시티 수행대학 선정 1건 채택"
+    },
+    {
+      "group": "universities_rise",
+      "query": "대학 기업 공동교육 현장실습 RISE 초광역 AI 항공 모빌리티",
+      "status": "completed",
+      "result": "제주대·한국항공대 협약 1건 7일 보완 채택"
+    },
+    {
+      "group": "industry_jobs",
+      "query": "AI 제조AX 로봇 철도 항공 자율주행 채용 site:careers 공식",
+      "status": "completed",
+      "result": "기본기간 내 직무·역량·상태·대상을 모두 확인한 국내 적격 신규 공고 없음"
+    },
+    {
+      "group": "international",
+      "query": "AI skills workforce university industry partnership training 2026 official EU OECD",
+      "status": "completed",
+      "result": "European Commission 공동고용보고서안 1건 7일 보완 채택"
+    }
+  ],
+  "checked_official_sites": [
+    {
+      "site": "교육부·전문기관 공개자료",
+      "scope": "부트캠프 운영·선정·지침",
+      "result": "신규 적격자료 미채택"
+    },
+    {
+      "site": "국립한국교통대학교 공개자료",
+      "scope": "AI 부트캠프·산학협력",
+      "result": "신규 적격자료 미채택"
+    },
+    {
+      "site": "충청북도·충주시 공개자료",
+      "scope": "AI·제조AX·모빌리티·인재양성",
+      "result": "신규 적격자료 미채택"
+    },
+    {
+      "site": "국토교통부",
+      "scope": "AI·스마트시티 인재양성",
+      "result": "보도자료 메타데이터 확인, 본문 리디렉션 실패로 동일 사건 보도 교차검증"
+    },
+    {
+      "site": "제주대학교 RISE사업단·한국항공대학교",
+      "scope": "초광역 인재양성·현장실습",
+      "result": "공식 원문 확인"
+    },
+    {
+      "site": "European Commission",
+      "scope": "AI skills·adult learning",
+      "result": "공식 PDF 확인"
+    },
+    {
+      "site": "국내 기업·공공기관 공식 채용페이지",
+      "scope": "AI·제조·로봇·모빌리티 직무",
+      "result": "적격 신규 공고 미채택"
+    }
+  ],
+  "verification_failures": [
+    {
+      "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95092662",
+      "reason": "공식 페이지 직접 열람 시 리디렉션 반복. 공식 검색결과의 제목·등록일과 동일 사건 언론 본문으로 선정 사실·기간·교육방식을 교차검증."
+    },
+    {
+      "scope": "국내 공식 채용 원문",
+      "reason": "기본기간 내 직무·요구역량·대상·상태를 모두 확인 가능한 적격 신규 공고를 확보하지 못함."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://zdnet.co.kr/view/?no=20261201074944",
+      "reason": "2026-12-01 게시됐으나 2026-11-26~27 행사의 사후 보도여서 새 사건으로 분류하지 않음."
+    },
+    {
+      "url": "https://zdnet.co.kr/view/?no=20261130021547",
+      "reason": "2026-11-30 02:31 게시로 기본 검색기간 밖이며 11월 초 정책의 재보도."
+    },
+    {
+      "url": "https://catalog.mit.edu/mit/undergraduate-education/career/internships/hyundai-motor-group/",
+      "reason": "2026-09-08 시작된 MIT 대상 현대차그룹 인턴십으로 최신 신규공고가 아니고 국내 학생 일반 대상 아님."
+    }
+  ],
+  "previous_success_run_id": "20261130T080213+0900",
+  "coverage_gaps": [
+    "국토교통부 보도자료 본문 직접 열람 실패",
+    "국내 공식 채용페이지에서 기본기간 내 적격 신규공고 미확보",
+    "충북·충주 직접 신규자료 미채택"
+  ],
+  "search_coverage": {
+    "domestic_government": {
+      "status": "completed",
+      "candidates": 2,
+      "adopted": 1,
+      "note": "기관명 없는 전국 검색과 직접·지역 검색을 분리"
+    },
+    "domestic_university_rise": {
+      "status": "completed",
+      "candidates": 2,
+      "adopted": 1,
+      "note": "여러 권역의 초광역·공동교육·현장실습 검색"
+    },
+    "domestic_industry": {
+      "status": "completed",
+      "candidates": 2,
+      "adopted": 0,
+      "note": "기존 정책 재보도와 과거행사 보도 제외"
+    },
+    "domestic_jobs": {
+      "status": "completed_with_gap",
+      "candidates": 1,
+      "adopted": 0,
+      "note": "공식 원문에서 최신성·대상 조건을 충족한 공고 없음"
+    },
+    "international": {
+      "status": "completed",
+      "candidates": 3,
+      "adopted": 1,
+      "note": "EU·OECD·대학·기업 공식자료 우선 교차 검색"
+    }
+  },
+  "issue_ids": {
+    "NEWS-20261201-001": "new",
+    "NEWS-20261201-002": "new",
+    "NEWS-20261201-003": "new"
+  },
+  "counts": {
+    "new": 3,
+    "collected_new": 3,
+    "event_new": 1,
+    "published_new_24h": 1,
+    "updated": 0,
+    "unchanged": 0,
+    "correction": 0,
+    "duplicate_review": 0,
+    "unprocessed": 0,
+    "excluded_candidates": 3
+  },
+  "report_path": "reports/2026/12/2026-12-01.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-01.md",
+    "indexes/2026-12.md",
+    "records/2026/NEWS-20261201-001.json",
+    "records/2026/NEWS-20261201-002.json",
+    "records/2026/NEWS-20261201-003.json",
+    "manifests/2026/12/20261201T080119+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

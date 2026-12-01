@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261202-002",
+  "title": "바이브컴퍼니, 생성AI 선도인재양성 사업 3차년도 산학협력 성과 발표",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "기업 파견연구원·대학 공동연구·취업연계를 결합한 산학협력 구조와 누적 성과지표를 제공하지만 기업 자체 발표이므로 비교 근거로 분류한다.",
+  "first_seen_at": "2026-12-02T07:58:41+09:00",
+  "last_verified_at": "2026-12-02T08:01:42+09:00",
+  "published_date": "2026-12-01",
+  "modified_date": null,
+  "event_date": "2026-11-30",
+  "effective_date": null,
+  "freshness": "supplement_72h",
+  "change_status": "new",
+  "organizations": [
+    "바이브컴퍼니",
+    "고려대학교",
+    "서울대학교",
+    "국민대학교",
+    "연세대학교",
+    "과학기술정보통신부",
+    "정보통신기획평가원"
+  ],
+  "regions": [
+    "서울"
+  ],
+  "sectors": [
+    "생성AI",
+    "산학공동연구",
+    "고급인재양성"
+  ],
+  "keywords": [
+    "생성AI",
+    "기업 파견연구원",
+    "공동연구",
+    "기업 멘토링",
+    "취업연계",
+    "성과관리"
+  ],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "company_claim",
+  "verified_facts": [
+    {
+      "fact_id": "F-001",
+      "text": "바이브컴퍼니는 2026년 11월 30일 고려대학교에서 생성AI 선도인재양성 사업 3차년도 성과보고회를 개최했다고 발표했다.",
+      "source_urls": [
+        "https://vaiv.kr/promote/prcenterPressrelease?posts_id=4145"
+      ],
+      "evidence_locator": "기업 보도자료 행사일·사업명",
+      "claim_type": "company_claim"
+    },
+    {
+      "fact_id": "F-002",
+      "text": "기업 발표에 따르면 사업은 2027년까지 진행되며 바이브컴퍼니가 주관하고 고려대·서울대·국민대·연세대가 생성AI 응용기술 연구와 인재양성에 참여한다.",
+      "source_urls": [
+        "https://vaiv.kr/promote/prcenterPressrelease?posts_id=4145"
+      ],
+      "evidence_locator": "기업 보도자료 사업체계",
+      "claim_type": "company_claim"
+    },
+    {
+      "fact_id": "F-003",
+      "text": "기업 발표에 따르면 3년 누적 성과는 논문 224건, 국내외 특허 27건, 기업 파견 대학 연구원 21명이다.",
+      "source_urls": [
+        "https://vaiv.kr/promote/prcenterPressrelease?posts_id=4145"
+      ],
+      "evidence_locator": "기업 보도자료 누적 연구·인재양성 성과",
+      "claim_type": "company_claim"
+    },
+    {
+      "fact_id": "F-004",
+      "text": "대학별 과제로 언어모델, 통계정보 검색·시각화, 문서 자동작성 및 LLM·LMM, 스마트시티 재난·안전 경보기술이 제시됐다.",
+      "source_urls": [
+        "https://vaiv.kr/promote/prcenterPressrelease?posts_id=4145"
+      ],
+      "evidence_locator": "기업 보도자료 대학별 과제",
+      "claim_type": "company_claim"
+    }
+  ],
+  "sources": [
+    {
+      "title": "바이브컴퍼니, ‘생성AI 선도인재양성 사업’ 3차년도 성과 발표",
+      "publisher": "바이브컴퍼니",
+      "source_type": "company",
+      "url": "https://vaiv.kr/promote/prcenterPressrelease?posts_id=4145",
+      "normalized_url": "https://vaiv.kr/promote/prcenterPressrelease?posts_id=4145",
+      "published_date": "2026-12-01",
+      "accessed_at": "2026-12-02T08:01:42+09:00",
+      "verification_scope": "사업체계, 행사일, 누적 논문·특허·파견연구원 수, 대학별 과제 확인. 게시시각은 확인되지 않음.",
+      "evidence_locator": "기업 보도자료 본문"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": null,
+    "deadline": null,
+    "application_url": null,
+    "current_status": "performance_announced",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "기업 현장 파견과 대학별 연구과제를 결합하고 논문·특허·취업을 함께 관리하는 고급 산학협력 모델의 비교 근거다.",
+    "interpretations": [
+      "공개 수치는 기업 발표이며 대학·정부의 독립 검증 자료로 교차 확인되지 않았다.",
+      "석·박사 중심 국가 연구개발사업으로 학부 단기 부트캠프에 규모와 성과지표를 그대로 적용할 수 없다."
+    ],
+    "proposed_action": "고급 산학프로젝트를 설계할 때 기업 과제책임자·대학 연구팀·학생 파견·멘토링·성과증빙을 한 단위로 관리하는 소규모 시범구조를 검토한다.",
+    "prerequisites": [
+      "학부 수준에 맞는 과제범위",
+      "기업 파견·보안·지식재산권 협약",
+      "교원·기업 멘토 투입시간",
+      "논문·특허 외 교육성과 지표"
+    ],
+    "limitations": [
+      "성과의 집계기준과 참여연구원 전체 규모는 확인되지 않았다.",
+      "취업자 수와 사업 직접 기여도는 공개본문에서 확인되지 않았다."
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "신규사업기획",
+      "산학프로젝트",
+      "현장실습인턴십",
+      "취업연계",
+      "성과관리"
+    ],
+    "transferable_mechanism": "기업이 연구주제와 현장 멘토링을 제공하고 대학 연구팀·파견연구원이 공동 수행하며 연구·취업성과를 함께 추적하는 구조",
+    "evidence_fact_ids": [
+      "F-002",
+      "F-003",
+      "F-004"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "기업 과제책임자",
+      "교원 연구팀",
+      "보안·IP 협약",
+      "파견공간·멘토링 시간",
+      "성과추적 체계"
+    ],
+    "eligibility_checks": [
+      "사업비의 기업 파견·연구개발 활동 인정범위",
+      "학생 신분·보험·근로성 판단"
+    ],
+    "evidence_gaps": [
+      "독립 검증자료",
+      "총 참여인원",
+      "취업자 수와 인과관계",
+      "연간 예산"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-02.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-02T08:01:42+09:00",
+      "run_id": "20261202T075841+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 등록",
+      "reason": "72시간 보완기간에서 처음 수집한 기업-대학 생성AI 인재양성 성과사례. 게시시각 미확인으로 24시간 신규 확정에서 제외",
+      "source_urls": [
+        "https://vaiv.kr/promote/prcenterPressrelease?posts_id=4145"
+      ]
+    }
+  ]
+}

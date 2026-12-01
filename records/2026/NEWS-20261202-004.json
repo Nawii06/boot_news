@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261202-004",
+  "title": "OECD, 2026 AI 고용영향 조사에서 초기경력자 위험과 현장경험 경로 제안",
+  "category": "technology_curriculum",
+  "priority": "B",
+  "priority_reason": "13개 OECD 국가의 고용주·근로자 조사에 근거해 초기경력자, AI 보완역량, 도제·멘토링·마이크로크리덴셜의 필요성을 제시해 교육·취업연계 설계에 참고된다.",
+  "first_seen_at": "2026-12-02T07:58:41+09:00",
+  "last_verified_at": "2026-12-02T08:01:42+09:00",
+  "published_date": "2026-12-01",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "supplement_72h",
+  "change_status": "new",
+  "organizations": [
+    "OECD"
+  ],
+  "regions": [
+    "OECD 13개국·일본"
+  ],
+  "sectors": [
+    "AI 고용",
+    "직무교육",
+    "초기경력자 지원"
+  ],
+  "keywords": [
+    "AI 고용영향",
+    "초기경력자",
+    "저숙련 근로자",
+    "도제",
+    "멘토링",
+    "마이크로크리덴셜"
+  ],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F-001",
+      "text": "OECD 보고서는 13개국의 고용주 8,000곳 이상과 근로자 22,000명 이상을 조사했고 일본에서 유사조사를 병행했다고 밝혔다.",
+      "source_urls": [
+        "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+      ],
+      "evidence_locator": "보고서 조사범위 단락",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F-002",
+      "text": "AI 도입 기업 중 지난 1년간 인원이 증가했다는 응답은 39%, 감소했다는 응답은 11%였고, 전체 AI 도입 기업의 약 1%만 인원감소에서 AI가 주요 역할을 했다고 답했다.",
+      "source_urls": [
+        "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+      ],
+      "evidence_locator": "Key messages 및 headcount section",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F-003",
+      "text": "AI가 인원감소에 주요 또는 일부 역할을 했다고 답한 기업에서는 초기경력자가 고경력자보다 더 영향을 받았다는 응답이 47%였으나, 이는 전체 AI 도입 기업의 1.7%에 해당한다고 보고서는 설명했다.",
+      "source_urls": [
+        "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+      ],
+      "evidence_locator": "Key messages 및 early-career section",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F-004",
+      "text": "OECD는 초기경력자의 전문경험 형성을 위해 사무직 도제, 멘토링, 마이크로크리덴셜, 고용주 참여형 교육을 검토할 수 있다고 제안했다.",
+      "source_urls": [
+        "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+      ],
+      "evidence_locator": "정책 제안 section",
+      "claim_type": "announced_plan"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers",
+      "publisher": "OECD",
+      "source_type": "official",
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+      "normalized_url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+      "published_date": "2026-12-01",
+      "accessed_at": "2026-12-02T08:01:42+09:00",
+      "verification_scope": "발표일, 조사범위, 인원증감, 초기경력자 영향, 정책제안 확인. 발표시각은 확인되지 않음.",
+      "evidence_locator": "Full report key messages and policy section"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": null,
+    "deadline": null,
+    "application_url": null,
+    "current_status": "policy_brief_published",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "AI 교육을 취업성과만으로 평가하기보다 초기경력자가 실제 업무경험과 멘토링을 축적할 수 있는 프로젝트·인턴십 경로를 함께 설계해야 한다는 비교 근거다.",
+    "interpretations": [
+      "조사국과 노동시장 구조가 한국과 다르므로 국내 고용감소율이나 학생 위험도로 직접 환산할 수 없다.",
+      "AI 도입과 인원증감의 상관관계를 AI의 인과효과로 해석해서는 안 된다."
+    ],
+    "proposed_action": "학생지원·성과관리에서 교육이수 외에 기업멘토링, 업무문제 정의, 산출물 검증, 현장경험 누적을 추적하는 지표를 검토한다.",
+    "prerequisites": [
+      "국내·지역기업 수요조사",
+      "현장실습·인턴십 참여기회 확보",
+      "멘토링 품질과 산출물 기준",
+      "취업성과 개인정보 관리"
+    ],
+    "limitations": [
+      "13개 OECD 국가 중심 조사로 한국 표본은 포함되지 않았다.",
+      "세부 직종·산업별 결과를 사업단 분야에 직접 대입할 수 없다."
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "현장실습인턴십",
+      "취업연계",
+      "학생지원",
+      "성과관리"
+    ],
+    "transferable_mechanism": "AI 보완역량 교육과 실제 업무경험·멘토링·마이크로크리덴셜을 결합해 초기경력자의 전문경험 경로를 보완",
+    "evidence_fact_ids": [
+      "F-003",
+      "F-004"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "기업 멘토",
+      "실제 업무과제",
+      "경험·산출물 평가체계",
+      "학생 진로추적"
+    ],
+    "eligibility_checks": [
+      "현장실습·비교과·마이크로디그리 인정규정",
+      "개인정보·성과추적 동의"
+    ],
+    "evidence_gaps": [
+      "한국·충북 기업 표본",
+      "산업별 초기경력 채용 변화",
+      "교육개입의 효과"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-02.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-02T08:01:42+09:00",
+      "run_id": "20261202T075841+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 등록",
+      "reason": "72시간 보완기간에서 처음 수집한 해외 공식 AI 고용·교육 근거. 발표시각 미확인으로 24시간 신규 확정에서 제외",
+      "source_urls": [
+        "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+      ]
+    }
+  ]
+}

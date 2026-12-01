@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261202-003",
+  "title": "한국열린사이버대학교, 피지컬AI로봇학과 교육과정·원격 실습 계획 발표",
+  "category": "technology_curriculum",
+  "priority": "B",
+  "priority_reason": "Sim2Real·ROS2·디지털트윈·강화학습을 단계적으로 연결하고 원격 GPU·시뮬레이션 환경을 제공하는 교육설계 사례지만 언론보도 기준의 타 대학 계획이다.",
+  "first_seen_at": "2026-12-02T07:58:41+09:00",
+  "last_verified_at": "2026-12-02T08:01:42+09:00",
+  "published_date": "2026-12-01",
+  "modified_date": "2026-12-02",
+  "event_date": "2026-12-01",
+  "effective_date": "2027-03",
+  "freshness": "new_24h",
+  "change_status": "new",
+  "organizations": [
+    "한국열린사이버대학교",
+    "고영테크놀러지",
+    "서울과학기술대학교"
+  ],
+  "regions": [
+    "전국·온라인"
+  ],
+  "sectors": [
+    "피지컬AI",
+    "로보틱스",
+    "스마트팩토리",
+    "자율주행"
+  ],
+  "keywords": [
+    "Sim2Real",
+    "ROS2",
+    "Omniverse",
+    "Isaac Sim",
+    "MuJoCo",
+    "원격 GPU",
+    "캡스톤디자인"
+  ],
+  "program_year": 2027,
+  "notice_number": null,
+  "verification_level": "media_only",
+  "verified_facts": [
+    {
+      "fact_id": "F-001",
+      "text": "로봇신문은 2026년 12월 1일 13:17 한국열린사이버대학교가 피지컬AI로봇학과를 신설하고 2027학년도 신·편입생을 모집한다고 보도했다.",
+      "source_urls": [
+        "https://www.irobotnews.com/news/articleView.html?idxno=49890"
+      ],
+      "evidence_locator": "기사 게시시각·학과 신설·모집 내용",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F-002",
+      "text": "대학 계획으로 학생 대상 원격 GPU·로봇 시뮬레이션 환경과 Omniverse, Isaac Sim, MuJoCo 기반 실습이 제시됐다.",
+      "source_urls": [
+        "https://www.irobotnews.com/news/articleView.html?idxno=49890"
+      ],
+      "evidence_locator": "기사 원격 실습환경 단락",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F-003",
+      "text": "교육과정은 센서·모터·제어 기초, AI·컴퓨터비전·언어모델, 디지털트윈·물리엔진·강화학습·Sim2Real, 통합 프로젝트·캡스톤디자인으로 단계화할 계획이다.",
+      "source_urls": [
+        "https://www.irobotnews.com/news/articleView.html?idxno=49890"
+      ],
+      "evidence_locator": "기사 교육과정 단락",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F-004",
+      "text": "2027학년도 1학기 신·편입생 1차 모집기간은 2026년 12월 1일부터 2027년 1월 4일까지로 보도됐다.",
+      "source_urls": [
+        "https://www.irobotnews.com/news/articleView.html?idxno=49890"
+      ],
+      "evidence_locator": "기사 모집기간 단락",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "한국열린사이버대, 피지컬AI로봇학과 신설…12월 1일부터 2027학년도 신·편입생 모집",
+      "publisher": "로봇신문",
+      "source_type": "media",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49890",
+      "normalized_url": "https://www.irobotnews.com/news/articleView.html?idxno=49890",
+      "published_date": "2026-12-01",
+      "accessed_at": "2026-12-02T08:01:42+09:00",
+      "verification_scope": "게시·수정시각, 교육과정·실습환경 계획, 모집기간 확인. 대학 학과 원문 페이지는 도구 접근 실패.",
+      "evidence_locator": "기사 본문"
+    }
+  ],
+  "notice": {
+    "eligibility": "한국열린사이버대학교 2027학년도 신·편입학 대상자. 세부 자격은 대학 모집요강 확인 필요",
+    "support": "원격 GPU·로봇 시뮬레이션 실습환경 제공 계획",
+    "deadline": "2027-01-04",
+    "application_url": "https://go.ocu.ac.kr/Dept.do?cmd=viewDeptInfo&menuGubunCode=0430",
+    "current_status": "open_reported_by_media",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "물리 시뮬레이션에서 학습·검증한 모델을 실제 로봇에 적용하는 Sim2Real 교육경로와 원격 실습 인프라 구조가 피지컬AI 교육과정 설계에 참고된다.",
+    "interpretations": [
+      "정규 4년제 학과의 단계별 교육과정을 단기 부트캠프에 그대로 축소할 수 없다.",
+      "원격 GPU와 시뮬레이션 계획의 실제 제공 규모·성능·운영성과는 아직 확인되지 않았다."
+    ],
+    "proposed_action": "기존 AI·모빌리티 교육에서 센서데이터→모델학습→시뮬레이션 검증→실물 적용의 단기 프로젝트 모듈을 적용할 수 있는지 검토한다.",
+    "prerequisites": [
+      "교원·산업체 수요 확인",
+      "GPU·시뮬레이터 라이선스와 장비예산",
+      "실물 로봇·센서 안전환경",
+      "학습성과·프로젝트 평가기준"
+    ],
+    "limitations": [
+      "대학 공식 학과 원문을 직접 열지 못해 언론보도 기준으로 확인했다.",
+      "교과목별 시수·선수과목·실습장비 규모는 확인되지 않았다."
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "비교과",
+      "산학프로젝트"
+    ],
+    "transferable_mechanism": "센서·제어 기초에서 AI 인지·강화학습·디지털트윈을 거쳐 Sim2Real 통합 프로젝트로 이어지는 단계형 교육과 원격 시뮬레이션 제공",
+    "evidence_fact_ids": [
+      "F-002",
+      "F-003"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "GPU 컴퓨팅",
+      "로봇 시뮬레이터",
+      "ROS2 실습환경",
+      "실물 로봇·센서",
+      "안전관리"
+    ],
+    "eligibility_checks": [
+      "소프트웨어 라이선스",
+      "사업비 장비·클라우드 사용 기준",
+      "교과·비교과 인정기준"
+    ],
+    "evidence_gaps": [
+      "공식 교육과정표",
+      "실습 인프라 규모",
+      "운영성과",
+      "기업 수요 검증"
+    ],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-02.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-02T08:01:42+09:00",
+      "run_id": "20261202T075841+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 등록",
+      "reason": "기본 검색기간 내 게시시각이 확인된 피지컬AI 교육과정 사례를 언론 원문에서 검증",
+      "source_urls": [
+        "https://www.irobotnews.com/news/articleView.html?idxno=49890"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261202T075841+0900",
+  "scheduled_at": "2026-12-02T08:00:00+09:00",
+  "cutoff_at": "2026-12-02T08:00:00+09:00",
+  "started_at": "2026-12-02T07:58:41+09:00",
+  "collection_completed_at": "2026-12-02T08:01:42+09:00",
+  "search_window": {
+    "start": "2026-12-01T08:00:00+09:00",
+    "end": "2026-12-02T08:00:00+09:00",
+    "timezone": "Asia/Seoul"
+  },
+  "supplement_windows": [
+    {
+      "start": "2026-11-29T08:00:00+09:00",
+      "end": "2026-12-02T08:00:00+09:00",
+      "type": "supplement_72h",
+      "reason": "국내외 자료의 게시시각 미확인 후보를 기본 24시간 신규와 분리하고 직접·지역 자료 부족을 보완. 첫 수집은 사건 신규와 구분."
+    }
+  ],
+  "search_status": "completed_with_gaps",
+  "queries": [
+    {
+      "group": "direct_local",
+      "query": "국립한국교통대학교 부트캠프 AI / 충북 충주 AI 인재양성 제조AI 제조AX 모빌리티",
+      "status": "completed",
+      "result": "적격 신규 직접·지역 이슈 없음"
+    },
+    {
+      "group": "national_policy",
+      "query": "첨단산업 인재양성 부트캠프 교육부 KIAT 공고 운영 선정 / 기관명 없는 AI 인재양성 정책",
+      "status": "completed",
+      "result": "신규 직접 정책 미채택"
+    },
+    {
+      "group": "universities_rise",
+      "query": "대학 기업 공동교육 현장실습 RISE 초광역 AI 항공 모빌리티 / 피지컬AI 로봇 인재양성",
+      "status": "completed",
+      "result": "KAIST 인턴과 피지컬AI 교육과정 각 1건 채택"
+    },
+    {
+      "group": "industry",
+      "query": "생성AI 기업 대학 산학협력 성과 / 제조AX 로봇 모빌리티 기업교육",
+      "status": "completed",
+      "result": "바이브컴퍼니 기업 발표 1건 72시간 보완 채택"
+    },
+    {
+      "group": "jobs",
+      "query": "AI 제조AX 로봇 철도 항공 자율주행 채용 공식 기업 careers",
+      "status": "completed_with_gap",
+      "result": "KAIST 인턴 1건 채택. HL Robotics 신규 공고는 세부 자격·마감이 이미지로 제공돼 제외"
+    },
+    {
+      "group": "international",
+      "query": "official AI workforce training employment university industry partnership December 1 2026 OECD EU government",
+      "status": "completed",
+      "result": "OECD 정책보고서 1건 72시간 보완 채택"
+    }
+  ],
+  "checked_official_sites": [
+    {
+      "site": "교육부·한국산업기술진흥원",
+      "scope": "부트캠프 운영·선정·지침",
+      "result": "신규 적격자료 미채택"
+    },
+    {
+      "site": "국립한국교통대학교",
+      "scope": "AI 부트캠프·산학협력",
+      "result": "신규 적격자료 미채택"
+    },
+    {
+      "site": "충청북도·충주시·충북과학기술혁신원",
+      "scope": "AI·제조AX·모빌리티·인재양성",
+      "result": "기본기간 신규 적격자료 미채택"
+    },
+    {
+      "site": "KAIST Urban Robotics Lab",
+      "scope": "로봇 연구 인턴십",
+      "result": "공식 원문 확인·1건 채택"
+    },
+    {
+      "site": "바이브컴퍼니",
+      "scope": "생성AI 기업-대학 공동연구",
+      "result": "기업 공식발표 확인·게시시각 미확인"
+    },
+    {
+      "site": "한국열린사이버대학교",
+      "scope": "피지컬AI로봇학과",
+      "result": "학과 원문 접근 실패·동일 사건 전문매체 원문으로 확인"
+    },
+    {
+      "site": "HL Robotics",
+      "scope": "자율주행로봇 채용",
+      "result": "공고 제목·접수중 상태 확인, 세부 자격·마감 이미지 미검증"
+    },
+    {
+      "site": "OECD",
+      "scope": "AI 고용·교육정책",
+      "result": "공식 보고서 원문 확인·1건 채택"
+    },
+    {
+      "site": "영국 정부",
+      "scope": "SME AI 도입·교육",
+      "result": "공식자료 확인 후 국내 대학 적용 직접성 부족으로 미채택"
+    }
+  ],
+  "verification_failures": [
+    {
+      "url": "https://go.ocu.ac.kr/Dept.do?cmd=viewDeptInfo&menuGubunCode=0430",
+      "reason": "대학 공식 학과 페이지를 도구로 열지 못해 전문매체 본문으로 교육계획·모집기간만 확인. 세부 모집자격은 미확인."
+    },
+    {
+      "url": "https://www.hlrobotics.co.kr/careers",
+      "reason": "신규 채용의 제목·접수중 상태는 공식 페이지에서 확인했으나 직무·자격·마감이 이미지로 제공돼 핵심 조건을 텍스트 원문으로 검증하지 못함."
+    },
+    {
+      "url": "https://vaiv.kr/promote/prcenterPressrelease?posts_id=4145",
+      "reason": "기업 보도자료의 게시일은 확인했으나 게시시각을 확인하지 못해 기본 24시간 신규가 아닌 72시간 보완수집으로 분류."
+    },
+    {
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+      "reason": "OECD 보고서의 게시일은 확인했으나 게시시각을 확인하지 못해 기본 24시간 신규가 아닌 72시간 보완수집으로 분류."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://www.hlrobotics.co.kr/careers",
+      "reason": "세부 직무·요구역량·마감이 이미지로 제공되어 공식 원문 핵심조건 검증 불가."
+    },
+    {
+      "url": "https://cse.pusan.ac.kr/bbs/cse/2055/1474776/artclView.do",
+      "reason": "2026-11-24 게시된 부산대 학생 대상 추가 모집으로 기본기간 신규가 아니며 국립한국교통대 학생이 지원할 수 없음."
+    },
+    {
+      "url": "https://www.gov.uk/government/news/up-to-95-discounts-offered-through-partnership-to-help-small-businesses-save-time-and-money-by-adopting-ai",
+      "reason": "영국 중소기업 대상 AI 도입·교육 패키지로 공식자료이나 국내 대학 사업단 적용의 직접성이 낮아 OECD 근거보다 우선순위가 낮음."
+    }
+  ],
+  "previous_success_run_id": "20261201T080119+0900",
+  "coverage_gaps": [
+    "부트캠프 직접·충북·충주 기본기간 신규자료 미채택",
+    "한국열린사이버대학교 공식 학과 페이지 접근 실패",
+    "HL Robotics 채용 세부조건 이미지 원문 검증 실패",
+    "바이브컴퍼니·OECD 게시시각 미확인"
+  ],
+  "search_coverage": {
+    "domestic_government": {
+      "status": "completed",
+      "candidates": 2,
+      "adopted": 0,
+      "note": "교육부·KIAT와 기관명 없는 전국 검색 분리"
+    },
+    "domestic_university_rise": {
+      "status": "completed",
+      "candidates": 4,
+      "adopted": 2,
+      "note": "KAIST 인턴·피지컬AI 교육과정 채택"
+    },
+    "domestic_industry": {
+      "status": "completed",
+      "candidates": 3,
+      "adopted": 1,
+      "note": "바이브컴퍼니 기업 발표를 company_claim으로 채택"
+    },
+    "domestic_jobs": {
+      "status": "completed_with_gap",
+      "candidates": 3,
+      "adopted": 1,
+      "note": "KAIST 인턴 채택, HL Robotics 세부조건 미검증"
+    },
+    "international": {
+      "status": "completed",
+      "candidates": 3,
+      "adopted": 1,
+      "note": "OECD 공식 보고서 채택, 영국 정부 자료는 직접성 부족으로 미채택"
+    }
+  },
+  "issue_ids": {
+    "NEWS-20261202-001": "new",
+    "NEWS-20261202-002": "new",
+    "NEWS-20261202-003": "new",
+    "NEWS-20261202-004": "new"
+  },
+  "counts": {
+    "new": 4,
+    "collected_new": 4,
+    "event_new": 2,
+    "published_new_24h": 2,
+    "updated": 0,
+    "unchanged": 0,
+    "correction": 0,
+    "duplicate_review": 0,
+    "unprocessed": 0,
+    "excluded_candidates": 3
+  },
+  "report_path": "reports/2026/12/2026-12-02.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-02.md",
+    "indexes/2026-12.md",
+    "records/2026/NEWS-20261202-001.json",
+    "records/2026/NEWS-20261202-002.json",
+    "records/2026/NEWS-20261202-003.json",
+    "records/2026/NEWS-20261202-004.json",
+    "manifests/2026/12/20261202T075841+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

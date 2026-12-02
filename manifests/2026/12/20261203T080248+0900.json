@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261203T080248+0900",
+  "scheduled_at": "2026-12-03T08:00:00+09:00",
+  "cutoff_at": "2026-12-03T08:00:00+09:00",
+  "started_at": "2026-12-03T08:02:48+09:00",
+  "collection_completed_at": "2026-12-03T08:07:27+09:00",
+  "search_window": {
+    "start": "2026-12-02T08:00:00+09:00",
+    "end": "2026-12-03T08:00:00+09:00"
+  },
+  "supplement_windows": [
+    {
+      "name": "supplement_72h",
+      "start": "2026-11-30T08:00:00+09:00",
+      "end": "2026-12-03T08:00:00+09:00",
+      "reason": "직접 관련 신규 공고가 제한적이어서 지역 제조AX·대학-기업 연계 사례를 보완 조사"
+    }
+  ],
+  "search_status": "completed_with_gaps",
+  "queries": [
+    {"scope": "direct_local", "query": "2026년 12월 2일 국립한국교통대학교 AI 부트캠프 인공지능 공지", "status": "completed", "adopted": 1},
+    {"scope": "direct_policy", "query": "2026년 12월 2일 첨단산업 인재양성 부트캠프 AI 교육부 KIAT 공고 운영 선정", "status": "completed", "adopted": 0},
+    {"scope": "regional", "query": "2026년 12월 2일 충북 충주 AI 인재양성 제조AX 산학협력", "status": "completed", "adopted": 1},
+    {"scope": "national_policy", "query": "2026년 12월 2일 AI 인재양성 대학 기업 공동교육 RISE 현장실습", "status": "completed", "adopted": 0},
+    {"scope": "universities_rise", "query": "2026년 12월 2일 대학 기업 AI 현장실습 공동교육 RISE 인턴십", "status": "completed", "adopted": 0},
+    {"scope": "industry", "query": "2026년 12월 2일 제조AX 로봇 철도 항공 자율주행 모빌리티 AI 인력수요", "status": "completed", "adopted": 0},
+    {"scope": "jobs", "query": "2026년 12월 2일 채용 AI 엔지니어 제조 로봇 자율주행 공식 채용", "status": "completed_with_verification_failure", "adopted": 0},
+    {"scope": "international", "query": "December 2 2026 official AI apprenticeship university industry workforce robotics mobility", "status": "completed", "adopted": 1},
+    {"scope": "international_official", "query": "site:gov.uk AI automation apprenticeship December 2026", "status": "completed", "adopted": 1}
+  ],
+  "checked_official_sites": [
+    {"site": "국립한국교통대학교", "scope": "직접 관련 공지", "result": "기준시각 전 채택 가능한 신규 공식 원문 미확인"},
+    {"site": "교육부·KIAT", "scope": "부트캠프 공고·지침·선정", "result": "기준시각 전 신규 핵심 변경 미확인"},
+    {"site": "국가인공지능전략위원회·KDI", "scope": "충북 제조AX 현장방문", "result": "공식 정책자료 확인"},
+    {"site": "NAVER Careers", "scope": "국내 AI 채용", "result": "목록과 후보는 확인했으나 상세 원문 본문 재열람 실패"},
+    {"site": "UK Government Find an apprenticeship", "scope": "해외 AI 직무·훈련·채용", "result": "공식 공고 본문 확인"},
+    {"site": "Cedefop·EU", "scope": "해외 AI 산업·직업교육", "result": "후보 검토 후 더 구체적인 영국 공식 공고 채택"}
+  ],
+  "verification_failures": [
+    {"url": "https://www.mimint.co.kr/bbs/view/news/S1N17/5702933", "reason": "직접 페이지 열람은 실패했으나 검색 결과에 노출된 전재 기사 전체 본문을 확인했다. 사업단 공식 원문은 찾지 못해 media_only로 한정했다."},
+    {"url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005739", "reason": "공식 목록에서 공고 존재·기간·요약은 확인했으나 상세 페이지 본문을 재열람할 수 없어 채택하지 않았다."},
+    {"url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230279", "reason": "기업이 제시한 생산성·손실률 수치는 독립 검증 자료를 확인하지 못했다."}
+  ],
+  "excluded_candidates": [
+    {"url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005739", "reason": "공식 상세 원문 본문 재열람 실패로 직무·자격·상태의 충분한 검증이 불가"},
+    {"url": "https://ai.knu.ac.kr/bbs/board.php?bo_table=sub5_1&wr_id=94", "reason": "기준시각에 모집이 종료돼 진행 중 공고가 아님"},
+    {"url": "https://www.incheon.go.kr/IC010205/view?repSeq=DOM_0000000000008834", "reason": "발표일이 기본·보완 기간보다 오래되고 이전 가능한 운영구조가 채택 이슈보다 구체적이지 않음"},
+    {"url": "https://www.cedefop.europa.eu/en/news/ai-and-automation-reshaping-construction-workforce", "reason": "동일 해외 범위에서 직무·훈련·마감이 명확한 영국 공식 공고를 우선 채택"},
+    {"url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3000000", "reason": "타지역 포럼 보도이며 충북 지역 사례보다 적용구조와 검증수준이 낮아 제외"}
+  ],
+  "previous_success_run_id": "20261202T075841+0900",
+  "coverage_gaps": [
+    "국립한국교통대 LEAD 클래스의 사업단 공식 원문을 이번 회차에서 찾지 못했다.",
+    "국내 채용 후보의 공식 상세 페이지 본문을 재열람하지 못해 채용 이슈를 채택하지 않았다.",
+    "교육부·KIAT의 부트캠프 신규 공고·지침·선정 변경은 확인한 검색 범위에서 찾지 못했다.",
+    "에코비가 발표한 제조 성과 수치의 독립 검증 자료를 찾지 못했다."
+  ],
+  "coverage_by_scope": {
+    "domestic_government": {"searched": true, "adopted": 1, "note": "국가AI전략위원회 충북 제조AX 공식자료 채택; 부트캠프 신규 제도변경은 미확인"},
+    "universities": {"searched": true, "adopted": 1, "note": "국립한국교통대 직접 운영 사례 채택; 타 대학 후보는 기간·관련성 기준으로 제외"},
+    "regions": {"searched": true, "adopted": 1, "note": "충북·충주 우선 검색 후 제조AX 사례 채택"},
+    "industry": {"searched": true, "adopted": 0, "note": "독립된 기업·산업 이슈는 검증·관련성 기준을 충족하지 못함"},
+    "jobs": {"searched": true, "adopted": 0, "note": "공식 후보는 있었으나 상세 원문 재열람 실패"},
+    "international": {"searched": true, "adopted": 1, "note": "영국 정부 공식 AI·자동화 견습 공고 채택"}
+  },
+  "issue_ids": {
+    "NEWS-20261203-001": "new",
+    "NEWS-20261203-002": "new",
+    "NEWS-20261203-003": "new"
+  },
+  "counts": {
+    "collected_new": 3,
+    "published_new_24h": 3,
+    "event_or_notice_new_24h": 2,
+    "supplement_72h_first_collection": 1,
+    "updated": 0,
+    "unchanged_or_duplicate": 0,
+    "unprocessed": 0,
+    "excluded_candidates": 5
+  },
+  "report_path": "reports/2026/12/2026-12-03.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-03.md",
+    "records/2026/NEWS-20261203-001.json",
+    "records/2026/NEWS-20261203-002.json",
+    "records/2026/NEWS-20261203-003.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261203T080248+0900.json"
+  ],
+  "archive_intent": "prepared"
+}
+

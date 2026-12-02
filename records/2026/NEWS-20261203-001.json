@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261203-001",
+  "title": "국립한국교통대 부트캠프(AI) LEAD 클래스 동계 현장실습 사전교육",
+  "category": "bootcamp",
+  "priority": "A",
+  "priority_reason": "국립한국교통대 부트캠프(AI)사업단이 동계 현장실습 참여 학생을 대상으로 운영한 직접 관련 교육 사례다.",
+  "first_seen_at": "2026-12-03T08:02:48+09:00",
+  "last_verified_at": "2026-12-03T08:07:27+09:00",
+  "published_date": "2026-12-02",
+  "modified_date": null,
+  "event_date": "2026-12-01/2026-12-02",
+  "effective_date": null,
+  "freshness": "new_24h",
+  "change_status": "new",
+  "organizations": ["국립한국교통대학교", "국립한국교통대학교 첨단산업 인재양성 부트캠프(AI)사업단", "고려전자"],
+  "regions": ["충북", "충주"],
+  "sectors": ["AI", "현장실습", "산학협력"],
+  "keywords": ["LEAD 클래스", "바이브 코딩", "프롬프트", "AI 코드 검증", "보안"],
+  "program_year": "2026학년도",
+  "notice_number": null,
+  "verification_level": "media_only",
+  "verified_facts": [
+    {
+      "fact_id": "NEWS-20261203-001-F1",
+      "text": "국립한국교통대학교 부트캠프(AI)사업단은 2026학년도 동계 현장실습 참여 학생을 대상으로 2026년 12월 1일부터 2일까지 충주캠퍼스에서 LEAD 클래스 실무 사전교육을 운영했다.",
+      "source_urls": ["https://www.mimint.co.kr/bbs/view/news/S1N17/5702933"],
+      "evidence_locator": "기사 본문 첫 4개 문단",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "NEWS-20261203-001-F2",
+      "text": "1일차 교육은 기업·사업과 현장실습 업무 설명, 바이브 코딩 기초, AI 데이터 처리, 반복 업무 자동화를 다뤘다.",
+      "source_urls": ["https://www.mimint.co.kr/bbs/view/news/S1N17/5702933"],
+      "evidence_locator": "기사 본문 1일차 교육 설명",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "NEWS-20261203-001-F3",
+      "text": "2일차 교육은 GPT 활용과 프롬프트 작성, 업무 목적·조건 전달, AI 생성 코드의 오류 확인, 보안 유의사항과 결과 적정성 점검을 다뤘다.",
+      "source_urls": ["https://www.mimint.co.kr/bbs/view/news/S1N17/5702933"],
+      "evidence_locator": "기사 본문 2일차 교육 설명",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "NEWS-20261203-001-F4",
+      "text": "해당 과정은 12번째 LEAD 비교과 프로그램으로 소개됐다.",
+      "source_urls": ["https://www.mimint.co.kr/bbs/view/news/S1N17/5702933"],
+      "evidence_locator": "기사 본문 프로그램 회차 설명",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "국립한국교통대, 동계 현장실습 대비 LEAD 클래스 운영",
+      "publisher": "국제뉴스 보도 전재(미민트)",
+      "source_type": "media",
+      "url": "https://www.mimint.co.kr/bbs/view/news/S1N17/5702933",
+      "normalized_url": "https://www.mimint.co.kr/bbs/view/news/S1N17/5702933",
+      "published_date": "2026-12-02",
+      "accessed_at": "2026-12-03T08:05:00+09:00",
+      "verification_scope": "교육 대상·일정·장소·1일차 및 2일차 내용·프로그램 회차",
+      "evidence_locator": "기사 전체 본문"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": null,
+    "deadline": null,
+    "application_url": null,
+    "current_status": "not_a_notice",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "현장실습 전 기업·업무 이해와 AI 활용·검증 역량을 함께 다룬 사업단 직접 사례다.",
+    "interpretations": ["현장실습 사전교육을 도구 사용, 업무 맥락, 오류·보안 검증으로 구조화할 수 있는 근거다."],
+    "proposed_action": "기업·업무 설명, AI 과제 명세, 데이터·보안 점검, 오류 검증, 학생 산출물·회고를 현장실습 전 공통 체크리스트로 표준화하는 방안을 검토한다.",
+    "prerequisites": ["현장실습 운영규정 확인", "기업 보안정책 확인", "학생 평가방식 확인", "사업비 집행 가능 범위 확인"],
+    "limitations": ["사업단 공식 원문을 이번 회차에서 찾지 못해 언론보도 기준으로 검증했다.", "학생 성취도와 현장실습 성과는 확인되지 않았다."]
+  },
+  "development": {
+    "use_cases": ["비교과", "산학프로젝트", "현장실습인턴십", "학생지원", "성과관리"],
+    "transferable_mechanism": "현장실습 전에 기업·업무 이해, AI 과제 명세, 실습, 오류·보안 검증을 연속 과정으로 운영하고 산출물을 증빙한다.",
+    "evidence_fact_ids": ["NEWS-20261203-001-F1", "NEWS-20261203-001-F2", "NEWS-20261203-001-F3"],
+    "candidate_partners": [],
+    "resource_requirements": ["기업 실무자", "AI 실습환경", "보안·오류 검증 체크리스트"],
+    "eligibility_checks": ["현장실습 운영규정", "사업비 지침"],
+    "evidence_gaps": ["교육 성취도", "현장실습 후속 성과", "공식 사업단 원문"],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": ["reports/2026/12/2026-12-03.md"],
+  "changes": [
+    {
+      "changed_at": "2026-12-03T08:07:27+09:00",
+      "run_id": "20261203T080248+0900",
+      "field": "record",
+      "before": null,
+      "after": "created",
+      "reason": "기본 24시간 검색에서 기존 색인에 없는 직접 관련 운영 사례를 확인했다.",
+      "source_urls": ["https://www.mimint.co.kr/bbs/view/news/S1N17/5702933"]
+    }
+  ]
+}
+

@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261204-002",
+  "title": "세계경제포럼 「Future of Jobs Report 2027」의 AI·인간 역량 및 재교육 전망",
+  "category": "technology_curriculum",
+  "priority": "B",
+  "priority_reason": "AI 활용능력과 분석·창의·협업 역량, 재교육·직무재설계의 국제 고용주 전망을 교육과정 설계에 참고할 수 있으나 국내·지역 직접 정책은 아님",
+  "first_seen_at": "2026-12-04T08:01:55+09:00",
+  "last_verified_at": "2026-12-04T08:05:23+09:00",
+  "published_date": "2026-12-03",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "new_24h",
+  "change_status": "new",
+  "organizations": ["World Economic Forum"],
+  "regions": ["해외", "55개 경제권"],
+  "sectors": ["전 산업", "고용", "교육훈련"],
+  "keywords": ["AI 리터러시", "재교육", "직무재설계", "분석적 사고", "창의성", "협업", "비전통 교육경로"],
+  "program_year": 2027,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "세계경제포럼의 보고서는 55개 경제권·28개 산업의 1,500개 이상 고용주와 2,400만 명 이상 근로자를 포괄한 조사에 기반해 2027~2032년 전망을 제시한다.",
+      "source_urls": ["https://www.weforum.org/publications/the-future-of-jobs-report-2027"],
+      "evidence_locator": "공식 보고서 소개와 표본 설명",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "응답 고용주의 60%는 AI가 조직 성장에 영향을 줄 것으로 봤고, 향후 5년 내 핵심 역량의 40%가 바뀔 것으로 예상했다.",
+      "source_urls": ["https://www.weforum.org/publications/the-future-of-jobs-report-2027"],
+      "evidence_locator": "공식 페이지의 AI 영향·기술 변화 요약",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F3",
+      "text": "2027년 핵심 역량 상위에는 AI 리터러시와 AI·자동화·데이터 적용이 포함됐지만 상위 10개 중 7개는 회복탄력성, 분석적 사고, 창의성, 협업, 호기심, 리더십 등 비기술 역량이었다.",
+      "source_urls": ["https://www.weforum.org/publications/the-future-of-jobs-report-2027"],
+      "evidence_locator": "공식 페이지의 skills 요약",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F4",
+      "text": "100명 중 64명에게 훈련이 필요하다는 응답과 함께 직무 재설계 59%, 내부 전환 50%, 비전통 교육경로 활용 35%가 제시됐다.",
+      "source_urls": ["https://www.weforum.org/publications/the-future-of-jobs-report-2027"],
+      "evidence_locator": "공식 페이지의 training·workforce strategy 요약",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Future of Jobs Report 2027",
+      "publisher": "World Economic Forum",
+      "source_type": "official_report",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027",
+      "normalized_url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027",
+      "published_date": "2026-12-03",
+      "accessed_at": "2026-12-04T08:05:23+09:00",
+      "verification_scope": "발표일·표본·AI 영향·역량·훈련·직무전략 수치를 공식 보고서 페이지 본문에서 확인",
+      "evidence_locator": "공식 보고서 요약 본문"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": null,
+    "deadline": null,
+    "application_url": null,
+    "current_status": "not_applicable",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "AI 리터러시·자동화·데이터 적용과 분석·창의·협업을 함께 교육·평가하는 역량체계의 참고 근거",
+    "interpretations": [
+      "AI 도구 활용만이 아니라 실제 직무·데이터 적용과 비기술 역량을 함께 증빙할 필요가 있다.",
+      "국제 고용주 설문 전망이므로 국내·충북 기업의 확정 수요나 실현 성과로 해석할 수 없다."
+    ],
+    "proposed_action": "AI 기술역량과 분석·창의·협업을 이중 축으로 둔 프로젝트 평가표를 개념 검토",
+    "prerequisites": ["국내·충북 기업 수요조사", "학습성과·평가기준 설정", "교원·평가자 확보", "학칙·사업지침·예산 검토"],
+    "limitations": ["국제 설문 기반 전망", "산업·국가별 요구 차이가 큼", "사업단 참여자 성과를 측정한 자료가 아님"]
+  },
+  "development": {
+    "use_cases": ["신규사업기획", "교육과정", "비교과", "산학프로젝트", "기업수요조사", "성과관리"],
+    "transferable_mechanism": "AI 리터러시·자동화·데이터 적용과 분석·창의·협업을 역량표로 구성하고 기업과제의 문제정의·산출물·검증·회고·기업 피드백으로 증빙",
+    "evidence_fact_ids": ["F1", "F2", "F3", "F4"],
+    "candidate_partners": [],
+    "resource_requirements": ["역량진단 도구", "기업과제·평가자", "교원 공동설계 시간", "성과관리 체계"],
+    "eligibility_checks": ["국내 사업지침상 교육·성과관리 범위", "학칙상 교과·비교과 평가 반영 가능성"],
+    "evidence_gaps": ["국내·충북 기업별 역량 우선순위", "학생 수준별 학습성과", "교육비용과 효과"],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": ["NEWS-20261202-004"],
+  "report_paths": ["reports/2026/12/2026-12-04.md"],
+  "changes": [
+    {
+      "changed_at": "2026-12-04T08:05:23+09:00",
+      "run_id": "20261204T080155+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "기존 색인·Page에서 동일 URL·보고서를 확인하지 못했고 공식 원문을 검증함",
+      "source_urls": ["https://www.weforum.org/publications/the-future-of-jobs-report-2027"]
+    }
+  ]
+}

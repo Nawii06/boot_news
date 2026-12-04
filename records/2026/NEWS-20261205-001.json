@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261205-001",
+  "title": "산업통상부·LG 상생형 로봇 데이터팩토리와 전주기 데이터 전략",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "로봇 데이터의 표준·품질·보안·현장 실증과 전문인력 연계를 공식 정책·기업 협력 원문으로 확인할 수 있으나 직접 사업 공고는 아님",
+  "first_seen_at": "2026-12-05T08:02:38+09:00",
+  "last_verified_at": "2026-12-05T08:06:51+09:00",
+  "published_date": "2026-12-03",
+  "modified_date": null,
+  "event_date": "2026-12-03",
+  "effective_date": null,
+  "freshness": "supplement_72h",
+  "change_status": "new",
+  "organizations": ["산업통상부", "LG전자", "M.AX 얼라이언스"],
+  "regions": ["서울", "전국"],
+  "sectors": ["AI로봇", "Physical AI", "제조AX", "로봇 데이터"],
+  "keywords": ["로봇 데이터팩토리", "데이터 표준", "데이터 품질", "국가 제조데이터 라이브러리", "보안등급", "현장 실증", "전문인력"],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "산업통상부와 LG전자는 2026년 12월 3일 상생형 로봇 데이터팩토리를 열고 로봇 데이터 전략 발표와 로봇산업 발전 업무협약 체결을 진행했다.",
+      "source_urls": ["https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172489/view"],
+      "evidence_locator": "보도자료 등록일과 본문 개소식·전략·협약 설명",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "LG전자는 데이터팩토리 일부를 로봇 스타트업·대학 등에 개방하고 9개 산업군·30개 표준공정에서 2030년까지 범용 로봇 동작 데이터 6만 시간분을 공동 생산할 계획이며, 생산 데이터는 M.AX 얼라이언스 로봇 분과 참여기관에 무상 제공할 계획이다.",
+      "source_urls": ["https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172489/view"],
+      "evidence_locator": "보도자료 본문 데이터팩토리 생산·공개 계획",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F3",
+      "text": "산업통상부는 2027년부터 10대 업종 특화 데이터팩토리를 추가 구축해 300개 핵심공정 데이터를 생산하고 약 1,700대 범부처 공공보급 로봇의 운용데이터 수집체계를 구축할 계획이다.",
+      "source_urls": ["https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172489/view"],
+      "evidence_locator": "보도자료 본문 대규모 양산·범부처 연계 수집 계획",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F4",
+      "text": "정책은 표준화·수집·관리·활용·확산·고도화를 전주기로 연결하고, 국가 제조데이터 라이브러리 집적과 보안등급·클린룸 수준 관리, 지역 제조AX 현장인력·로봇 특성화대학원 인력의 사업 참여를 계획한다.",
+      "source_urls": ["https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172489/view"],
+      "evidence_locator": "보도자료 본문 전주기 전략·집적보안·전문인력 생태계 항목",
+      "claim_type": "announced_plan"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI 로봇 ‘데이터 병목’ 뚫는다...상생형 데이터 팩토리 개소·전주기 로봇데이터 전략 시동",
+      "publisher": "산업통상부",
+      "source_type": "government_official",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172489/view",
+      "normalized_url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172489/view",
+      "published_date": "2026-12-03",
+      "accessed_at": "2026-12-05T08:06:51+09:00",
+      "verification_scope": "등록일·사건일, 참여기관, 데이터 규모·분야·기간, 전주기 전략, 보안·인력·협약 계획을 공식 본문에서 확인",
+      "evidence_locator": "보도자료 본문"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": "신청 공고가 아니며 데이터 참여·이용 지원조건은 공식 보도자료에서 확인되지 않음",
+    "deadline": null,
+    "application_url": null,
+    "current_status": "not_applicable",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "로봇·제조AI 프로젝트에서 데이터 표준·품질·보안·학습·실증을 하나의 수명주기로 설계할 정책·산업 근거",
+    "interpretations": [
+      "AI로봇 교육을 모델 개발에 한정하지 않고 표준 작업정의부터 데이터 품질·보안·현장검증까지 연결할 필요를 시사한다.",
+      "발표된 계획으로 실제 데이터 생산량·접근성·교육성과는 아직 확인되지 않았다."
+    ],
+    "proposed_action": "지역 제조·모빌리티 과제 1건을 대상으로 표준 작업분류·수집 프로토콜·데이터카드·품질·보안·검증 산출물을 만드는 소규모 프로젝트를 개념 검토",
+    "prerequisites": ["기업 데이터 제공·사용협약", "개인정보·영업비밀·저작권 검토", "로봇·센서·저장공간·GPU 확보", "교원·평가자·예산 검토", "학칙·사업지침 적합성 확인"],
+    "limitations": ["M.AX 얼라이언스 데이터의 대학별 이용자격·라이선스·비용 미확인", "계획을 실제 생산·보급 성과로 볼 수 없음"]
+  },
+  "development": {
+    "use_cases": ["신규사업기획", "교육과정", "비교과", "산학프로젝트", "기업수요조사", "성과관리"],
+    "transferable_mechanism": "표준 작업정의-수집-메타데이터·품질-보안·권한-학습·검증-현장 실증·재수집을 프로젝트 수명주기와 증빙으로 전환",
+    "evidence_fact_ids": ["F1", "F2", "F3", "F4"],
+    "candidate_partners": [],
+    "resource_requirements": ["로봇·센서 실습환경", "데이터 저장공간·GPU", "데이터 품질·보안 평가자", "기업 현장과제"],
+    "eligibility_checks": ["M.AX 얼라이언스·데이터팩토리 참여 또는 이용자격", "기업 데이터 사용·공개 범위", "사업비·학칙상 프로젝트 운영 가능성"],
+    "evidence_gaps": ["공식 참여 신청경로", "데이터 라이선스·비용", "충북 기업 대상 현장수요", "실제 데이터 생산·활용 성과"],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": [],
+  "report_paths": ["reports/2026/12/2026-12-05.md"],
+  "changes": [
+    {
+      "changed_at": "2026-12-05T08:06:51+09:00",
+      "run_id": "20261205T080238+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "72시간 보완기간의 공식 원문을 확인했고 기존 색인·Page에서 동일 URL·사건을 찾지 못함",
+      "source_urls": ["https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172489/view"]
+    }
+  ]
+}

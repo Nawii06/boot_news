@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261205T080238+0900",
+  "scheduled_at": "2026-12-05T08:00:00+09:00",
+  "cutoff_at": "2026-12-05T08:00:00+09:00",
+  "started_at": "2026-12-05T08:02:38+09:00",
+  "collection_completed_at": "2026-12-05T08:06:51+09:00",
+  "search_window": {
+    "start": "2026-12-04T08:00:00+09:00",
+    "end": "2026-12-05T08:00:00+09:00"
+  },
+  "supplement_windows": [
+    {
+      "name": "supplement_72h",
+      "start": "2026-12-02T08:00:00+09:00",
+      "end": "2026-12-05T08:00:00+09:00",
+      "reason": "기본 24시간 내 직접 사업·지역 핵심자료가 제한적이어서 전국 정책·대학 공동교육·기업 직무수요·해외 공식자료를 보완 조사"
+    }
+  ],
+  "search_status": "completed_with_gaps",
+  "queries": [
+    {"scope": "direct_local", "query": "2026년 12월 4일 국립한국교통대학교 AI 부트캠프 인공지능 공지", "status": "completed", "adopted": 0},
+    {"scope": "direct_policy", "query": "2026년 12월 4일 첨단산업 인재양성 부트캠프 AI 교육부 KIAT 공고 운영 선정", "status": "completed", "adopted": 0},
+    {"scope": "regional", "query": "2026년 12월 4일 충북 충주 AI 인재양성 제조AX 산학협력", "status": "completed", "adopted": 0},
+    {"scope": "national_policy", "query": "2026년 12월 4일 AI 인재양성 대학 기업 공동교육 RISE 현장실습", "status": "completed", "adopted": 0},
+    {"scope": "universities_rise", "query": "site:ac.kr 2026-12-04 AI 인재양성 RISE 공동교육 현장실습", "status": "completed_with_verification_failure", "adopted": 0},
+    {"scope": "government", "query": "site:go.kr 2026-12-04 AI 인재양성 제조AX 로봇 모빌리티", "status": "completed", "adopted": 1},
+    {"scope": "industry", "query": "2026년 12월 4일 제조AX 로봇 철도 항공 자율주행 모빌리티 AI 인력수요", "status": "completed", "adopted": 1},
+    {"scope": "jobs", "query": "2026년 12월 4일 공식 채용 AI 엔지니어 제조 로봇 자율주행 모빌리티 신입 인턴", "status": "completed", "adopted": 1},
+    {"scope": "jobs_official", "query": "site:careers.mobis.com 2026 12 로보틱스 신입 연구직", "status": "completed", "adopted": 1},
+    {"scope": "international", "query": "December 4 2026 official AI workforce university industry robotics mobility skills", "status": "completed", "adopted": 0},
+    {"scope": "international_eu", "query": "site:europa.eu December 4 2026 AI skills workforce university industry", "status": "completed", "adopted": 0},
+    {"scope": "international_oecd", "query": "site:oecd.org December 4 2026 artificial intelligence skills jobs", "status": "completed", "adopted": 0},
+    {"scope": "international_university", "query": "site:edu December 4 2026 AI industry partnership internship robotics", "status": "completed_with_verification_failure", "adopted": 0}
+  ],
+  "checked_official_sites": [
+    {"site": "국립한국교통대학교", "scope": "직접 관련 공지", "result": "기준시각 전 채택 가능한 신규 공식 원문 미확인; 12월 3일 LEAD 클래스는 기존 이슈와 중복"},
+    {"site": "교육부·KIAT", "scope": "부트캠프 공고·지침·선정", "result": "기준시각 전 신규 핵심 변경 미확인"},
+    {"site": "충청북도·충주시·충북과학기술혁신원", "scope": "지역 AI·제조AX·인재양성", "result": "기준시각 전 채택 가능한 신규 공식자료 미확인"},
+    {"site": "산업통상부", "scope": "전국 로봇·제조AX 정책·산업", "result": "상생형 로봇 데이터팩토리와 전주기 로봇 데이터 전략 공식 원문 확인"},
+    {"site": "인천대학교 RISE", "scope": "타 지역 AI로봇 공동교육", "result": "검색결과에서 신청기간을 확인했으나 공식 상세 본문 접근 실패"},
+    {"site": "현대모비스 Careers", "scope": "국내 로봇·모빌리티 인력수요·채용", "result": "신입 모터설계·회로설계 상세 원문의 직무·자격·상태·마감 확인"},
+    {"site": "Cedefop·EU", "scope": "해외 AI·직업교육", "result": "12월 3~4일 행사 의제는 확인했으나 기준시각 전 결과자료 없음"},
+    {"site": "Princeton Robotics", "scope": "해외 대학 AI·로봇 교육", "result": "12월 4일 세미나를 확인했으나 인력양성 프로그램·산학운영 성과가 아니어서 미채택"},
+    {"site": "Michigan Space Grant Consortium", "scope": "해외 대학-산업 인턴십", "result": "AI 분야 일경험 공고를 확인했으나 게시일과 이번 회차의 신규성·긴급성을 확인하지 못해 미채택"}
+  ],
+  "verification_failures": [
+    {"url": "https://indigo.inu.ac.kr/linc/online/edu_view.do?edu_pbanc_sn=75", "reason": "검색결과에서 신청기간과 AI로봇 공동교육 개요를 확인했으나 공식 상세 페이지 본문 접근 실패로 대상·지원·운영구조를 충분히 검증하지 못함"},
+    {"url": "https://up.edu.ph/up-academic-leaders-chart-path-for-ai-ready-graduates/", "reason": "검색결과에서 해외 대학 AI 인재 관련 후보를 확인했으나 공식 원문 접근 실패로 채택하지 않음"}
+  ],
+  "excluded_candidates": [
+    {"url": "https://www.ut.ac.kr/cop/bbs/BBSMSTR_000000001041/selectBoardArticle.do", "reason": "검색결과가 NEWS-20261203-001의 LEAD 클래스 현장실습 사전교육과 같은 사건으로 실질 변경 없음"},
+    {"url": "https://indigo.inu.ac.kr/linc/online/edu_view.do?edu_pbanc_sn=75", "reason": "공식 상세 원문 접근 실패로 신청대상·지원·운영구조 검증 불가"},
+    {"url": "https://www.cedefop.europa.eu/en/events/ai-skills-workplace", "reason": "12월 3~4일 행사 일정·의제만 확인됐고 기준시각 전 검증 가능한 결과자료가 없음"},
+    {"url": "https://ai.princeton.edu/events", "reason": "12월 4일 로봇 학습 세미나는 확인했으나 사업단에 이전 가능한 교육·산학 운영구조나 결과가 확인되지 않음"},
+    {"url": "https://www.mispacegrant.org/updates/", "reason": "AI 분야 인턴십 지원구조는 참고 가능하나 게시일·이번 회차 신규성·즉시 대응 필요성을 확인하지 못함"},
+    {"url": "https://up.edu.ph/up-academic-leaders-chart-path-for-ai-ready-graduates/", "reason": "공식 원문 접근 실패로 핵심 사실 검증 불가"}
+  ],
+  "previous_success_run_id": "20261204T080155+0900",
+  "coverage_gaps": [
+    "교육부·KIAT와 국립한국교통대의 부트캠프 신규 공고·지침·선정 변경은 확인한 검색 범위에서 찾지 못했다.",
+    "충북·충주의 신규 AI 인재양성·제조AX 공식 정책자료를 채택하지 못했다.",
+    "인천대·한라대 AI로봇 공동교육 후보의 공식 상세 원문에 접근하지 못했다.",
+    "국내 채용은 현대모비스 신입 로보틱스 채용회차만 채택 기준을 충족했으며 이를 지역 전체 수요로 일반화할 수 없다.",
+    "해외 정부·국제기구·대학 공식자료에서는 기준시각 전 신규성과 사업단 전용성을 함께 충족한 자료를 채택하지 못했다."
+  ],
+  "coverage_by_scope": {
+    "domestic_government": {"searched": true, "candidates": 2, "adopted": 1, "access_failures": 0, "note": "교육부·KIAT·전국 정책을 교차 검색; 산업통상부 로봇 데이터 전략을 72시간 보완 첫 수집"},
+    "universities": {"searched": true, "candidates": 3, "adopted": 0, "access_failures": 1, "note": "여러 권역 RISE·공동교육·현장실습 검색; 인천대 상세 원문 접근 실패"},
+    "regions": {"searched": true, "candidates": 1, "adopted": 0, "access_failures": 0, "note": "충북·충주 우선 검색; 신규 핵심 공식자료 미확인"},
+    "industry": {"searched": true, "candidates": 2, "adopted": 2, "access_failures": 0, "note": "산업통상부·LG 로봇 데이터 전략과 현대모비스 신입 로보틱스 채용을 공식 원문으로 검증"},
+    "jobs": {"searched": true, "candidates": 2, "adopted": 1, "access_failures": 0, "note": "동일 신입 채용회차의 모터설계·회로설계를 한 이슈로 묶고 직무·역량·상태·마감·대상을 확인; 개인 연락처 미수집"},
+    "international": {"searched": true, "candidates": 4, "adopted": 0, "access_failures": 1, "note": "EU·대학·공식 인턴십 후보를 확인했으나 결과성·신규성·원문 접근 기준으로 미채택"}
+  },
+  "issue_ids": {
+    "NEWS-20261205-001": "new",
+    "NEWS-20261205-002": "new"
+  },
+  "counts": {
+    "collected_new": 2,
+    "event_or_report_new_24h": 0,
+    "supplement_72h_first_collection": 1,
+    "ongoing_notice_first_collection": 1,
+    "updated": 0,
+    "unchanged_or_duplicate": 1,
+    "unprocessed": 0,
+    "excluded_candidates": 6
+  },
+  "report_path": "reports/2026/12/2026-12-05.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-05.md",
+    "records/2026/NEWS-20261205-001.json",
+    "records/2026/NEWS-20261205-002.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261205T080238+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

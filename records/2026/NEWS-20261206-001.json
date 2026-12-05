@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261206-001",
+  "title": "부산대 기업체험형 AI·SW 단기 인턴십 추가모집",
+  "category": "technology_curriculum",
+  "priority": "B",
+  "priority_reason": "학점·비학점 선택, 기업 제안 프로젝트, 현장근무, 결과보고서와 실습비를 결합한 단기 현장경험 구조를 대학 공식 원문으로 확인할 수 있으나 타 대학 전용 공고임",
+  "first_seen_at": "2026-12-06T08:02:31+09:00",
+  "last_verified_at": "2026-12-06T08:05:59+09:00",
+  "published_date": "2026-12-02",
+  "modified_date": null,
+  "event_date": "2027-01-25",
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": ["부산대학교 AI융합교육원", "㈜엘이디소프트", "부산대학교병원 의생명연구원 의학통계부"],
+  "regions": ["부산"],
+  "sectors": ["AI·SW", "IoT 조명", "의료데이터", "현장실습"],
+  "keywords": ["기업체험형 인턴십", "산학협력 프로젝트", "도약수업", "학점연계", "비교과", "결과보고서", "실습비"],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "부산대 AI융합교육원은 정보컴퓨터공학부와 의생명융합공학부 데이터사이언스전공 재학생을 대상으로 ㈜엘이디소프트 2명과 부산대학교병원 의생명연구원 의학통계부 2명 등 총 4명을 추가 모집한다.",
+      "source_urls": ["https://cse.pusan.ac.kr/bbs/cse/2055/1490452/artclView.do"],
+      "evidence_locator": "공식 공지 참여기업·추가모집·수강대상 표와 본문",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "교육기간은 2027년 1월 25일부터 2월 5일까지이며, 주 40시간·1일 8시간·총 10일 80시간 동안 현장실습과 기업 제안 산학협력 프로젝트를 수행한다.",
+      "source_urls": ["https://cse.pusan.ac.kr/bbs/cse/2055/1490452/artclView.do"],
+      "evidence_locator": "공식 공지 교육기간·교육시간·교육내용",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "도약수업 참여자는 무료 수강과 일반선택 2학점을, 비교과 참여자는 비학점 인턴십을 적용받으며 공통 실습비는 1인당 55만 원이다. 참가자는 주간 활동보고서와 산학협력 프로젝트 결과보고서를 제출한다.",
+      "source_urls": ["https://cse.pusan.ac.kr/bbs/cse/2055/1490452/artclView.do"],
+      "evidence_locator": "공식 공지 보고서 제출·지원사항",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F4",
+      "text": "신청 마감일은 2026년 12월 6일이며 마감시각은 공개되지 않았다. 12월 6일 이후 신청자는 도약수업을 선택할 수 없고 비교과 인턴십으로만 접수된다.",
+      "source_urls": ["https://cse.pusan.ac.kr/bbs/cse/2055/1490452/artclView.do"],
+      "evidence_locator": "공식 공지 참여유형·신청기한",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "[추가모집] 2026학년도 겨울도약수업 기업체험형 단기 인턴십 참가자 모집 안내",
+      "publisher": "부산대학교",
+      "source_type": "official_university_notice",
+      "url": "https://cse.pusan.ac.kr/bbs/cse/2055/1490452/artclView.do",
+      "normalized_url": "https://cse.pusan.ac.kr/bbs/cse/2055/1490452/artclView.do",
+      "published_date": "2026-12-02",
+      "accessed_at": "2026-12-06T08:05:59+09:00",
+      "verification_scope": "게시일, 대상, 기업·인원, 신청상태·마감일, 교육기간·시간·내용, 학점·비교과, 실습비와 결과보고서를 공식 본문에서 확인",
+      "evidence_locator": "공식 공지 본문 14~124행"
+    }
+  ],
+  "notice": {
+    "eligibility": "부산대학교 정보컴퓨터공학부 또는 의생명융합공학부 데이터사이언스전공 재학생. 2027년 2월 졸업예정자는 비교과만 가능.",
+    "support": "도약수업은 무료 수강·일반선택 2학점·식비 20만 원, 비교과는 비학점·AI 구독 활용비, 공통 실습비 1인당 55만 원",
+    "deadline": "2026-12-06",
+    "application_url": "https://forms.gle/DDKMWZ6yuiS9dbbp6",
+    "current_status": "open_at_cutoff_deadline_time_unspecified",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "장기 현장실습 전 탐색형 프로그램으로 기업 문제·현장근무·학점 또는 비교과·산출물·학생지원을 결합한 운영모델을 보여주는 타 대학 사례",
+    "interpretations": [
+      "짧은 10일 과정에서도 기업 제안 프로젝트와 활동·결과보고서를 함께 요구해 현장경험과 성과증빙을 연결한다.",
+      "단일 대학·4명 규모의 추가모집이므로 교육효과나 취업성과를 입증하지 않으며 국립한국교통대 학생이 지원할 수 없다."
+    ],
+    "proposed_action": "지역 제조·모빌리티·공공기관 과제 1건을 1~2주 기업체험형 프로젝트로 구성할 수 있는지 개념 검토",
+    "prerequisites": ["기업 수요·지도인력 확인", "학점·비교과 인정 규정", "실습생 지위·보험·안전 기준", "실습비·식비·AI 도구비와 사업비 지침", "결과물 권리·보안", "성과증빙 기준"],
+    "limitations": ["부산대 전용 공고로 국립한국교통대 학생 지원 불가", "실습 성과·취업 연계 결과 미확인", "마감시각 미공개"]
+  },
+  "development": {
+    "use_cases": ["교육과정", "비교과", "산학프로젝트", "현장실습인턴십", "학생지원", "성과관리"],
+    "transferable_mechanism": "기업 제안 문제-단기 현장근무·프로젝트-학점 또는 비교과-활동·결과보고서-실습비·성과증빙을 하나의 운영 흐름으로 결합",
+    "evidence_fact_ids": ["F1", "F2", "F3", "F4"],
+    "candidate_partners": [],
+    "resource_requirements": ["기업 지도자", "1~2주 현장과제", "학생지원비", "보험·안전관리", "과제·결과물 평가체계"],
+    "eligibility_checks": ["대학 학점·비교과 규정", "사업비 집행기준", "현장실습 관련 법·보험·안전", "학생 선발·참여자격", "기업 보안·지식재산 조건"],
+    "evidence_gaps": ["국립한국교통대 학사·사업비 적용 가능성", "충북·충주 기업의 단기과제 수요", "참여학생 학습·취업 성과"],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": [],
+  "report_paths": ["reports/2026/12/2026-12-06.md"],
+  "changes": [
+    {
+      "changed_at": "2026-12-06T08:05:59+09:00",
+      "run_id": "20261206T080231+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "7일 이내 진행 중 공식 대학 공고로서 기존 색인·Page에 동일 URL이 없고 대상·운영구조·지원·마감을 원문으로 확인함",
+      "source_urls": ["https://cse.pusan.ac.kr/bbs/cse/2055/1490452/artclView.do"]
+    }
+  ]
+}

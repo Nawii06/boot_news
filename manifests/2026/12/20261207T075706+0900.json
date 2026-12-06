@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261207T075706+0900",
+  "scheduled_at": "2026-12-07T08:00:00+09:00",
+  "cutoff_at": "2026-12-07T08:00:00+09:00",
+  "started_at": "2026-12-07T07:57:06+09:00",
+  "collection_completed_at": "2026-12-07T08:01:18+09:00",
+  "search_window": {"start": "2026-12-06T08:00:00+09:00", "end": "2026-12-07T08:00:00+09:00"},
+  "supplement_windows": [
+    {"name": "supplement_72h", "start": "2026-12-04T08:00:00+09:00", "end": "2026-12-07T08:00:00+09:00", "reason": "기본 24시간 내 직접 사업·지역 핵심자료가 확인되지 않아 전국 정책·대학 공동교육·기업 직무수요·해외 공식자료를 보완 조사"},
+    {"name": "supplement_7d_ongoing", "start": "2026-11-30T08:00:00+09:00", "end": "2026-12-07T08:00:00+09:00", "reason": "신청기간이 진행 중이거나 교육·산학협력 설계에 재사용 가능한 대학·기업·해외 공식자료 확인"}
+  ],
+  "search_status": "completed_with_gaps",
+  "queries": [
+    {"scope":"direct_local","query":"2026년 12월 6일 국립한국교통대학교 AI 부트캠프 인공지능 공지","status":"completed","adopted":0},
+    {"scope":"direct_policy","query":"2026년 12월 6일 첨단산업 인재양성 부트캠프 AI 교육부 KIAT 공고 운영 선정","status":"completed","adopted":0},
+    {"scope":"regional","query":"2026년 12월 6일 충북 충주 AI 인재양성 제조AX 산학협력","status":"completed","adopted":0},
+    {"scope":"national_policy","query":"2026년 12월 6일 AI 인재양성 대학 기업 공동교육 RISE 현장실습","status":"completed","adopted":1},
+    {"scope":"industry","query":"2026년 12월 6일 제조AX 로봇 자율주행 SDV 인재양성 공식","status":"completed","adopted":0},
+    {"scope":"universities_rise","query":"2026년 12월 6일 대학 기업 AI 공동교육 현장실습 인턴십 공식","status":"completed","adopted":1},
+    {"scope":"jobs","query":"2026년 12월 6일 AI 채용 공고 머신러닝 로봇 자율주행 철도 항공 공식","status":"completed","adopted":0},
+    {"scope":"government_official","query":"site:go.kr OR site:ac.kr 2026-12-06 AI 인재양성 제조AI 로봇 모빌리티","status":"completed","adopted":0},
+    {"scope":"jobs_official","query":"site:careers.hyundai.com 2026 12 AI 로봇 자율주행 채용","status":"completed","adopted":0},
+    {"scope":"jobs_public","query":"site:recruit.korail.com OR site:airport.kr AI 채용 2026 12","status":"completed","adopted":0},
+    {"scope":"international","query":"December 6 2026 official university industry AI robotics training","status":"completed","adopted":1},
+    {"scope":"international_jobs","query":"December 6 2026 official AI jobs robotics autonomous mobility careers","status":"completed","adopted":0},
+    {"scope":"direct_policy_crosscheck","query":"site:moe.go.kr OR site:kiat.or.kr 첨단산업 인재양성 부트캠프 2026. 12. 6 OR 2026. 12. 7","status":"completed","adopted":0},
+    {"scope":"universities_crosscheck","query":"site:ac.kr AI 공동교육 2026. 12. 6 OR 2026. 12. 7 현장실습","status":"completed","adopted":0},
+    {"scope":"international_eu_oecd","query":"site:europa.eu OR site:oecd.org December 2026 AI skills robotics workforce university industry","status":"completed","adopted":0},
+    {"scope":"international_universities","query":"site:edu OR site:ac.uk December 6 2026 AI robotics industry training university","status":"completed","adopted":1}
+  ],
+  "checked_official_sites": [
+    {"site":"국립한국교통대학교","scope":"직접 관련 공지","result":"기준시각 전 채택 가능한 신규 공식 원문 미확인"},
+    {"site":"교육부·KIAT","scope":"부트캠프 공고·지침·선정","result":"기준시각 전 신규 핵심 변경 미확인"},
+    {"site":"충청북도·충주시·충북과학기술혁신원","scope":"지역 AI·제조AX·인재양성","result":"기준시각 전 채택 가능한 신규 핵심 공식자료 미확인"},
+    {"site":"인천대학교 RISE 인디고플랫폼","scope":"다대학·기업 공동교육","result":"대상·기간·수강료·Isaac Sim/Lab·현장교육·신청상태를 공식 원문으로 확인"},
+    {"site":"부산대학교 AI융합교육원","scope":"타대학 AI 현장실습","result":"기업체험형 단기 인턴십은 기존 NEWS-20261206-001과 동일해 중복 처리"},
+    {"site":"현대모비스 Careers","scope":"국내 로봇·모빌리티 인력수요·채용","result":"로봇 핸즈·액추에이터·모터·회로 직무의 상태·마감·대상을 확인했으나 기존 채용회차와 동일해 중복 처리"},
+    {"site":"산업통상부","scope":"제조AX·로봇 산업정책","result":"12월 3일 로봇 데이터팩토리·데이터 전략은 기존 NEWS-20261205-001과 동일"},
+    {"site":"Heriot-Watt University·The National Robotarium","scope":"해외 AI·로봇 산업교육","result":"신경망 안전 CPD의 대상·선수역량·교과·실습·비용·수료조건을 공식 원문으로 확인"},
+    {"site":"OECD","scope":"해외 AI 고용·역량·대학-산업 협력","result":"12월 1일 AI 고용영향 자료는 기존 NEWS-20261202-004와 같은 조사근거이며 12월 8일 신규 정책브리프는 기준시각 이후 공개 예정"},
+    {"site":"European Commission JRC·ETF","scope":"해외 AI 역량정책","result":"유럽 역량 관측·AI 시대 역량자료를 확인했으나 이번 회차에 사업단으로 이전 가능한 구체 교육·산학 운영조건은 채택하지 않음"}
+  ],
+  "verification_failures": [],
+  "excluded_candidates": [
+    {"url":"https://rnd.incheon.ac.kr/linc/online/edu_view.do?edu_pbanc_sn=75","reason":"구형 호스트 상세 URL은 접근 실패했으나 동일 인천대 공식 canonical 페이지에서 본문 검증을 완료함"},
+    {"url":"https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172084/view","reason":"12월 3일 로봇 데이터팩토리·데이터 전략은 기존 NEWS-20261205-001과 동일한 사건·근거"},
+    {"url":"https://bce.pusan.ac.kr/bbs/bce/220/1490453/artclView.do","reason":"기업체험형 단기 인턴십은 기존 NEWS-20261206-001과 동일하고 12월 6일 마감"},
+    {"url":"https://careers.mobis.com/jobs?duty=12&dutyNm=HW","reason":"로보틱스 12월 채용은 기존 NEWS-20261204-001·NEWS-20261205-002와 동일한 채용회차이며 마감·상태의 실질 변경 없음"},
+    {"url":"https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html","reason":"기존 NEWS-20261202-004와 동일한 2026 OECD AI 고용 조사에 기반해 실질 갱신 없이 unchanged 처리"},
+    {"url":"https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html","reason":"2026-12-08 공개 예정으로 기준시각 이후 자료여서 본회차 확정에서 제외"},
+    {"url":"https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/european-skills-observatory-jrc-evidence-helps-define-trends-and-forecast-2026-12-02_en","reason":"역량관측 체계 발표는 확인했으나 AI·로봇·모빌리티 교육과 대학-기업 운영조건이 구체화되지 않음"},
+    {"url":"https://www.remjobs.works/company/waymo","reason":"채용 집계 사이트로 기업 공식 원문이 아니며 개별 직무의 상태·마감·대상을 공식 페이지에서 확인하지 못함"}
+  ],
+  "previous_success_run_id": "20261206T080231+0900",
+  "coverage_gaps": [
+    "교육부·KIAT와 국립한국교통대의 부트캠프 신규 공고·지침·선정 변경은 확인한 검색 범위에서 찾지 못했다.",
+    "충북·충주의 신규 AI 인재양성·제조AX 공식 정책자료를 채택하지 못했다.",
+    "국내 기업·공공기관 채용은 기존 색인과 다른 신규 AI·로봇·모빌리티 공고를 공식 원문으로 채택하지 못했다.",
+    "철도·항공 분야 공식 채용은 기준시각 전 직무·요구역량·상태·마감을 함께 확인한 신규 적격 공고를 채택하지 못했다.",
+    "인천 공동교육은 타 대학 학생 전용이고 Heriot-Watt 과정은 해외 유료 대면과정이므로 국립한국교통대 적용에는 학사·사업비·장비·안전·콘텐츠 권리 확인이 필요하다.",
+    "Heriot-Watt 대학 발표와 과정 페이지의 조기등록 연도가 충돌해 신청 전 주최기관 확인이 필요하다."
+  ],
+  "coverage_by_scope": {
+    "domestic_government":{"searched":true,"candidates":4,"adopted":0,"access_failures":0,"note":"교육부·KIAT·산업부·지역 공식자료 교차 검색; 신규 핵심 변경 미확인 또는 기존 이슈와 중복"},
+    "universities":{"searched":true,"candidates":5,"adopted":1,"access_failures":1,"note":"인천·강원·부산·대구·서울 등 여러 권역의 공동교육·현장실습·RISE 후보 확인; 인천 다대학 Physical AI 과정 1건 채택, 구형 호스트 1건은 canonical 페이지로 대체 검증"},
+    "regions":{"searched":true,"candidates":2,"adopted":0,"access_failures":0,"note":"충북·충주 우선 검색; 기준시각 전 신규 핵심자료 미확인"},
+    "industry":{"searched":true,"candidates":4,"adopted":0,"access_failures":0,"note":"제조AX·로봇·모빌리티 공식자료 확인; 기존 이슈와 중복 또는 교육연계 근거 부족"},
+    "jobs":{"searched":true,"candidates":4,"adopted":0,"access_failures":0,"note":"현대모비스 공식 채용에서 직무·상태·마감·대상을 확인했으나 기존 회차와 중복; 철도·항공 신규 적격 공식공고 미확인, 개인 연락처 미수집"},
+    "international":{"searched":true,"candidates":6,"adopted":1,"access_failures":0,"note":"OECD·EU·영국 대학·National Robotarium 공식자료 확인; 영국 신경망 안전 CPD 1건 채택, OECD 12월 8일 자료는 기준시각 이후로 제외"}
+  },
+  "issue_ids": {"NEWS-20261207-001":"new", "NEWS-20261207-002":"new"},
+  "counts": {"collected_new":2,"event_or_report_new_24h":0,"supplement_72h_first_collection":0,"supplement_7d_ongoing_first_collection":2,"updated":0,"unchanged_or_duplicate":4,"unprocessed":0,"excluded_candidates":8},
+  "report_path": "reports/2026/12/2026-12-07.md",
+  "changed_paths": ["reports/2026/12/2026-12-07.md","records/2026/NEWS-20261207-001.json","records/2026/NEWS-20261207-002.json","indexes/2026-12.md","manifests/2026/12/20261207T075706+0900.json"],
+  "archive_intent": "prepared"
+}

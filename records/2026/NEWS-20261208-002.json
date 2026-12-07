@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261208-002",
+  "title": "인천대·울산대 초광역 피지컬 AI 해커톤",
+  "category": "technology_curriculum",
+  "priority": "B",
+  "priority_reason": "기업 탐방과 라즈베리파이·YOLO·MQTT 기반 자율주행 로봇 통합프로젝트를 초광역 RISE 공동교육으로 묶은 공식 사례이나 타 대학 학생 전용 프로그램임",
+  "first_seen_at": "2026-12-08T07:59:31+09:00",
+  "last_verified_at": "2026-12-08T08:02:53+09:00",
+  "published_date": "2026-12-03",
+  "modified_date": "2026-12-03",
+  "event_date": "2026-12-22",
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": ["인천대학교 앵커(RISE)사업단", "울산대학교 앵커사업단"],
+  "regions": ["인천", "울산"],
+  "sectors": ["Physical AI", "자율주행 로봇", "모빌리티"],
+  "keywords": ["초광역 공동교육", "기업 탐방", "Raspberry Pi", "YOLO", "MQTT", "IoT", "팀 프로젝트"],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "인천대학교는 2026년 12월 3일 인천대 앵커(RISE)사업단과 울산대 앵커사업단이 공동 운영하는 초광역 피지컬 AI 해커톤을 공지했다.",
+      "source_urls": ["https://sonas.inu.ac.kr/inu/1518/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW51JTJGMjYxMSUyRjQzNDEzMCUyRmFydGNsVmlldy5kbyUzRg%3D%3D"],
+      "evidence_locator": "인천대학교 공식 공지 315~341행",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "행사는 2026년 12월 22일부터 24일까지 2박 3일로 운영되며 인천대 재학생 20명과 울산대 학생 20명, 총 40명이 참여하고 행사 당일 2인 1팀을 구성한다.",
+      "source_urls": ["https://sonas.inu.ac.kr/inu/1518/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW51JTJGMjYxMSUyRjQzNDEzMCUyRmFydGNsVmlldy5kbyUzRg%3D%3D"],
+      "evidence_locator": "인천대학교 공식 공지 345~352행",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F3",
+      "text": "프로그램은 울산 지역기업 탐방, 라즈베리파이 기반 자율주행 기초, YOLO 객체인식·자율주차, MQTT 기반 IoT 통신, 팀별 통합 자율주행 프로젝트와 최종 챌린지로 구성된다.",
+      "source_urls": ["https://sonas.inu.ac.kr/inu/1518/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW51JTJGMjYxMSUyRjQzNDEzMCUyRmFydGNsVmlldy5kbyUzRg%3D%3D"],
+      "evidence_locator": "인천대학교 공식 공지 353~361행",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F4",
+      "text": "인디고플랫폼은 수강료를 무료로 표시하고 신청기간을 2026년 12월 1일 00:00부터 12월 11일 11:00까지로 안내하지만 대학 공식 공지 본문은 12월 9일까지로 적어 마감일이 불일치한다.",
+      "source_urls": ["https://sonas.inu.ac.kr/inu/1518/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW51JTJGMjYxMSUyRjQzNDEzMCUyRmFydGNsVmlldy5kbyUzRg%3D%3D", "https://indigo.inu.ac.kr/linc/online/edu_view.do?edu_pbanc_sn=77"],
+      "evidence_locator": "인천대학교 공식 공지 363~367행; 인디고플랫폼 신청기간·수강료 표시",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "[모집] 인천대학교-울산대학교 초광역 피지컬 AI 해커톤",
+      "publisher": "인천대학교",
+      "source_type": "official_university_notice",
+      "url": "https://sonas.inu.ac.kr/inu/1518/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW51JTJGMjYxMSUyRjQzNDEzMCUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
+      "normalized_url": "https://sonas.inu.ac.kr/inu/1518/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW51JTJGMjYxMSUyRjQzNDEzMCUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
+      "published_date": "2026-12-03",
+      "accessed_at": "2026-12-08T08:02:53+09:00",
+      "verification_scope": "발표·수정일, 주최, 대상·인원·행사일, 기업탐방·기술실습·팀프로젝트 구성, 본문 마감일 확인",
+      "evidence_locator": "공식 공지 315~367행"
+    },
+    {
+      "title": "인천대학교-울산대학교 초광역 피지컬 AI 해커톤",
+      "publisher": "인천대학교 RISE 인디고플랫폼",
+      "source_type": "official_university_application_page",
+      "url": "https://indigo.inu.ac.kr/linc/online/edu_view.do?edu_pbanc_sn=77",
+      "normalized_url": "https://indigo.inu.ac.kr/linc/online/edu_view.do?edu_pbanc_sn=77",
+      "published_date": null,
+      "accessed_at": "2026-12-08T08:02:53+09:00",
+      "verification_scope": "접수상태, 신청기간, 행사기간, 수강료, 프로그램 개요 확인",
+      "evidence_locator": "공식 신청 페이지 검색·상세 본문"
+    }
+  ],
+  "notice": {
+    "eligibility": "인천대학교 재학생(학과·학년 제한 없음); 울산대학교 참여학생 별도 선발로 총 40명",
+    "support": "2박 3일 기업탐방·라즈베리파이·YOLO·MQTT·자율주행 통합 프로젝트; 인디고플랫폼 수강료 무료 표시",
+    "deadline": "2026-12-09",
+    "application_url": "https://indigo.inu.ac.kr/linc/online/edu_view.do?edu_pbanc_sn=77",
+    "current_status": "open_at_cutoff_deadline_conflict",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "기업 탐방으로 현장 맥락을 제공한 뒤 비전·통신·제어를 자율주행 로봇 미션으로 통합하는 초광역 RISE 단기 공동교육 사례",
+    "interpretations": [
+      "기술요소를 개별 실습으로 끝내지 않고 최종 자율주행 챌린지에서 통합하도록 설계한 점은 모빌리티 비교과의 산출물 구조로 참고할 수 있다.",
+      "타 대학 학생 전용이며 기업의 실제 과제·데이터 제공 범위, 평가루브릭과 교육성과는 공개되지 않았다."
+    ],
+    "proposed_action": "기업 현장 문제 소개-센서·비전·통신 모듈 실습-통합 주행 챌린지의 3단계 2~3일 비교과 파일럿을 개념 검토",
+    "prerequisites": ["로봇·센서·네트워크 장비", "실습 안전관리", "지도교원·기업 멘토", "비교과 승인", "평가루브릭", "장소·숙박·이동", "사업비 집행 가능성"],
+    "limitations": ["국립한국교통대 학생 지원 불가", "공식 페이지 간 마감일 불일치", "기업 실제 과제·데이터 범위 미공개", "성과·비용·평가 세부 미공개"]
+  },
+  "development": {
+    "use_cases": ["교육과정", "비교과", "산학프로젝트", "기업수요조사"],
+    "transferable_mechanism": "초광역 대학 공동모집-기업 탐방-비전·통신·제어 모듈 실습-팀 통합 자율주행 프로젝트-챌린지를 단기 집중교육으로 결합",
+    "evidence_fact_ids": ["F1", "F2", "F3", "F4"],
+    "candidate_partners": [],
+    "resource_requirements": ["Raspberry Pi 기반 로봇", "카메라·센서", "YOLO·MQTT 실습환경", "주행공간", "기업 탐방·멘토", "안전관리"],
+    "eligibility_checks": ["비교과·학점 연계 규정", "장비·숙박·이동비 집행", "기업 탐방 협약", "학생·장비 안전", "데이터·결과물 권리", "초광역 공동운영 협약"],
+    "evidence_gaps": ["세부 시수·강사진", "기업 탐방 대상과 과제", "평가루브릭", "교육비·장비비", "수료·학습성과", "충북·충주 기업 수요"],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": ["NEWS-20261207-001", "NEWS-20261202-003"],
+  "report_paths": ["reports/2026/12/2026-12-08.md"],
+  "changes": [
+    {
+      "changed_at": "2026-12-08T08:02:53+09:00",
+      "run_id": "20261208T075931+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "진행 중 타대학 공동교육 공고를 처음 수집했고 기존 월별 색인·Page에서 동일 사건·URL이 확인되지 않음",
+      "source_urls": ["https://sonas.inu.ac.kr/inu/1518/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW51JTJGMjYxMSUyRjQzNDEzMCUyRmFydGNsVmlldy5kbyUzRg%3D%3D", "https://indigo.inu.ac.kr/linc/online/edu_view.do?edu_pbanc_sn=77"]
+    }
+  ]
+}

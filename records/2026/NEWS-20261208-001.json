@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261208-001",
+  "title": "충북 제조기업 AX 수준진단·컨설팅 수요기업 모집",
+  "category": "policy_region",
+  "priority": "B",
+  "priority_reason": "충북 제조기업의 조직·성과관리·AX 현황과 실증 준비도를 공식 진단하는 진행 중 지역 공고로 기업수요조사와 산학프로젝트 설계에 참고할 수 있으나 대학 직접지원 사업은 아님",
+  "first_seen_at": "2026-12-08T07:59:31+09:00",
+  "last_verified_at": "2026-12-08T08:02:53+09:00",
+  "published_date": "2026-12-01",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": ["산업통상부", "충청북도", "청주시", "충북테크노파크"],
+  "regions": ["충청북도", "청주시"],
+  "sectors": ["제조AX", "첨단 반도체패키징", "스마트제조"],
+  "keywords": ["AX 수준진단", "현장 컨설팅", "성과관리", "실증 방향", "제조기업"],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "충북테크노파크는 산업통상부·충청북도·청주시가 지원하는 충북청주 첨단 반도체패키징분야 AX 실증산단 구축사업과 연계해 충북에 본사 또는 사업장(공장)이 있는 제조기업을 모집한다.",
+      "source_urls": ["https://www.cbtp.or.kr/bbs/view.do?key=2608180019&pstSn=2611300073", "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206"],
+      "evidence_locator": "충북테크노파크 공고 150~175행; 기업마당 공고 62~92행",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "공고 이미지는 10개사 내외에 AI 도입·활용 수준진단과 AX 전문가 현장방문 맞춤형 컨설팅을 무료 지원한다고 안내한다.",
+      "source_urls": ["https://www.cbtp.or.kr/bbs/view.do?key=2608180019&pstSn=2611300073"],
+      "evidence_locator": "충북테크노파크 공식 공고 이미지 대체텍스트 174행",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F3",
+      "text": "진단은 조직 현황, 성과관리, AX 현황·추진계획을 확인하고 수준에 맞는 AX 실증 방향을 제시하며, 청주 거점산단 입주기업과 반도체 관련 기업을 우대한다.",
+      "source_urls": ["https://www.cbtp.or.kr/bbs/view.do?key=2608180019&pstSn=2611300073", "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206"],
+      "evidence_locator": "충북테크노파크 공식 공고 이미지 대체텍스트 174~175행; 기업마당 84~92행",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F4",
+      "text": "접수기간은 2026년 11월 30일부터 12월 25일까지로 표시되며 온라인 공정혁신시뮬레이션센터 플랫폼 또는 공고상 이메일로 신청한다. 공고 이미지는 예산 소진 시 조기 종료 가능성을 안내한다.",
+      "source_urls": ["https://www.cbtp.or.kr/bbs/view.do?key=2608180019&pstSn=2611300073", "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206"],
+      "evidence_locator": "충북테크노파크 151~175행; 기업마당 78~105행",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026년 AX 수준진단·컨설팅 수요기업 수시 모집공고",
+      "publisher": "충북테크노파크",
+      "source_type": "official_regional_agency_notice",
+      "url": "https://www.cbtp.or.kr/bbs/view.do?key=2608180019&pstSn=2611300073",
+      "normalized_url": "https://www.cbtp.or.kr/bbs/view.do?key=2608180019&pstSn=2611300073",
+      "published_date": "2026-12-01",
+      "accessed_at": "2026-12-08T08:02:53+09:00",
+      "verification_scope": "진행상태, 접수기간, 지원규모·비용, 대상·우대, 진단·컨설팅 내용, 신청경로 확인",
+      "evidence_locator": "공식 공고 150~188행"
+    },
+    {
+      "title": "[충북] 2026년 AX 수준진단·컨설팅 수요기업 수시 모집 공고",
+      "publisher": "기업마당",
+      "source_type": "official_government_business_notice",
+      "url": "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206",
+      "normalized_url": "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206",
+      "published_date": "2026-12-01",
+      "accessed_at": "2026-12-08T08:02:53+09:00",
+      "verification_scope": "소관기관, 수행기관, 대상, 지원내용, 접수기간·방법과 신청경로 확인",
+      "evidence_locator": "공식 공고 62~107행"
+    }
+  ],
+  "notice": {
+    "eligibility": "충청북도 내 본사 또는 사업장(공장)을 소재한 제조기업; 청주 거점산단 입주기업과 반도체 관련 기업 우대",
+    "support": "10개사 내외에 AI 도입·활용 수준진단 및 AX 전문가 현장방문 맞춤형 컨설팅 무료 지원",
+    "deadline": "2026-12-25",
+    "application_url": "https://pisc.cbtp.or.kr",
+    "current_status": "open_at_cutoff_budget_exhaustion_possible",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "충북 제조기업의 AX 준비도를 공통 기준으로 진단하고 실증 방향을 제시하는 지역기업 지원구조로, 사업단의 기업수요조사·산학프로젝트 후보 선별에 참고 가능",
+    "interpretations": [
+      "기업의 현장문제만 수집하지 않고 조직·성과관리·AX 계획을 함께 확인하면 프로젝트 착수 전 준비도와 교육수요를 구분할 수 있다.",
+      "지원대상은 제조기업이며 대학·사업단이 직접 신청하거나 컨설팅 결과를 활용할 수 있다는 근거는 확인되지 않았다."
+    ],
+    "proposed_action": "협력기업 수요조사에 현장문제-보유 데이터-목표 지표-실증 준비도-학생 참여 가능 범위를 포함한 간이 AX 진단표 적용을 개념 검토",
+    "prerequisites": ["기업 참여 동의", "비밀유지·데이터 반출 조건", "진단 지도인력", "사업비 집행 가능성", "충북테크노파크 지원과의 역할 중복 확인", "산학프로젝트 선발·성과관리 기준"],
+    "limitations": ["기업지원 공고로 대학 직접 신청자격 없음", "컨설팅 세부 산출물·성과 미공개", "예산 소진 시 조기 종료 가능", "대학 교육과정 연계는 별도 협의 필요"]
+  },
+  "development": {
+    "use_cases": ["신규사업기획", "산학프로젝트", "기업수요조사", "성과관리"],
+    "transferable_mechanism": "기업의 조직·성과관리·AX 현황·계획 진단-전문가 현장방문-실증 방향 제시를 산학프로젝트 후보 발굴의 사전단계로 활용",
+    "evidence_fact_ids": ["F1", "F2", "F3", "F4"],
+    "candidate_partners": [],
+    "resource_requirements": ["AX 진단표", "제조·데이터 전문가", "기업 현장방문", "보안·데이터 협약", "프로젝트 평가기준"],
+    "eligibility_checks": ["사업단 사업비로 기업진단 활동 집행 가능 여부", "충북테크노파크 사업과의 중복수혜·역할구분", "기업정보·데이터 처리", "학생 현장참여 안전·보안", "성과지표 연계"],
+    "evidence_gaps": ["진단표 전체 문항", "기업별 컨설팅 기간", "실증 후속지원 조건", "지원기업 선정 결과", "교육·학생 참여 연계 근거"],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": ["NEWS-20261203-002"],
+  "report_paths": ["reports/2026/12/2026-12-08.md"],
+  "changes": [
+    {
+      "changed_at": "2026-12-08T08:02:53+09:00",
+      "run_id": "20261208T075931+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "진행 중 지역 공식공고를 처음 수집했고 기존 월별 색인·Page에서 동일 사건·URL이 확인되지 않음",
+      "source_urls": ["https://www.cbtp.or.kr/bbs/view.do?key=2608180019&pstSn=2611300073", "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206"]
+    }
+  ]
+}

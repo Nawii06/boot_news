@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261209-002",
+  "title": "OECD AI·양자 인재의 대학-산업 협력 정책브리프",
+  "category": "technology_curriculum",
+  "priority": "B",
+  "priority_reason": "AI·양자 인재 부족 대응을 전 경력주기·양방향 이동·공동 인프라·균형 있는 대학-산업 파트너십으로 제시한 국제기구 공식자료로 산학협력 운영 고도화에 참고 가능",
+  "first_seen_at": "2026-12-09T08:00:40+09:00",
+  "last_verified_at": "2026-12-09T08:05:14+09:00",
+  "published_date": "2026-12-08",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "new_24h",
+  "change_status": "new",
+  "organizations": ["OECD"],
+  "regions": ["해외"],
+  "sectors": ["인공지능", "양자기술", "연구인력", "산학협력"],
+  "keywords": ["academia-industry collaboration", "team science", "career mobility", "research infrastructure", "AI skills", "balanced partnership"],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "OECD는 2026년 12월 8일 11쪽 분량의 AI·양자 인재와 대학-산업 협력 정책브리프를 공개했다.",
+      "source_urls": ["https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html"],
+      "evidence_locator": "OECD 공식 페이지의 제목·발행일·문서유형·페이지 수·DOI",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "정책브리프는 AI·양자 연구·교육 체계가 기술인력 수요를 따라가기 어렵고, 연구인력의 선택에 부문 간 이동성, 연구 인프라, 산업계 경쟁이 영향을 준다고 분석한다.",
+      "source_urls": ["https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html"],
+      "evidence_locator": "OECD 공식 초록",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "OECD는 전 경력주기의 인재개발을 위해 팀과학 인정, 다양한 경력경로, 대학-산업 간 양방향 이동과 양측에 균형 있게 이익이 돌아가는 파트너십을 제안한다.",
+      "source_urls": ["https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html"],
+      "evidence_locator": "OECD 공식 초록과 정책브리프 본문 요지",
+      "claim_type": "announced_plan"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Building AI and quantum skills and expertise through academia-industry collaboration",
+      "publisher": "OECD",
+      "source_type": "official_international_organization_policy_brief",
+      "url": "https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html",
+      "normalized_url": "https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html",
+      "published_date": "2026-12-08",
+      "accessed_at": "2026-12-09T08:05:14+09:00",
+      "verification_scope": "발행일·문서유형·페이지 수·DOI·인력수요·이동성·연구인프라·경력주기·협력원칙 확인",
+      "evidence_locator": "OECD 공식 페이지와 정책브리프"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": null,
+    "deadline": null,
+    "application_url": null,
+    "current_status": "not_applicable",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "산업체 전문가·교원·연구자 이동, 공동 인프라, 지식재산과 상호성과를 포함하는 장기적 산학협력 설계 원칙으로 활용 가능",
+    "interpretations": [
+      "단발성 강의·기업과제를 넘어 참여자의 경력경로와 대학·기업 양측 성과를 함께 설계해야 협력의 지속가능성을 높일 수 있다.",
+      "국제 정책원칙이므로 국내 대학의 인사·겸직·계약·지식재산·이해충돌·사업비 규정으로의 구체적 이전이 필요하다."
+    ],
+    "proposed_action": "산학프로젝트 협약·운영 체크리스트에 참여자 역할·시간, 공동장비·데이터, 지식재산, 학생보호, 양측 성과와 후속 경력경로 항목을 시범 반영",
+    "prerequisites": ["교원·전문가 인사·겸직 규정", "산학협력단 계약·지식재산 기준", "데이터·보안·이해충돌 관리", "기업 참여와 비용부담", "공동장비 접근", "사업비 집행 가능성"],
+    "limitations": ["한국 부트캠프 전용 지침이 아님", "국내 적용비용·법적 지위·기관별 책임은 별도 설계 필요", "개별 산업·기업 수요를 직접 증명하지 않음"]
+  },
+  "development": {
+    "use_cases": ["신규사업기획", "교육과정", "재직자교육", "산학프로젝트", "현장실습인턴십", "취업연계", "성과관리"],
+    "transferable_mechanism": "전 경력주기 관점에서 팀과학 인정, 대학-산업 양방향 이동, 공동 인프라와 상호성과를 산학협력 운영조건으로 결합",
+    "evidence_fact_ids": ["F1", "F2", "F3"],
+    "candidate_partners": [],
+    "resource_requirements": ["산업체 전문가·교원 참여시간", "공동 데이터·장비", "계약·지식재산 지원", "경력·성과 인정체계", "협력성과 평가"],
+    "eligibility_checks": ["교원 겸직·외부활동", "산업체 전문가 계약", "학생 현장참여", "데이터·지식재산", "이해충돌", "기업 부담·사업비 집행"],
+    "evidence_gaps": ["국내 대학 적용사례", "제도별 비용", "기업 참여 유인", "학생 성과 측정", "충북 제조·모빌리티 기업 수요"],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": ["NEWS-20261202-004"],
+  "report_paths": ["reports/2026/12/2026-12-09.md"],
+  "changes": [
+    {
+      "changed_at": "2026-12-09T08:05:14+09:00",
+      "run_id": "20261209T080040+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "전일에는 공개 예정으로 보류했으나 2026년 12월 8일 공식 발행이 확인됐고 기존 색인에 동일 문서·URL이 없음",
+      "source_urls": ["https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html"]
+    }
+  ]
+}
+

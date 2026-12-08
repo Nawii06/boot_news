@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261209-001",
+  "title": "2027년 첨단산업 인재양성 부트캠프 운영계획·신규유형 공고",
+  "category": "bootcamp",
+  "priority": "A",
+  "priority_reason": "2027년 사업규모·유형·일정과 문제해결형·실전인재형 신설을 확정한 교육부·KIAT 공식 공고로 기존 AI 사업단의 신규유형 검토와 설명회 대응에 직접 관련",
+  "first_seen_at": "2026-12-09T08:00:40+09:00",
+  "last_verified_at": "2026-12-09T08:05:14+09:00",
+  "published_date": "2026-12-08",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "new_24h",
+  "change_status": "new",
+  "organizations": ["교육부", "한국산업기술진흥원", "국립한국교통대학교"],
+  "regions": ["전국", "충북 충주"],
+  "sectors": ["인공지능", "로봇", "미래차", "항공우주", "바이오", "첨단산업"],
+  "keywords": ["첨단산업 인재양성 부트캠프", "첨단인재형", "실전인재형", "문제해결형", "AI 융합과정", "기업문제", "학생팀 프로젝트"],
+  "program_year": 2027,
+  "notice_number": "교육부 공고 제2026-445호·제2026-453호",
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "교육부는 2027년 대학생 대상 첨단산업 인재양성 부트캠프 예산을 329,275백만원(사업관리비 포함), 양성규모를 35,000명·220개 사업단으로 제시했다. 2026년 규모는 9,000명·88개 사업단이다.",
+      "source_urls": ["https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792729&pWiseMinistry=ministryNews&repCode=A00002&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98"],
+      "evidence_locator": "교육부 보도자료의 전년 대비 주요 변경 표와 첨부 사업 개요",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F2",
+      "text": "첨단인재형은 바이오 5개·로봇 3개·미래차 2개·항공우주(방산특화) 2개 등 12개 사업단을 신규 선정하고, 비AI 기존 사업단의 AI 융합과정 지원은 10개에서 30개로 확대한다. 실전인재형 20개와 문제해결형 100개를 신설한다.",
+      "source_urls": ["https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792729&pWiseMinistry=ministryNews&repCode=A00002&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98"],
+      "evidence_locator": "교육부 보도자료·별첨 2027년 첨단산업 인재양성 부트캠프 사업 개요",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F3",
+      "text": "문제해결형은 기업·기관이 제시한 현장 문제를 대학생이 단기 프로젝트로 수행하도록 설계됐으며, 국립한국교통대는 2026년 AI 분야 운영대학 목록에 코레일테크와 함께 기재되어 있다.",
+      "source_urls": ["https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792729&pWiseMinistry=ministryNews&repCode=A00002&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98"],
+      "evidence_locator": "교육부 보도자료의 문제해결형 설명과 별첨 2026년 운영대학 목록",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F4",
+      "text": "KIAT 공식 공고목록은 첨단인재형·실전인재형, 문제해결형, 청년도약형 공고를 2026년 12월 8일 게시하고 신청기간을 2027년 1월 4일부터 1월 8일까지로 표시한다. 2차 설명회는 2026년 12월 15일 14시 한국기술센터에서 열리며 사전신청은 12월 11일까지다.",
+      "source_urls": ["https://www.kiat.or.kr/front/board/boardContentsListAjax.do?LISTOP=&MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&cate_id=&contents_id=&contents_year=&end_date=&field_id=&intropage_boardUseYn=&miv_pageNo=1&miv_pageSize=20&mode=W&searchkey=T&searchtxt=&start_date=&state_filter=W&total_cnt=", "https://ghe.yonsei.ac.kr/music/notice1.do?articleNo=486554&mode=view"],
+      "evidence_locator": "KIAT 공식 공고목록 2624~2626; 연세대학교 공식 설명회 안내",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2027년 첨단산업·청년도약 인재양성 부트캠프 운영계획 공고 안내",
+      "publisher": "교육부·대한민국 정책브리핑",
+      "source_type": "official_government_press_release",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792729&pWiseMinistry=ministryNews&repCode=A00002&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "normalized_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792729&pWiseMinistry=ministryNews&repCode=A00002&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98",
+      "published_date": "2026-12-08",
+      "accessed_at": "2026-12-09T08:05:14+09:00",
+      "verification_scope": "사업 목적·예산·양성규모·유형별 신규 선정·문제해결형 구조·추진일정·2026년 운영대학 목록 확인",
+      "evidence_locator": "공식 보도자료와 첨부 운영계획"
+    },
+    {
+      "title": "2027년 첨단산업 인재양성 부트캠프 사업공고 목록",
+      "publisher": "한국산업기술진흥원",
+      "source_type": "official_specialized_agency_notice_list",
+      "url": "https://www.kiat.or.kr/front/board/boardContentsListAjax.do?LISTOP=&MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&cate_id=&contents_id=&contents_year=&end_date=&field_id=&intropage_boardUseYn=&miv_pageNo=1&miv_pageSize=20&mode=W&searchkey=T&searchtxt=&start_date=&state_filter=W&total_cnt=",
+      "normalized_url": "https://www.kiat.or.kr/front/board/boardContentsListAjax.do?LISTOP=&MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&cate_id=&contents_id=&contents_year=&end_date=&field_id=&intropage_boardUseYn=&miv_pageNo=1&miv_pageSize=20&mode=W&searchkey=T&searchtxt=&start_date=&state_filter=W&total_cnt=",
+      "published_date": "2026-12-08",
+      "accessed_at": "2026-12-09T08:05:14+09:00",
+      "verification_scope": "공고명·게시일·신청기간 확인",
+      "evidence_locator": "공식 목록 게시물 번호 2624~2626"
+    },
+    {
+      "title": "2027년 첨단산업 및 청년도약 인재양성 부트캠프 사업 홍보·설명회 안내",
+      "publisher": "연세대학교",
+      "source_type": "official_university_notice",
+      "url": "https://ghe.yonsei.ac.kr/music/notice1.do?articleNo=486554&mode=view",
+      "normalized_url": "https://ghe.yonsei.ac.kr/music/notice1.do?articleNo=486554&mode=view",
+      "published_date": "2026-12-08",
+      "accessed_at": "2026-12-09T08:05:14+09:00",
+      "verification_scope": "교육부 공고번호·설명회 일시·장소·사전신청 마감 확인",
+      "evidence_locator": "대학 공식 공지 본문과 첨부목록"
+    }
+  ],
+  "notice": {
+    "eligibility": "유형별 대학 신청자격·대학별 사업단 수·기존 사업과의 중복참여 조건은 첨부 운영계획 확인 필요",
+    "support": "첨단인재형 12개, 실전인재형 20개, 문제해결형 100개 신규 사업단 등 2027년 총 220개 사업단·35,000명 규모 계획",
+    "deadline": "2027-01-08",
+    "application_url": "https://www.kiat.or.kr/front/board/boardContentsListAjax.do?LISTOP=&MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&cate_id=&contents_id=&contents_year=&end_date=&field_id=&intropage_boardUseYn=&miv_pageNo=1&miv_pageSize=20&mode=W&searchkey=T&searchtxt=&start_date=&state_filter=W&total_cnt=",
+    "current_status": "announced_application_not_started_at_cutoff",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "기존 AI 사업단의 2027년 운영환경과 신규 문제해결형·실전인재형 참여 가능성을 직접 검토하게 하는 공식 공고",
+    "interpretations": [
+      "기업문제 발굴-학생팀 프로젝트-현직자 멘토링-현장검증 구조는 기존 산학프로젝트 운영을 고도화하거나 신규유형 참여를 검토할 근거가 된다.",
+      "국립한국교통대가 기존 AI 운영대학이라는 사실만으로 신규유형 신청자격·중복참여가 자동 확정되는 것은 아니다."
+    ],
+    "proposed_action": "12월 15일 설명회 참석과 질의목록을 확정하고 문제해결형·실전인재형의 신청단위, 중복참여, 기업문제, 학생팀, 멘토, 사업비와 성과지표를 대학 본부와 예비 검토",
+    "prerequisites": ["첨부 운영계획 원문 검토", "대학 본부 신규사업 절차", "기존 협약·중복참여 제한", "기업·기관 문제 확보", "학생팀·멘토 운영능력", "사업비·성과지표", "산학협력·지식재산·보안 조건"],
+    "limitations": ["신규유형에 대한 국립한국교통대 신청 가능 여부 미확정", "공고목록에서 개별 상세 페이지 식별자가 노출되지 않음", "실제 선정은 평가 결과에 따름", "세부 사업비·자격·중복 조건은 별첨 확인 필요"]
+  },
+  "development": {
+    "use_cases": ["신규사업기획", "교육과정", "산학프로젝트", "기업수요조사", "성과관리", "사업비행정"],
+    "transferable_mechanism": "기업·기관의 문제를 표준화해 발굴하고 학생팀 단기 프로젝트, 현직자 멘토링, 현장검증과 성과관리로 연결",
+    "evidence_fact_ids": ["F1", "F2", "F3", "F4"],
+    "candidate_partners": [],
+    "resource_requirements": ["기업·기관 문제 풀", "학생팀 운영체계", "산업체 멘토", "데이터·장비", "프로젝트 평가·현장검증", "사업관리 인력"],
+    "eligibility_checks": ["대학·사업단 신청자격", "대학별 신청 가능한 사업단 수", "기존 AI 사업과의 중복참여·중복수혜", "기업·기관 참여요건", "학생 대상·학사연계", "국고·대응자금·집행기준", "성과지표·증빙"],
+    "evidence_gaps": ["국립한국교통대의 내부 신청 의사", "유형별 중복참여 해석", "협력기업·기관의 문제 제안 의향", "사업비 세부 편성", "평가항목과 가점"],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": ["NEWS-20261203-001"],
+  "report_paths": ["reports/2026/12/2026-12-09.md"],
+  "changes": [
+    {
+      "changed_at": "2026-12-09T08:05:14+09:00",
+      "run_id": "20261209T080040+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "기준시각 직전 24시간에 발표된 2027년 공식 운영계획·사업공고이며 기존 월별 색인과 Page에서 동일 사건·URL이 확인되지 않음",
+      "source_urls": ["https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792729&pWiseMinistry=ministryNews&repCode=A00002&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98", "https://www.kiat.or.kr/front/board/boardContentsListAjax.do?LISTOP=&MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&cate_id=&contents_id=&contents_year=&end_date=&field_id=&intropage_boardUseYn=&miv_pageNo=1&miv_pageSize=20&mode=W&searchkey=T&searchtxt=&start_date=&state_filter=W&total_cnt="]
+    }
+  ]
+}
+

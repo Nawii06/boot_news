@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261209T080040+0900",
+  "scheduled_at": "2026-12-09T08:00:00+09:00",
+  "cutoff_at": "2026-12-09T08:00:00+09:00",
+  "started_at": "2026-12-09T08:00:40+09:00",
+  "collection_completed_at": "2026-12-09T08:05:14+09:00",
+  "search_window": {"start":"2026-12-08T08:00:00+09:00","end":"2026-12-09T08:00:00+09:00"},
+  "supplement_windows": [{"purpose":"기존 색인·진행 중 공고·채용 중복 대조","start":"2026-12-02T08:00:00+09:00","end":"2026-12-09T08:00:00+09:00"}],
+  "search_status": "completed_with_documented_gaps",
+  "queries": [
+    {"scope":"direct_local","query":"국립한국교통대학교 부트캠프 AI 2026 12월 8일","status":"completed","adopted":0},
+    {"scope":"direct_government","query":"site:moe.go.kr OR site:kiat.or.kr 첨단산업 인재양성 부트캠프 2027 운영계획 공고","status":"completed","adopted":1},
+    {"scope":"direct_crosscheck","query":"2027년 첨단산업 청년도약 인재양성 부트캠프 2026-445 2026-453","status":"completed","adopted":1},
+    {"scope":"regional","query":"충북 충주 AI 인재양성 산학협력 제조AI 제조AX 로봇 모빌리티 2026 12월 8일","status":"completed","adopted":0},
+    {"scope":"national_policy","query":"AI 인재양성 RISE 초광역 공동교육 현장실습 2026 12월 8일","status":"completed","adopted":0},
+    {"scope":"universities","query":"site:ac.kr 대학 기업 AI 공동교육 현장실습 피지컬AI 자율주행 모집 2026 12월","status":"completed","adopted":0},
+    {"scope":"industry","query":"제조AX 로봇 철도 항공 자율주행 SDV 모빌리티 인프라 AI 인재수요 2026 12월 공식","status":"completed","adopted":0},
+    {"scope":"jobs_company","query":"site:career.hyundai.com OR site:careers.mobis.com AI robotics autonomous SDV vision 채용 2026 12월","status":"completed","adopted":0},
+    {"scope":"jobs_company_crosscheck","query":"site:careers.samsung.com AI 로봇 자율주행 채용 2026 12월","status":"completed","adopted":0},
+    {"scope":"jobs_public","query":"site:job.alio.go.kr AI 인공지능 로봇 자율주행 철도 항공 채용 2026 12월","status":"completed","adopted":0},
+    {"scope":"jobs_transport","query":"site:recruit.korail.com OR site:alio.go.kr AI 자율주행 철도 채용 2026 12월","status":"completed","adopted":0},
+    {"scope":"international_oecd","query":"site:oecd.org AI skills academia industry collaboration December 2026","status":"completed","adopted":1},
+    {"scope":"international_eu","query":"site:europa.eu AI skills university industry training robotics December 2026","status":"completed","adopted":0},
+    {"scope":"international_universities","query":"site:.edu AI industry partnership robotics workforce training autonomous systems December 2026","status":"completed","adopted":0},
+    {"scope":"international_companies_jobs","query":"site:jobs.zoox.com OR site:careers.boeing.com AI robotics autonomy university internship December 2026","status":"completed","adopted":0},
+    {"scope":"source_crosscheck","query":"Building AI and quantum skills and expertise through academia-industry collaboration OECD","status":"completed","adopted":1}
+  ],
+  "checked_official_sites": [
+    {"site":"대상 ChatGPT Page","scope":"기존 날짜·이슈 ID·원문 URL·Agent Instructions","result":"2026-12-09 08:00 KST 회차와 신규 후보 2건 없음; 최신 회차는 2026-12-08 08:00 KST; Agent Instructions 블록 없음"},
+    {"site":"GitHub Nawii06/boot_news","scope":"기본 브랜치·월별 색인·최근 성공 실행·후보 URL","result":"기본 브랜치 main, 최신 성공 SHA fdcc6cc72320b50e07841ef17b25b87224a869db, 12월 색인과 코드검색에 신규 후보 2건 없음"},
+    {"site":"교육부·대한민국 정책브리핑","scope":"2027년 운영계획·예산·규모·유형·추진일정·운영대학","result":"12월 8일 공식 보도자료와 첨부 운영계획 확인"},
+    {"site":"한국산업기술진흥원","scope":"사업공고명·게시일·접수기간","result":"공고번호 2624~2626, 게시일 12월 8일, 접수기간 2027년 1월 4~8일 확인"},
+    {"site":"국립한국교통대학교","scope":"직접 관련 공지","result":"기준시각 전 별도 신규 부트캠프 공지는 채택하지 못함; 교육부 첨부 운영대학 목록에서 2026년 AI 사업단 운영 사실 확인"},
+    {"site":"연세대학교","scope":"공고번호·통합 설명회","result":"교육부 공고 제2026-445호·453호·446호와 12월 15일 2차 설명회·12월 11일 사전신청 마감 확인"},
+    {"site":"충청북도·충주시·충북테크노파크","scope":"지역 AI·제조AX·인재양성","result":"기존 충북 AX 공고 외 기준시각 전 신규 적격 자료 미채택"},
+    {"site":"여러 권역 대학·RISE 공식사이트","scope":"공동교육·현장실습·인턴십","result":"인천·울산·부산·대전·경북권 후보를 대조했으나 기존 색인 중복·게시기간 경과·직접 연결 부족으로 신규 채택 없음"},
+    {"site":"현대모비스 Careers·삼성 Careers","scope":"국내 로봇·모빌리티·AI 채용","result":"기존 현대모비스 12월 로보틱스 채용과 동일하거나 기준시각 전 신규 적격 공고를 확인하지 못함"},
+    {"site":"JOB-ALIO·철도교통 공공기관 채용페이지","scope":"공공 AI·자율주행·철도 채용","result":"직무·대상·상태·마감을 확인한 후보는 마감됐거나 제조·모빌리티 교육연계 기준 미충족"},
+    {"site":"OECD","scope":"해외 AI 역량·대학-산업 협력","result":"12월 8일 11쪽 정책브리프의 공식 발행·DOI·초록·협력원칙 확인"},
+    {"site":"European Commission·해외 대학·기업 채용","scope":"해외 AI 정책·교육·채용","result":"기준시각 전 신규성·공식 게시일·사업단 이전조건을 모두 충족한 추가 후보 미채택"}
+  ],
+  "verification_failures": [
+    {"url":"https://moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108020&lev=0&m=020402&opType=N&page=1&s=moe&searchType=null&statusYN=W","reason":"교육부 상세페이지는 검색 인덱스에서 존재를 확인했으나 직접 열람 응답이 불안정해 동일 공식자료인 대한민국 정책브리핑과 첨부계획 교차색인으로 검증"},
+    {"url":"https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792729&pWiseMinistry=ministryNews&repCode=A00002&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98","reason":"공식 페이지 검색본문과 첨부목록은 확인했으나 한 차례 상세 열람 오류가 발생해 KIAT 목록·대학 공식 공지·첨부계획 색인으로 교차 검증"},
+    {"url":"https://www.kiat.or.kr/front/board/boardContentsListAjax.do?LISTOP=&MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&cate_id=&contents_id=&contents_year=&end_date=&field_id=&intropage_boardUseYn=&miv_pageNo=1&miv_pageSize=20&mode=W&searchkey=T&searchtxt=&start_date=&state_filter=W&total_cnt=","reason":"공식 목록은 검증했으나 개별 게시물 상세 URL 식별자가 검색결과에 노출되지 않아 목록 URL을 원문으로 보존"},
+    {"url":"https://jobs.zoox.com/","reason":"해외 자율주행 채용 후보는 공식 페이지에서 기준시각 전 게시일·상태·마감을 함께 확정하지 못해 미채택"}
+  ],
+  "excluded_candidates": [
+    {"url":"https://ghe.yonsei.ac.kr/music/notice1.do?articleNo=486554&mode=view","reason":"독립 이슈가 아니라 NEWS-20261209-001의 설명회·공고번호 보완 출처로 통합"},
+    {"url":"https://careers.mobis.com/jobs?duty=12&dutyNm=HW","reason":"기존 NEWS-20261204-001·NEWS-20261205-002와 동일한 12월 로보틱스 채용회차로 실질 변경 없음"},
+    {"url":"https://www.kiat.or.kr/front/board/boardContentsListAjax.do?LISTOP=&MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&cate_id=&contents_id=&contents_year=&end_date=&field_id=&intropage_boardUseYn=&miv_pageNo=1&miv_pageSize=20&mode=W&searchkey=T&searchtxt=&start_date=&state_filter=W&total_cnt=","reason":"청년도약형은 같은 발표의 별도 대상군이며 이번 사업단 대학생 대상 검토에서는 첨단산업형과 구분해 독립 레코드를 만들지 않음"},
+    {"url":"https://sonas.inu.ac.kr/inu/1518/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW51JTJGMjYxMSUyRjQzNDEzMCUyRmFydGNsVmlldy5kbyUzRg%3D%3D","reason":"기존 NEWS-20261208-002와 동일 사건으로 변동 없음"},
+    {"url":"https://www.gwu.edu/","reason":"12월 8일 AI 연구소 리더십 후보는 일반 조직거버넌스 사례로 제조·모빌리티 교육·채용과 직접 연결이 약해 미채택"},
+    {"url":"https://jobs.zoox.com/","reason":"공식 채용페이지에서 게시일·상태·마감을 기준시각 전에 함께 확정하지 못함"}
+  ],
+  "previous_success_run_id": "20261208T075931+0900",
+  "coverage_gaps": [
+    "국립한국교통대·충북·충주 직접 공식사이트에서 2절 전국 공고 외 기준시각 전 신규 지역·사업단 핵심자료를 채택하지 못했다.",
+    "2027년 신규유형에 국립한국교통대가 신청할 수 있는지와 기존 AI 사업단의 중복참여 가능성은 첨부 운영계획과 대학 본부 판단을 추가 확인해야 한다.",
+    "국내 기업·공공기관의 제조AI·로봇·철도·항공·자율주행 신규 채용은 직무·역량·상태·마감·대상을 모두 충족한 공식 원문을 채택하지 못했다.",
+    "해외 기업 채용은 일부 페이지의 게시일·상태·마감을 확정하지 못했고, EU·대학 후보는 기존성·일반성 또는 국내 적용조건 부족으로 채택하지 않았다.",
+    "OECD 제안의 국내 적용에는 인사·겸직·지식재산·이해충돌·보안·기업비용 조건의 별도 설계가 필요하다."
+  ],
+  "coverage_by_scope": {
+    "domestic_government":{"searched":true,"candidates":6,"adopted":1,"access_failures":2,"note":"교육부·KIAT·정책브리핑·대학 공식 공지를 교차검증해 2027년 부트캠프 공고 1건 채택"},
+    "universities":{"searched":true,"candidates":7,"adopted":0,"access_failures":0,"note":"여러 권역의 RISE·공동교육·현장실습 후보 확인; 연세대 안내는 공고 보완출처로 통합, 나머지는 중복·기간·직접성 기준으로 미채택"},
+    "regions":{"searched":true,"candidates":4,"adopted":0,"access_failures":0,"note":"충북·충주 우선 검색; 기존 충북 AX 이슈 외 신규 적격자료 없음"},
+    "industry":{"searched":true,"candidates":6,"adopted":0,"access_failures":0,"note":"제조AX·로봇·자율주행·SDV·철도·항공 확인; 기존 중복 또는 교육·인력수요 직접근거 부족"},
+    "jobs":{"searched":true,"candidates":7,"adopted":0,"access_failures":1,"note":"기업·공공기관 공식 페이지의 직무·역량·상태·마감·대상을 점검했으나 기존 중복·마감·게시일 미확정으로 미채택; 개인 연락처 미수집"},
+    "international":{"searched":true,"candidates":8,"adopted":1,"access_failures":1,"note":"OECD·EU·대학·기업 공식자료 확인; OECD 정책브리프 1건 채택, 나머지는 일반성·기존성·상태 미확정으로 미채택"}
+  },
+  "issue_ids": {"NEWS-20261209-001":"new", "NEWS-20261209-002":"new"},
+  "counts": {"collected_new":2,"event_or_report_new_24h":2,"supplement_72h_first_collection":0,"supplement_7d_ongoing_first_collection":0,"updated":0,"unchanged_or_duplicate":4,"unprocessed":0,"excluded_candidates":6},
+  "report_path": "reports/2026/12/2026-12-09.md",
+  "changed_paths": ["reports/2026/12/2026-12-09.md","records/2026/NEWS-20261209-001.json","records/2026/NEWS-20261209-002.json","indexes/2026-12.md","manifests/2026/12/20261209T080040+0900.json"],
+  "archive_intent": "prepared"
+}
+

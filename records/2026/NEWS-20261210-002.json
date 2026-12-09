@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261210-002",
+  "title": "정보통신산업진흥원 전문위원(모두의 AI 등 AX 분야) 채용",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "충북 소재 공공기관이 AI 풀스택·도메인 AX·AI 서비스 기획·출시·협업 역량을 공식 채용요건으로 제시해 교육과 기업수요조사에 참고 가능하나 경력직 1명 채용임",
+  "first_seen_at": "2026-12-10T08:03:09+09:00",
+  "last_verified_at": "2026-12-10T08:06:13+09:00",
+  "published_date": "2026-12-08",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "supplement_72h",
+  "change_status": "new",
+  "organizations": ["정보통신산업진흥원", "JOB-ALIO"],
+  "regions": ["충북"],
+  "sectors": ["인공지능", "AX", "공공서비스", "정보통신"],
+  "keywords": ["AI 풀스택", "도메인 AX", "AI 서비스 기획", "서비스 출시", "이해관계자 소통", "중장기 전략"],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "정보통신산업진흥원은 충북 근무, 경력직 계약직 전문위원 1명을 모집하며 학력은 제한하지 않았다.",
+      "source_urls": ["https://job.alio.go.kr/recruitview.do?idx=307933"],
+      "evidence_locator": "JOB-ALIO 채용요약 표",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "응시자격에는 AI 풀스택 전문지식, 도메인 AX 확산 경험, 대국민 AI 서비스 기획부터 출시까지의 경험, 정부·기관·기업과의 소통, 직무 비전과 중장기 전략 역량이 포함된다.",
+      "source_urls": ["https://job.alio.go.kr/recruitview.do?idx=307933"],
+      "evidence_locator": "JOB-ALIO 응시자격",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "접수기간은 2026년 12월 8일부터 12월 23일까지이며 서류전형·면접전형·인사위원회 심의를 거쳐 2027년 2월 임용할 예정이다.",
+      "source_urls": ["https://job.alio.go.kr/recruitview.do?idx=307933"],
+      "evidence_locator": "채용기간·전형절차·임용 예정",
+      "claim_type": "announced_plan"
+    }
+  ],
+  "sources": [
+    {
+      "title": "정보통신산업진흥원 전문위원(모두의 AI등 AX분야) 채용 공고",
+      "publisher": "정보통신산업진흥원·JOB-ALIO",
+      "source_type": "official_public_institution_job_notice",
+      "url": "https://job.alio.go.kr/recruitview.do?idx=307933",
+      "normalized_url": "https://job.alio.go.kr/recruitview.do?idx=307933",
+      "published_date": "2026-12-08",
+      "accessed_at": "2026-12-10T08:06:13+09:00",
+      "verification_scope": "직무·고용형태·근무지·인원·대상·역량·접수기간·전형·임용예정 확인",
+      "evidence_locator": "공식 채용 상세페이지"
+    }
+  ],
+  "notice": {
+    "eligibility": "경력직. AI 풀스택 전문지식, 도메인 AX 확산과 대국민 AI 서비스 기획·출시 경험, 유관기관·기업 소통 및 중장기 전략 역량 요구. 공고일 기준 만 60세 초과 지원자는 응시 불가.",
+    "support": null,
+    "deadline": "2026-12-23",
+    "application_url": "https://recruit.incruit.com/nipa/",
+    "current_status": "open",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "충북 공공 AI·AX 직무에서 요구하는 전주기 기술·서비스·협업 역량을 확인하는 공식 수요 근거",
+    "interpretations": [
+      "경력직 1명 공고이므로 재학생 취업수요 전체나 신입 채용으로 일반화할 수 없다.",
+      "모델 개발뿐 아니라 도메인 문제해석, 서비스 기획·출시, 이해관계자 소통을 묶는 역량구조는 프로젝트 평가항목 점검에 활용할 수 있다."
+    ],
+    "proposed_action": "기존 산학프로젝트 평가표에 문제정의-데이터·모델-배포·운영-성과설명·협업의 전주기를 반영할지 검토",
+    "prerequisites": ["기업·기관 수요 추가 확인", "학생 수준별 선행역량", "교원·멘토", "클라우드·데이터 비용", "보안·개인정보", "서비스 운영환경"],
+    "limitations": ["경력직 전문위원 1명 채용", "계약직", "재학생 직접 지원대상 아님", "세부 직무기술서는 첨부파일 별도 확인 필요"]
+  },
+  "development": {
+    "use_cases": ["교육과정", "비교과", "산학프로젝트", "취업연계", "기업수요조사", "성과관리"],
+    "transferable_mechanism": "도메인 문제를 AI 풀스택으로 구현하고 대국민 서비스 기획·출시와 이해관계자 소통까지 연결하는 전주기 역량표",
+    "evidence_fact_ids": ["F1", "F2", "F3"],
+    "candidate_partners": [],
+    "resource_requirements": ["AI 풀스택 실습환경", "도메인 데이터", "배포·운영 인프라", "산업체 멘토", "보안·개인정보 검토"],
+    "eligibility_checks": ["재학생 수준으로 전환 가능한 역량범위", "클라우드·데이터 사용 조건", "프로젝트 보안·개인정보", "기업·기관 멘토 참여"],
+    "evidence_gaps": ["세부 직무기술서의 과업 범위", "신입·학생 대상 유사 직무 수요", "지역기업의 동일 역량 수요"],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": ["NEWS-20261208-001"],
+  "report_paths": ["reports/2026/12/2026-12-10.md"],
+  "changes": [
+    {
+      "changed_at": "2026-12-10T08:06:13+09:00",
+      "run_id": "20261210T080309+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "72시간 보완 범위의 진행 중 공식 채용공고 첫 수집",
+      "source_urls": ["https://job.alio.go.kr/recruitview.do?idx=307933"]
+    }
+  ]
+}

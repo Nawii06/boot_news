@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261210T080309+0900",
+  "scheduled_at": "2026-12-10T08:00:00+09:00",
+  "cutoff_at": "2026-12-10T08:00:00+09:00",
+  "started_at": "2026-12-10T08:03:09+09:00",
+  "collection_completed_at": "2026-12-10T08:06:13+09:00",
+  "search_window": {"start": "2026-12-09T08:00:00+09:00", "end": "2026-12-10T08:00:00+09:00"},
+  "supplement_windows": [
+    {"purpose": "채용·대학·기업 후보 보완", "start": "2026-12-07T08:00:00+09:00", "end": "2026-12-10T08:00:00+09:00"},
+    {"purpose": "진행 중 공고·해외·기존 색인 누락 보완", "start": "2026-12-03T08:00:00+09:00", "end": "2026-12-10T08:00:00+09:00"}
+  ],
+  "search_status": "completed_with_documented_gaps",
+  "queries": [
+    {"scope": "direct_local", "query": "국립한국교통대학교 부트캠프 AI 2026년 12월 9일", "status": "completed", "adopted": 0},
+    {"scope": "direct_government", "query": "첨단산업 인재양성 부트캠프 교육부 KIAT 2026년 12월 9일", "status": "completed", "adopted": 0},
+    {"scope": "regional", "query": "충북 충주 AI 인재양성 산학협력 제조AX 로봇 모빌리티 2026년 12월 9일", "status": "completed", "adopted": 0},
+    {"scope": "national_policy", "query": "site:moe.go.kr OR site:kiat.or.kr OR site:korea.kr AI 인재양성 대학 기업 공동교육 RISE 2026년 12월 9일", "status": "completed", "adopted": 1},
+    {"scope": "universities", "query": "대학 기업 AI 현장실습 공동교육 RISE 2026년 12월 9일 공식", "status": "completed", "adopted": 0},
+    {"scope": "universities_crosscheck", "query": "site:ac.kr AI 인재양성 산학협력 현장실습 2026 12 9", "status": "completed", "adopted": 0},
+    {"scope": "policy_ongoing", "query": "2027 K-뉴딜 아카데미 운영기관 모집 기업 AI 공식 공고", "status": "completed", "adopted": 1},
+    {"scope": "jobs_company", "query": "site:careers.hyundai.com AI 로봇 자율주행 채용 2026년 12월 9일", "status": "completed", "adopted": 0},
+    {"scope": "jobs_public", "query": "site:samsungcareers.com OR site:job.alio.go.kr AI 인공지능 채용 2026년 12월 9일", "status": "completed", "adopted": 1},
+    {"scope": "jobs_transport", "query": "site:korail.com OR site:kotsa.or.kr OR site:kari.re.kr AI 철도 항공 모빌리티 채용 2026년 12월 9일", "status": "completed", "adopted": 0},
+    {"scope": "industry", "query": "제조 AX 로봇 자율주행 AI 인력 채용 2026년 12월 9일 기업 공식", "status": "completed", "adopted": 0},
+    {"scope": "international_oecd", "query": "site:oecd.org AI skills industry university partnership December 9 2026", "status": "completed", "adopted": 0},
+    {"scope": "international_eu", "query": "site:ec.europa.eu OR site:digital-strategy.ec.europa.eu AI skills academy industry university December 9 2026", "status": "completed", "adopted": 0},
+    {"scope": "international_universities", "query": "site:edu AI industry partnership workforce December 9 2026 university official", "status": "completed", "adopted": 0},
+    {"scope": "international_companies_jobs", "query": "site:careers.google.com OR site:jobs.apple.com OR site:nvidia.com AI robotics autonomous systems jobs December 9 2026", "status": "completed", "adopted": 0}
+  ],
+  "checked_official_sites": [
+    {"site": "대상 ChatGPT Page", "scope": "기존 날짜·이슈 ID·원문 URL·Agent Instructions", "result": "2026-12-10 08:00 KST 회차 없음; 최신 회차는 2026-12-09 08:00 KST; Agent Instructions 블록 없음"},
+    {"site": "GitHub Nawii06/boot_news", "scope": "공개범위·기본 브랜치·최신 HEAD·월별 색인·후보 중복", "result": "public, 기본 브랜치 main, HEAD 42ee129bc71280e12b0881693e333caac58edd21; 12월 색인과 코드검색에 신규 후보 2건 없음; 전회차 마감 정정 보존"},
+    {"site": "교육부·KIAT·K-PASS", "scope": "부트캠프 공고·접수기간·실질 변경", "result": "기준시각 전 신규 공고 없음; 문제해결형 2027-01-11 15:00 KST 정정 상태 재확인"},
+    {"site": "국립한국교통대학교", "scope": "사업단·학생 공지", "result": "기준시각 전 신규 직접 관련 적격 자료 미채택"},
+    {"site": "충청북도·충주시·충북테크노파크", "scope": "지역 AI·제조AX·모빌리티·인재양성", "result": "기존 색인 이슈 외 기준시각 전 신규 적격 자료 미채택"},
+    {"site": "한국직업능력연구원·고용노동부·정책브리핑", "scope": "K-뉴딜 아카데미 참여기업 자격·운영·지원·평가·마감", "result": "진행 중 공식 공고 1건을 7일 보완 첫 수집으로 채택"},
+    {"site": "부산대·인천대·울산대 등 여러 권역 대학 공식사이트", "scope": "RISE·공동교육·현장실습·인턴십", "result": "부산대 후보는 기존 NEWS-20261206-001과 동일; 나머지는 신규성·직접성 기준 미충족"},
+    {"site": "JOB-ALIO·NIPA 채용", "scope": "AI·AX 직무·역량·상태·마감·대상", "result": "충북 NIPA 전문위원 채용 1건을 72시간 보완 첫 수집으로 채택"},
+    {"site": "현대·삼성·HL Robotics 등 기업 공식 채용", "scope": "제조AI·로봇·자율주행·모빌리티 직무", "result": "기존 중복 또는 게시일·마감·대상 확인 부족으로 추가 채택 없음"},
+    {"site": "한국교통안전공단·철도·항공 공공기관", "scope": "철도·항공·모빌리티 AI 채용", "result": "진행 중 공고 중 AI 직무·역량을 모두 충족하는 신규 학생 연계 후보 미채택"},
+    {"site": "OECD·European Commission·해외 대학·기업", "scope": "AI 정책·대학-기업 협력·교육·채용", "result": "OECD 자료는 기존 NEWS-20261209-002와 동일; 추가 후보는 기준시각·신규성·공식 상태를 모두 충족하지 못함"}
+  ],
+  "verification_failures": [
+    {"url": "https://recruit.incruit.com/nipa/", "reason": "기관 채용시스템의 개별 상세 페이지는 직접 식별하지 못해 JOB-ALIO 공식 공고에서 직무·대상·상태·마감·전형을 검증"},
+    {"url": "https://www.krivet.re.kr/kor/sub.do?menuSn=22&pageIndex=&pstNo=NH0000000897&pstgClsfCd=&searchText=&searchType=ALL", "reason": "첨부 HWP 전문은 구조화 열람하지 않았으나 공식 상세 본문과 정책브리핑에서 핵심 자격·운영·마감·평가를 교차검증"},
+    {"url": "https://www.nvidia.com/en-us/about-nvidia/careers/", "reason": "해외 기업 채용은 기준시각 전 게시일·상태·마감·대상을 함께 확인할 신규 적격 공고를 확보하지 못함"}
+  ],
+  "excluded_candidates": [
+    {"url": "https://www.kiat.or.kr/front/board/boardContentsListAjax.do?MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90", "reason": "2028 산업혁신인재성장지원 신규분야 수요조사는 진행 중이지만 기술분야 제안 세부와 본 사업단 직접 활용근거를 이번 회차에 충분히 검증하지 못해 제외"},
+    {"url": "https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html", "reason": "기존 NEWS-20261209-002와 동일 자료로 변동 없음"},
+    {"url": "https://swedu.pusan.ac.kr/bbs/swedu/2265/1490450/artclView.do", "reason": "기존 NEWS-20261206-001과 동일한 기업체험형 단기 인턴십 모집으로 중복"},
+    {"url": "https://www.hlrobotics.co.kr/Careers/?category=41855L513S", "reason": "로봇 직무 후보는 확인했으나 공식 목록에서 개별 마감·지원대상·상세 역량을 모두 검증하지 못해 미채택"},
+    {"url": "https://www.samsungcareers.com/hr/?no=23407", "reason": "AI 에이전트 직무는 경력 8년 이상 채용으로 게시일·접수마감과 제조·모빌리티 학생 연계성을 함께 확정하지 못해 미채택"}
+  ],
+  "previous_success_run_id": "20261209T080040+0900",
+  "coverage_gaps": [
+    "국립한국교통대·충북·충주 직접 공식사이트에서 기준시각 전 신규 사업단·지역 핵심자료를 채택하지 못했다.",
+    "K-뉴딜 아카데미는 기업 신청형이어서 대학·사업단 학생 참여 가능성과 지역기업 의향을 추가 확인해야 한다.",
+    "NIPA 채용은 경력직 1명 수요이므로 신입·재학생 직무수요로 일반화할 수 없고 세부 직무기술서 확인이 남아 있다.",
+    "국내 기업의 제조AI·로봇·철도·항공·자율주행 채용은 직무·역량·상태·마감·대상을 모두 충족한 추가 신규 원문을 채택하지 못했다.",
+    "해외 공식자료는 OECD 기존 이슈 외 기본 24시간 신규 적격자료를 채택하지 못했으며 일부 기업 채용의 게시일·상태·마감이 미확정이다."
+  ],
+  "coverage_by_scope": {
+    "domestic_government": {"searched": true, "candidates": 5, "adopted": 1, "access_failures": 1, "note": "교육부·KIAT·고용노동부·KRIVET·정책브리핑 확인; K-뉴딜 진행 중 공고 1건 채택"},
+    "universities": {"searched": true, "candidates": 5, "adopted": 0, "access_failures": 0, "note": "여러 권역 대학·RISE·공동교육·현장실습 후보 확인; 기존 중복·기간·직접성 기준으로 미채택"},
+    "regions": {"searched": true, "candidates": 3, "adopted": 0, "access_failures": 0, "note": "충북·충주 우선 검색; 기존 지역 AX 이슈 외 신규 적격자료 없음"},
+    "industry": {"searched": true, "candidates": 6, "adopted": 0, "access_failures": 0, "note": "제조AX·로봇·철도·항공·자율주행 확인; 신규성·교육연계 직접근거 부족"},
+    "jobs": {"searched": true, "candidates": 7, "adopted": 1, "access_failures": 1, "note": "기업·공공기관 공식 채용의 직무·역량·상태·마감·대상 점검; NIPA AX 전문위원 1건 채택, 개인 연락처 미수집"},
+    "international": {"searched": true, "candidates": 8, "adopted": 0, "access_failures": 1, "note": "OECD·EU·대학·기업 공식자료 확인; OECD는 기존 이슈 중복, 추가 신규 적격자료 없음"}
+  },
+  "issue_ids": {"NEWS-20261210-001": "new", "NEWS-20261210-002": "new"},
+  "counts": {
+    "collected_new": 2,
+    "event_or_report_new_24h": 0,
+    "supplement_72h_first_collection": 1,
+    "supplement_7d_ongoing_first_collection": 1,
+    "updated": 0,
+    "unchanged_or_duplicate": 3,
+    "unprocessed": 0,
+    "excluded_candidates": 5
+  },
+  "report_path": "reports/2026/12/2026-12-10.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-10.md",
+    "records/2026/NEWS-20261210-001.json",
+    "records/2026/NEWS-20261210-002.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261210T080309+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

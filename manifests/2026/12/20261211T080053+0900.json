@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261211T080053+0900",
+  "scheduled_at": "2026-12-11T08:00:00+09:00",
+  "cutoff_at": "2026-12-11T08:00:00+09:00",
+  "started_at": "2026-12-11T08:00:53+09:00",
+  "collection_completed_at": "2026-12-11T08:04:56+09:00",
+  "search_window": {"start": "2026-12-10T08:00:00+09:00", "end": "2026-12-11T08:00:00+09:00"},
+  "supplement_windows": [],
+  "search_status": "completed_with_documented_gaps",
+  "queries": [
+    {"scope": "direct_local", "query": "site:ut.ac.kr 국립한국교통대학교 부트캠프 AI 2026년 12월 10일", "status": "completed", "adopted": 2},
+    {"scope": "direct_government", "query": "site:moe.go.kr OR site:kiat.or.kr 첨단산업 인재양성 부트캠프 2026년 12월 10일", "status": "completed", "adopted": 0},
+    {"scope": "regional", "query": "충북 충주 AI 인재양성 산학협력 제조AX 로봇 모빌리티 2026년 12월 10일 공식", "status": "completed", "adopted": 1},
+    {"scope": "regional_official_crosscheck", "query": "site:chungbuk.go.kr OR site:chungju.go.kr AI 인재양성 제조AX 2026년 12월 10일", "status": "completed", "adopted": 0},
+    {"scope": "national_policy", "query": "AI 인재양성 대학 기업 공동교육 RISE 현장실습 2026년 12월 10일 공식", "status": "completed", "adopted": 0},
+    {"scope": "universities", "query": "site:ac.kr AI 산학협력 현장실습 인턴십 2026년 12월 10일", "status": "completed", "adopted": 0},
+    {"scope": "universities_crosscheck", "query": "site:ac.kr 2026.12.10 AI 캡스톤디자인 기업 공공기관 실제 업무 현안", "status": "completed", "adopted": 0},
+    {"scope": "jobs_public", "query": "site:job.alio.go.kr AI 인공지능 로봇 자율주행 채용 2026년 12월 10일", "status": "completed", "adopted": 0},
+    {"scope": "jobs_company", "query": "site:careers.hyundai.com OR site:samsungcareers.com OR site:careers.lg.com AI 로봇 자율주행 채용 2026년 12월 10일", "status": "completed", "adopted": 0},
+    {"scope": "industry", "query": "제조AX 로봇 철도 항공 자율주행 모빌리티 AI 인력 채용 2026년 12월 10일 기업 공식", "status": "completed", "adopted": 0},
+    {"scope": "international_oecd", "query": "site:oecd.org AI skills industry university partnership December 10 2026", "status": "completed", "adopted": 0},
+    {"scope": "international_eu", "query": "site:ec.europa.eu OR site:digital-strategy.ec.europa.eu AI skills academy industry university December 10 2026", "status": "completed", "adopted": 1},
+    {"scope": "international_universities", "query": "site:edu AI industry partnership workforce robotics December 10 2026 university official", "status": "completed", "adopted": 0},
+    {"scope": "international_companies_jobs", "query": "site:careers.google.com OR site:jobs.apple.com OR site:nvidia.com AI robotics autonomous systems jobs December 10 2026", "status": "completed", "adopted": 0}
+  ],
+  "checked_official_sites": [
+    {"site": "대상 ChatGPT Page", "scope": "기존 날짜·이슈 ID·원문 URL·Agent Instructions", "result": "2026-12-11 08:00 KST 회차 없음; 최신 회차는 2026-12-10 08:00 KST; 검색 선택에 Agent Instructions 블록 없음"},
+    {"site": "GitHub Nawii06/boot_news", "scope": "공개범위·기본 브랜치·최신 HEAD·월별 색인·후보 중복", "result": "public, 기본 브랜치 main, HEAD 86577bd8173250a90bce1e6b97725bc36d7d5f27; 4개 후보의 제목·URL 식별자가 12월 색인과 코드검색에 없음"},
+    {"site": "국립한국교통대학교·학생역량통합관리시스템", "scope": "사업단 직접 운영·학생 공지", "result": "LEAD 프로그램 존재를 확인했으나 12월 9일 교육·경진대회 공식 보도 원문은 찾지 못해 대학 제공자료 기반 복수 언론·전재본문으로 검증"},
+    {"site": "교육부·KIAT·정책브리핑", "scope": "부트캠프 신규공고·지침·사업 변경", "result": "기존 NEWS-20261209-001의 2027 공고 외 기본 24시간 신규 직접 변경 미채택"},
+    {"site": "충청북도·충주시·충청북도의회", "scope": "지역 AI·제조AX·모빌리티·인재양성", "result": "충청북도의회 2027 예산안 검토보고서 1건 채택; 예산안 상태와 금액·재원구조를 구분"},
+    {"site": "여러 권역 대학 공식사이트", "scope": "RISE·공동교육·현장실습·캡스톤", "result": "경북대·부산대·울산대·한밭대·목포대 등 후보 확인; 기본 창 신규성·기존 중복·직접성 기준으로 추가 채택 없음"},
+    {"site": "JOB-ALIO·기업 공식 채용", "scope": "AI·로봇·자율주행·모빌리티 직무·역량·상태·마감·대상", "result": "모든 필수 항목과 학생 연계성을 충족한 신규 국내 채용공고 미채택; 개인 연락처 미수집"},
+    {"site": "OECD·European Commission·EDIH Network", "scope": "AI 정책·대학-기업 협력·교육", "result": "OECD 자료는 기존 NEWS-20261209-002와 중복; EU AI Skills Academy 행사 1건 채택"},
+    {"site": "해외 대학·기업 공식페이지", "scope": "AI·로봇·산업협력·채용", "result": "기준시각 전 신규성·직무 직접성·마감·대상을 모두 충족한 추가 후보 미채택"}
+  ],
+  "verification_failures": [
+    {"url": "https://www.gukjenews.com/news/articleView.html?idxno=3777868", "reason": "웹 열기 도구의 직접 원문 접근은 실패했으나 검색 원문과 접근 가능한 국제뉴스 전재본문, 베리타스알파 동일사건 보도로 핵심 사실을 교차검증"},
+    {"url": "https://www.gukjenews.com/news/articleView.html?idxno=3778614", "reason": "웹 열기 도구의 직접 원문 접근은 실패했으나 검색 원문과 접근 가능한 국제뉴스 전재본문에서 전체 사실을 검증"},
+    {"url": "https://jobs.apple.com/en-mo/details/200691537-3715/apo-logistics-manager?team=OPMFG", "reason": "공식 채용 원문 직접 열기 실패; 검색 원문에서 중국·동남아 물류관리 경력 역할임을 확인했으나 마감·대상과 국내 학생 연계성이 부족해 제외"}
+  ],
+  "excluded_candidates": [
+    {"url": "https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html", "reason": "기존 NEWS-20261209-002와 동일 자료로 변동 없음"},
+    {"url": "https://www.kiat.or.kr/front/board/boardContentsListAjax.do?MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90", "reason": "12월 10일 특성화대학 재정지원 공고는 확인했으나 이번 회차에서 AI 부트캠프·모빌리티 사업단에 대한 직접 적용요건을 검증하지 못해 제외"},
+    {"url": "https://www.hanbat.ac.kr/prog/bbsArticle/BBSMSTR_000000000054/view.do?mno=sub07_0403&nttId=B000000171995Ah8eI9s", "reason": "공공기관 AX 산학연계 프로젝트는 참고 후보이나 11월 12일 자료로 기본 24시간 신규가 아니며 이번 회차 핵심 이슈와 비교해 우선순위가 낮아 제외"},
+    {"url": "https://jobs.apple.com/en-mo/details/200691537-3715/apo-logistics-manager?team=OPMFG", "reason": "상하이 기반 관리자급 역할로 AI·물류로봇 역량은 확인되나 마감·지원대상과 국내 학생 연계성이 부족해 미채택"}
+  ],
+  "previous_success_run_id": "20261210T080309+0900",
+  "coverage_gaps": [
+    "국립한국교통대 직접 운영 2건은 대학 공식 보도 원문을 찾지 못해 대학 제공자료 기반 복수 언론과 전재본문으로 검증했다.",
+    "직무·요구역량·상태·마감·대상을 모두 충족한 신규 국내 기업·공공기관 AI 채용을 채택하지 못했다.",
+    "충북 예산안은 의결 전이므로 최종 금액·세부공고·수행기관·대학 참여자격을 후속 확인해야 한다.",
+    "EU AI Skills Academy 행사의 결과자료·참여기관 수·교육 반영성과는 공식 페이지에서 확인되지 않았다."
+  ],
+  "coverage_by_scope": {
+    "domestic_government": {"searched": true, "candidates": 4, "adopted": 0, "access_failures": 0, "note": "교육부·KIAT·정책브리핑 확인; 기존 공고 외 신규 직접 변경 미채택"},
+    "universities": {"searched": true, "candidates": 8, "adopted": 2, "access_failures": 2, "note": "국립한국교통대 직접 운영 2건 채택; 여러 권역 대학 후보는 기간·중복·직접성 기준으로 미채택"},
+    "regions": {"searched": true, "candidates": 5, "adopted": 1, "access_failures": 0, "note": "충북·충주 우선 검색; 충청북도의회 2027 예산안 검토보고서 채택"},
+    "industry": {"searched": true, "candidates": 6, "adopted": 0, "access_failures": 0, "note": "제조AX·로봇·철도·항공·자율주행 확인; 신규성·교육연계 직접근거 부족"},
+    "jobs": {"searched": true, "candidates": 7, "adopted": 0, "access_failures": 1, "note": "공식 채용의 직무·역량·상태·마감·대상 점검; 모든 요건과 학생 연계성을 충족한 신규 공고 없음"},
+    "international": {"searched": true, "candidates": 8, "adopted": 1, "access_failures": 1, "note": "OECD·EU·대학·기업 공식자료 확인; EU AI Skills Academy 행사 채택, OECD 기존 이슈 중복"}
+  },
+  "issue_ids": {"NEWS-20261211-001": "new", "NEWS-20261211-002": "new", "NEWS-20261211-003": "new", "NEWS-20261211-004": "new"},
+  "counts": {"collected_new": 4, "event_or_report_new_24h": 4, "supplement_72h_first_collection": 0, "supplement_7d_ongoing_first_collection": 0, "updated": 0, "unchanged_or_duplicate": 4, "unprocessed": 0, "excluded_candidates": 4},
+  "report_path": "reports/2026/12/2026-12-11.md",
+  "changed_paths": ["reports/2026/12/2026-12-11.md", "records/2026/NEWS-20261211-001.json", "records/2026/NEWS-20261211-002.json", "records/2026/NEWS-20261211-003.json", "records/2026/NEWS-20261211-004.json", "indexes/2026-12.md", "manifests/2026/12/20261211T080053+0900.json"],
+  "archive_intent": "prepared"
+}
+

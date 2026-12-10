@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261211-002",
+  "title": "산학연계 모빌리티 AI 캡스톤디자인 경진대회",
+  "category": "bootcamp",
+  "priority": "A",
+  "priority_reason": "국립한국교통대 부트캠프(AI)사업의 철도·교통 AI 산학프로젝트 운영·산출물·기업평가 구조를 보여 주는 직접 사례다.",
+  "first_seen_at": "2026-12-11T08:04:56+09:00",
+  "last_verified_at": "2026-12-11T08:04:56+09:00",
+  "published_date": "2026-12-10",
+  "modified_date": null,
+  "event_date": "2026-09-03/2026-12-09",
+  "effective_date": null,
+  "freshness": "new_24h",
+  "change_status": "new",
+  "organizations": ["국립한국교통대학교", "국립한국교통대학교 첨단산업 인재양성 부트캠프(AI)사업단", "크리웨이브"],
+  "regions": ["경기", "의왕"],
+  "sectors": ["AI", "철도", "교통", "모빌리티", "임베디드", "산학협력"],
+  "keywords": ["캡스톤디자인", "엣지컴퓨팅", "라즈베리파이", "딥러닝", "임베디드 SW", "지능형 교통시스템", "야외시험"],
+  "program_year": "2026학년도",
+  "notice_number": null,
+  "verification_level": "media_only",
+  "verified_facts": [
+    {"fact_id": "NEWS-20261211-002-F1", "text": "철도AI데이터공학부·철도인공지능전공·철도데이터사이언스전공 재학생 40명이 6개 팀으로 2026년 9월 3일부터 12월 9일까지 15주간 프로젝트에 참여했다.", "source_urls": ["https://www.gukjenews.com/news/articleView.html?idxno=3778614", "https://www.mimint.co.kr/bbs/view/news/S1N17/5718826"], "evidence_locator": "전재본문 33~40행", "claim_type": "confirmed_fact"},
+    {"fact_id": "NEWS-20261211-002-F2", "text": "학생들은 라즈베리파이·AI 엣지컴퓨팅 보드·카메라·센서와 머신러닝·딥러닝·임베디드 SW를 결합해 지능형 교통시스템을 구현했다.", "source_urls": ["https://www.mimint.co.kr/bbs/view/news/S1N17/5718826"], "evidence_locator": "전재본문 40~47행", "claim_type": "confirmed_fact"},
+    {"fact_id": "NEWS-20261211-002-F3", "text": "결과물에는 열차 접근 경보, 지능형 보행신호 연장, 우회전 차량 경보, 철도 입환 보조 시스템이 포함됐다.", "source_urls": ["https://www.mimint.co.kr/bbs/view/news/S1N17/5718826"], "evidence_locator": "전재본문 46~47행", "claim_type": "confirmed_fact"},
+    {"fact_id": "NEWS-20261211-002-F4", "text": "크리웨이브는 산업·기술 특강, 중간발표 기술컨설팅, 최종평가를 지원했고 교수진과 산업체 전문가가 최종 작품을 평가했다.", "source_urls": ["https://www.mimint.co.kr/bbs/view/news/S1N17/5718826"], "evidence_locator": "전재본문 49~55행", "claim_type": "confirmed_fact"}
+  ],
+  "sources": [
+    {"title": "국립한국교통대, 모빌리티 AI 경진대회 개최…학생 40명 6개 팀 참여", "publisher": "국제뉴스", "source_type": "media", "url": "https://www.gukjenews.com/news/articleView.html?idxno=3778614", "normalized_url": "https://www.gukjenews.com/news/articleView.html?idxno=3778614", "published_date": "2026-12-10", "accessed_at": "2026-12-11T08:04:56+09:00", "verification_scope": "운영기간·학생·팀·기술·산출물·기업지원·평가", "evidence_locator": "검색 원문과 접근 가능한 전재본문"},
+    {"title": "국립한국교통대, 모빌리티 AI 경진대회 개최…학생 40명 6개 팀 참여", "publisher": "마이민트(국제뉴스 전재)", "source_type": "media", "url": "https://www.mimint.co.kr/bbs/view/news/S1N17/5718826", "normalized_url": "https://www.mimint.co.kr/bbs/view/news/S1N17/5718826", "published_date": "2026-12-10", "accessed_at": "2026-12-11T08:04:56+09:00", "verification_scope": "국제뉴스 본문 전체 접근", "evidence_locator": "본문 15~58행"}
+  ],
+  "notice": {"eligibility": null, "support": null, "deadline": null, "application_url": null, "current_status": "not_a_notice", "university_eligibility_verified": true},
+  "analysis": {"relevance": "철도·교통 문제를 AI 모델, 엣지 하드웨어, 임베디드 SW, 야외시험까지 연결한 사업단 직접 프로젝트다.", "interpretations": ["작동형 산출물과 산업체 중간·최종평가를 결합한 전주기 프로젝트 운영 근거다."], "proposed_action": "문제정의서, 데이터·모델 카드, 통합시험·야외시험 기록, 산업체 피드백을 공통 산출물로 표준화하는 방안을 검토한다.", "prerequisites": ["장비·안전관리 계획", "데이터 확보·사용권", "기업 멘토 역할", "교과·비교과 인정기준", "평가루브릭"], "limitations": ["대학 공식 원문을 찾지 못해 대학 제공자료 기반 언론보도로 검증했다.", "취업·사업화 성과는 확인되지 않았다."]},
+  "development": {"use_cases": ["교육과정", "비교과", "산학프로젝트", "기업수요조사", "성과관리"], "transferable_mechanism": "산업체가 과제 맥락·기술컨설팅·평가를 제공하고 학생이 하드웨어·AI·SW 통합시스템을 구현·시험한다.", "evidence_fact_ids": ["NEWS-20261211-002-F1", "NEWS-20261211-002-F2", "NEWS-20261211-002-F3", "NEWS-20261211-002-F4"], "candidate_partners": ["크리웨이브(본 사례의 참여기업이며 향후 협력은 별도 검토 필요)"], "resource_requirements": ["라즈베리파이·AI 엣지보드·카메라·센서", "모델 학습환경", "임베디드 SW 개발환경", "야외시험 공간", "기업·교수 평가자"], "eligibility_checks": ["안전관리", "장비·재료비 집행기준", "기업협약", "교과·비교과 인정"], "evidence_gaps": ["학생별 성취도", "기업 현장 적용", "후속 취업·사업화", "공식 사업단 원문"], "maturity": "evidence_only"},
+  "related_issue_ids": [],
+  "report_paths": ["reports/2026/12/2026-12-11.md"],
+  "changes": [{"changed_at": "2026-12-11T08:04:56+09:00", "run_id": "20261211T080053+0900", "field": "record", "before": null, "after": "created", "reason": "기본 24시간 검색에서 기존 색인에 없는 별도 산학연계 모빌리티 AI 프로젝트를 확인했다.", "source_urls": ["https://www.gukjenews.com/news/articleView.html?idxno=3778614", "https://www.mimint.co.kr/bbs/view/news/S1N17/5718826"]}]
+}
+

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261211-001",
+  "title": "국립한국교통대 LEAD 클래스 동계 현장실습 AI·코딩 실무교육",
+  "category": "bootcamp",
+  "priority": "A",
+  "priority_reason": "국립한국교통대 부트캠프(AI)사업단의 동계 현장실습 사전교육·기업연계·학생지원 구조를 보여 주는 직접 운영 사례다.",
+  "first_seen_at": "2026-12-11T08:04:56+09:00",
+  "last_verified_at": "2026-12-11T08:04:56+09:00",
+  "published_date": "2026-12-10",
+  "modified_date": null,
+  "event_date": "2026-12-09",
+  "effective_date": null,
+  "freshness": "new_24h",
+  "change_status": "new",
+  "organizations": ["국립한국교통대학교", "국립한국교통대학교 첨단산업 인재양성 부트캠프(AI)사업단", "YMX", "우리기술", "한다랩", "위세아이텍", "그릿씨아이씨", "누비콤", "보아스에스이", "고려전자", "헬로에이아이", "데일리소프트", "니나노컴퍼니"],
+  "regions": ["충북", "충주"],
+  "sectors": ["AI", "제조", "품질관리", "현장실습", "산학협력"],
+  "keywords": ["LEAD 클래스", "생성형 AI", "Git", "에이전틱 코딩", "바이브코딩", "Excel", "공차 판정"],
+  "program_year": "2026학년도",
+  "notice_number": null,
+  "verification_level": "media_only",
+  "verified_facts": [
+    {"fact_id": "NEWS-20261211-001-F1", "text": "국립한국교통대학교는 2026년 12월 9일 충주캠퍼스에서 동계 현장실습 참여 학생 대상 AI·코딩 실무교육을 운영했다.", "source_urls": ["https://www.veritas-a.com/news/articleView.html?idxno=642258", "https://www.gukjenews.com/news/articleView.html?idxno=3777868"], "evidence_locator": "기사 본문 교육 일시·대상", "claim_type": "confirmed_fact"},
+    {"fact_id": "NEWS-20261211-001-F2", "text": "교육은 LLM·생성형 AI, Git 코드관리·리뷰, VS Code·Codex 에이전틱 코딩, Excel 측정값 분석·공차 판정·자동출력을 실습 중심으로 다뤘다.", "source_urls": ["https://www.veritas-a.com/news/articleView.html?idxno=642258", "https://www.mimint.co.kr/bbs/view/news/S1N17/5717438"], "evidence_locator": "베리타스알파 본문 교육내용; 전재본문 38~47행", "claim_type": "confirmed_fact"},
+    {"fact_id": "NEWS-20261211-001-F3", "text": "동계 현장실습에는 11개 기업과 학생 22명이 참여한다고 보도됐다.", "source_urls": ["https://www.veritas-a.com/news/articleView.html?idxno=642258", "https://www.mimint.co.kr/bbs/view/news/S1N17/5717438"], "evidence_locator": "기사 본문 참여기업·학생 수", "claim_type": "confirmed_fact"},
+    {"fact_id": "NEWS-20261211-001-F4", "text": "현장실습 참여 학생 1인당 4주 기준 210만 원의 실습지원비와 산재보험료를 지원한다고 보도됐다.", "source_urls": ["https://www.veritas-a.com/news/articleView.html?idxno=642258", "https://www.mimint.co.kr/bbs/view/news/S1N17/5717438"], "evidence_locator": "기사 본문 학생지원 설명", "claim_type": "confirmed_fact"}
+  ],
+  "sources": [
+    {"title": "한국교통대 '첨단산업 AI 프로젝트 LEAD 클래스' 운영..동계 현장실습생 대상 AI/코딩 실무교육", "publisher": "베리타스알파", "source_type": "media", "url": "https://www.veritas-a.com/news/articleView.html?idxno=642258", "normalized_url": "https://www.veritas-a.com/news/articleView.html?idxno=642258", "published_date": "2026-12-10", "accessed_at": "2026-12-11T08:04:56+09:00", "verification_scope": "교육일·대상·교육내용·참여기업·학생 수·지원비·보험", "evidence_locator": "기사 전체 본문"},
+    {"title": "국립한국교통대, LEAD 클래스 운영…생성형 AI·에이전틱 코딩 실습", "publisher": "국제뉴스", "source_type": "media", "url": "https://www.gukjenews.com/news/articleView.html?idxno=3777868", "normalized_url": "https://www.gukjenews.com/news/articleView.html?idxno=3777868", "published_date": "2026-12-10", "accessed_at": "2026-12-11T08:04:56+09:00", "verification_scope": "교육일·대상·교육내용·참여기업·학생 수·지원비·보험", "evidence_locator": "검색 원문과 접근 가능한 전재본문"},
+    {"title": "국립한국교통대, LEAD 클래스 운영…생성형 AI·에이전틱 코딩 실습", "publisher": "마이민트(국제뉴스 전재)", "source_type": "media", "url": "https://www.mimint.co.kr/bbs/view/news/S1N17/5717438", "normalized_url": "https://www.mimint.co.kr/bbs/view/news/S1N17/5717438", "published_date": "2026-12-10", "accessed_at": "2026-12-11T08:04:56+09:00", "verification_scope": "국제뉴스 본문 전체 접근", "evidence_locator": "본문 15~55행"}
+  ],
+  "notice": {"eligibility": null, "support": "참여 학생 1인당 4주 기준 210만 원 실습지원비와 산재보험료 지원(언론보도 기준)", "deadline": null, "application_url": null, "current_status": "not_a_notice", "university_eligibility_verified": true},
+  "analysis": {"relevance": "기업 현장실습 전에 생성형 AI·코드관리·데이터 자동화를 직무 맥락과 연결한 직접 운영 사례다.", "interpretations": ["사전교육을 도구·코드·데이터·직무의 통합 모듈로 구성할 수 있는 근거다.", "기업 지원과 학생 지원을 함께 설계한 구조가 확인된다."], "proposed_action": "업무·데이터 이해, AI 사용, 코드리뷰, 오류·보안 점검, 산출물로 이어지는 현장실습 전 공통 체크리스트의 적용 가능성을 검토한다.", "prerequisites": ["기업 보안정책", "현장실습 운영규정", "학사 인정기준", "지원비·보험 사업비 집행근거"], "limitations": ["대학 공식 보도 원문을 찾지 못해 대학 제공자료 기반 언론보도로 검증했다.", "학생 성취도와 현장 적용성과는 확인되지 않았다."]},
+  "development": {"use_cases": ["교육과정", "비교과", "산학프로젝트", "현장실습인턴십", "학생지원", "성과관리"], "transferable_mechanism": "현장실습 전 기업 직무를 기준으로 생성형 AI, 코드관리, 데이터분석·자동화 실습을 묶고 공통 산출물을 남긴다.", "evidence_fact_ids": ["NEWS-20261211-001-F1", "NEWS-20261211-001-F2", "NEWS-20261211-001-F3", "NEWS-20261211-001-F4"], "candidate_partners": [], "resource_requirements": ["AI·코딩 실습환경", "기업 직무자료", "강사·기업멘토", "보안·오류 검증 체크리스트"], "eligibility_checks": ["현장실습 운영규정", "사업비 지침", "보험 가입기준"], "evidence_gaps": ["학생 성취도", "현장실습 후속성과", "공식 사업단 보도자료"], "maturity": "evidence_only"},
+  "related_issue_ids": ["NEWS-20261203-001"],
+  "report_paths": ["reports/2026/12/2026-12-11.md"],
+  "changes": [{"changed_at": "2026-12-11T08:04:56+09:00", "run_id": "20261211T080053+0900", "field": "record", "before": null, "after": "created", "reason": "기본 24시간 검색에서 기존 LEAD 클래스와 날짜·교육내용·참여기업이 다른 별도 회차를 확인했다.", "source_urls": ["https://www.veritas-a.com/news/articleView.html?idxno=642258", "https://www.gukjenews.com/news/articleView.html?idxno=3777868"]}]
+}
+

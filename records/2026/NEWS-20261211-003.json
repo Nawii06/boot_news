@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261211-003",
+  "title": "충북 2027 예산안의 제조AX·모빌리티·초광역 인재양성 편성",
+  "category": "policy_region",
+  "priority": "B",
+  "priority_reason": "충북의 제조AX·온디바이스 AI·자율주행 모빌리티·초광역 인재양성 사업 방향을 보여 주지만 아직 의결 전 예산안이다.",
+  "first_seen_at": "2026-12-11T08:04:56+09:00",
+  "last_verified_at": "2026-12-11T08:04:56+09:00",
+  "published_date": "2026-12-10",
+  "modified_date": null,
+  "event_date": "2026-12-10",
+  "effective_date": null,
+  "freshness": "new_24h",
+  "change_status": "new",
+  "organizations": ["충청북도", "충청북도의회", "충청북도의회 예산결산특별위원회"],
+  "regions": ["충북", "충주", "충청권"],
+  "sectors": ["제조AX", "온디바이스 AI", "자율주행", "모빌리티", "지역인재양성"],
+  "keywords": ["2027 예산안", "제조AX 산학혁신파크", "온디바이스 AI", "충청권 자율주행 모빌리티", "지역성장 인재양성체계", "초광역"],
+  "program_year": "2027",
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {"fact_id": "NEWS-20261211-003-F1", "text": "충청북도의회 검토보고서는 AI과학인재국 2027년 예산안을 200,697,219천 원으로 제시해 2026년 당초예산보다 28,723,332천 원(12.52%) 감소한 것으로 정리했다.", "source_urls": ["https://council.chungbuk.go.kr/kr/bbs/download.do?bbs_id=billData&uid=32387#page=183"], "evidence_locator": "PDF 178쪽, lines 6904~6918", "claim_type": "announced_plan"},
+    {"fact_id": "NEWS-20261211-003-F2", "text": "예산안에는 제조AX 산학혁신파크 200,000천 원, 온디바이스 AI 서비스 실증·확산 294,600천 원, 충청권 자율주행 모빌리티 고도화 933,000천 원이 신규 편성안으로 포함됐다.", "source_urls": ["https://council.chungbuk.go.kr/kr/bbs/download.do?bbs_id=billData&uid=32387#page=183"], "evidence_locator": "PDF 179쪽, lines 6929~6955", "claim_type": "announced_plan"},
+    {"fact_id": "NEWS-20261211-003-F3", "text": "초광역 지역성장 인재양성체계 사업은 2,280,000천 원, 지역성장 인재양성체계 사업은 39,562,800천 원으로 편성안에 제시됐다.", "source_urls": ["https://council.chungbuk.go.kr/kr/bbs/download.do?bbs_id=billData&uid=32387#page=183"], "evidence_locator": "PDF 180쪽, lines 6985~6994", "claim_type": "announced_plan"},
+    {"fact_id": "NEWS-20261211-003-F4", "text": "보고서는 지역성장 인재양성체계 사업 감액이 교육부의 예산구조 변경에 따른 초광역 사업 국비 직접교부와 성과평가 인센티브 추후 배정 때문이라고 설명했다.", "source_urls": ["https://council.chungbuk.go.kr/kr/bbs/download.do?bbs_id=billData&uid=32387#page=183"], "evidence_locator": "PDF 178쪽, lines 6921~6926", "claim_type": "announced_plan"}
+  ],
+  "sources": [{"title": "2027년도 충청북도 예산안·기금운용계획안 검토보고서", "publisher": "충청북도의회 예산결산특별위원회 전문위원", "source_type": "government_official", "url": "https://council.chungbuk.go.kr/kr/bbs/download.do?bbs_id=billData&uid=32387#page=183", "normalized_url": "https://council.chungbuk.go.kr/kr/bbs/download.do?bbs_id=billData&uid=32387", "published_date": "2026-12-10", "accessed_at": "2026-12-11T08:04:56+09:00", "verification_scope": "예산안 상태·AI과학인재국 총액·주요 신규사업·지역인재양성 편성·감액 사유", "evidence_locator": "표지 및 PDF 178~180쪽"}],
+  "notice": {"eligibility": null, "support": null, "deadline": null, "application_url": null, "current_status": "budget_proposal_under_review", "university_eligibility_verified": false},
+  "analysis": {"relevance": "사업단의 지역 기업수요·프로젝트 후보 발굴에 관련된 충북의 2027 AX·모빌리티·인재양성 예산 방향이다.", "interpretations": ["신규 편성안은 지역 정책수요의 단서이지만 사업 확정이나 대학 참여자격을 뜻하지 않는다.", "RISE 계열 감액은 재원경로 변경 설명과 함께 해석해야 한다."], "proposed_action": "제조AX·온디바이스 AI·자율주행 모빌리티 사업의 수행기관·기업수요·인재양성 과제를 사전 매핑한다.", "prerequisites": ["도의회 최종 의결", "세부 사업설명서", "공모·수행기관", "대학 참여자격", "국비·도비 집행기준"], "limitations": ["예산안 단계이며 최종 의결·사업공고 전이다.", "대학·사업단 참여 가능성과 일정은 확인되지 않았다."]},
+  "development": {"use_cases": ["신규사업기획", "교육과정", "산학프로젝트", "기업수요조사", "성과관리", "사업비행정"], "transferable_mechanism": "지역의 AX·모빌리티 예산사업을 기업과제·교육모듈·실증프로젝트 후보로 사전 매핑하고 최종 공고 후 자격을 재검증한다.", "evidence_fact_ids": ["NEWS-20261211-003-F1", "NEWS-20261211-003-F2", "NEWS-20261211-003-F3", "NEWS-20261211-003-F4"], "candidate_partners": ["충청북도·향후 공고상 수행기관(검토후보, 자격·역할 미확정)"], "resource_requirements": ["정책·예산 모니터링", "기업수요조사", "교원·장비·실증환경 검토"], "eligibility_checks": ["도의회 의결", "공모 자격", "중복수혜", "사업비 지침"], "evidence_gaps": ["최종 의결액", "세부 수행기관", "공모 일정", "대학 참여자격", "기업 과제"], "maturity": "concept_review"},
+  "related_issue_ids": ["NEWS-20261203-002", "NEWS-20261208-001"],
+  "report_paths": ["reports/2026/12/2026-12-11.md"],
+  "changes": [{"changed_at": "2026-12-11T08:04:56+09:00", "run_id": "20261211T080053+0900", "field": "record", "before": null, "after": "created", "reason": "기본 24시간 검색에서 기존 색인에 없는 충북 공식 2027 예산안 검토자료를 확인했다.", "source_urls": ["https://council.chungbuk.go.kr/kr/bbs/download.do?bbs_id=billData&uid=32387#page=183"]}]
+}
+

@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261212T075855+0900",
+  "scheduled_at": "2026-12-12T08:00:00+09:00",
+  "cutoff_at": "2026-12-12T08:00:00+09:00",
+  "started_at": "2026-12-12T07:58:55+09:00",
+  "collection_completed_at": "2026-12-12T08:02:58+09:00",
+  "search_window": {"start": "2026-12-11T08:00:00+09:00", "end": "2026-12-12T08:00:00+09:00"},
+  "supplement_windows": [{"type": "72h", "start": "2026-12-09T08:00:00+09:00", "end": "2026-12-12T08:00:00+09:00", "reason": "기본 24시간 안의 사업 직접 관련 공식 신규자료가 부족해 타 대학 현장실습·제조AX·해외 채용을 보완 확인"}],
+  "search_status": "completed_with_documented_gaps",
+  "queries": [
+    {"scope": "direct_local", "query": "국립한국교통대학교 부트캠프 AI 2026년 12월 11일 공식", "status": "completed", "adopted": 0},
+    {"scope": "direct_government", "query": "첨단산업 인재양성 부트캠프 교육부 KIAT 2026년 12월 11일", "status": "completed", "adopted": 0},
+    {"scope": "regional", "query": "충북 충주 AI 인재양성 산학협력 제조AX 로봇 모빌리티 2026년 12월 11일 공식", "status": "completed", "adopted": 0},
+    {"scope": "regional_official_crosscheck", "query": "site:chungbuk.go.kr OR site:chungju.go.kr 2026-12-11 AI 제조AX", "status": "completed", "adopted": 0},
+    {"scope": "national_policy", "query": "AI 인재양성 대학 기업 공동교육 RISE 현장실습 2026년 12월 11일 공식", "status": "completed", "adopted": 0},
+    {"scope": "universities", "query": "site:ac.kr AI 부트캠프 산학협력 현장실습 인턴십 2026년 12월 9일 이후", "status": "completed", "adopted": 1},
+    {"scope": "jobs_domestic", "query": "국내 기업 공공기관 AI 로봇 자율주행 채용 2026년 12월 11일 공식", "status": "completed", "adopted": 0},
+    {"scope": "industry", "query": "제조AX 로봇 철도 항공 자율주행 모빌리티 AI 2026년 12월 10일 이후 정부 기업 공식", "status": "completed", "adopted": 1},
+    {"scope": "international_oecd", "query": "site:oecd.org AI skills workforce industry December 11 2026", "status": "completed", "adopted": 1},
+    {"scope": "international_eu", "query": "site:ec.europa.eu AI skills university industry December 11 2026", "status": "completed", "adopted": 0},
+    {"scope": "international_universities", "query": "site:edu AI industry partnership workforce robotics December 11 2026 official", "status": "completed", "adopted": 0},
+    {"scope": "international_company_jobs", "query": "official careers robotics autonomy physical AI internship posted December 9 2026", "status": "completed", "adopted": 1},
+    {"scope": "official_domain_crosscheck", "query": "site:go.kr 2026-12-11 AI 인재양성 대학 기업 교육; site:kiat.or.kr 2026-12-11 AI 인재양성 부트캠프", "status": "completed", "adopted": 0}
+  ],
+  "checked_official_sites": [
+    {"site": "대상 ChatGPT Page", "scope": "기존 날짜·이슈 ID·원문 URL·Agent Instructions", "result": "2026-12-12 08:00 KST 회차 없음; 최신 회차는 2026-12-11 08:00 KST; 검색 선택에 별도 Agent Instructions 블록 없음"},
+    {"site": "GitHub Nawii06/boot_news", "scope": "공개범위·기본 브랜치·최신 HEAD·월별 색인·후보 중복", "result": "public, 기본 브랜치 main, HEAD 273453a7dc4bed24a728c754fad1a6b92e46b5e9; 2027 부트캠프 공고는 기존 NEWS-20261209-001로 확인, 4개 신규 후보 제목·URL 식별자는 색인·코드검색에 없음"},
+    {"site": "국립한국교통대학교·교육부·KIAT", "scope": "사업단 직접 공고·운영지침·2027 사업공고", "result": "기준창 신규 직접 변경 없음; 2027 공고는 기존 NEWS-20261209-001과 중복·변동 없음"},
+    {"site": "전남대학교", "scope": "타 대학 AI부트캠프 기업교육·현장실습", "result": "동계 인턴십 3차 추가모집의 대상·지원·마감·실습기간·신청경로를 공식 원문에서 확인해 채택"},
+    {"site": "충청북도·충주시·충청북도의회·충북기업진흥원", "scope": "지역 AI·제조AX·모빌리티·인재양성", "result": "기본 24시간 신규 핵심 정책 미채택; 기존 예산안·제조AX 지원과 중복 대조"},
+    {"site": "산업통상부", "scope": "제조AX·로봇·자율주행 규제·실증", "result": "12월 10일 M.AX 현장 규제발굴단 공식자료 1건 채택; 12월 11일 산업규제혁신의 날 자료는 기준시각 이전 공개시각 불명으로 신규 확정 제외"},
+    {"site": "국내 기업·공공기관 공식 채용", "scope": "AI·로봇·자율주행 직무·역량·상태·마감·대상", "result": "필수 항목을 모두 확인할 신규 국내 채용 미채택; HL Robotics는 공개 목록에서 세부요건·마감을 확인하지 못함"},
+    {"site": "OECD", "scope": "AI 산업·노동·교육·역량", "result": "62개국 AI 사용·핵심업무 활용·확산장벽 워킹페이퍼 1건 채택"},
+    {"site": "해외 대학·EU·기업 공식페이지", "scope": "대학-기업 연계·AI 인력양성·로봇·자율시스템 채용", "result": "Caterpillar 공식 피지컬AI 인턴 공고 1건 채택; EU·해외 대학 추가 적격자료 미채택"}
+  ],
+  "verification_failures": [
+    {"url": "https://www.kiat.or.kr/commonfile/fileidDownLoad.do?file_id=018349C331AE4184B967D59D90FBBF31", "reason": "KIAT 문제해결형 운영계획 PDF 다운로드가 웹 도구에서 직접 열리지 않았으나 동일 사건은 기존 NEWS-20261209-001의 공식 공고·K-PASS 교차검증으로 중복 판정"},
+    {"url": "https://www.kiat.or.kr/commonfile/fileidDownLoad.do?file_id=531151B840AB403DA30886721C317587", "reason": "KIAT 첨단인재형·실전인재형 운영계획 PDF 다운로드가 웹 도구에서 직접 열리지 않았으나 동일 사건은 기존 NEWS-20261209-001과 중복 판정"},
+    {"url": "https://www.hlrobotics.co.kr/careers", "reason": "공식 목록에서 진행 중 공고명은 확인했으나 직무 세부요건·마감·지원대상을 모두 검증하지 못해 채용 이슈에서 제외"}
+  ],
+  "excluded_candidates": [
+    {"url": "https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=90&contents_id=d7056d94135f46d6b10ce798d34e256f", "reason": "2027년 문제해결형 공고는 기존 NEWS-20261209-001과 동일 사건이며 실질 변경 없음"},
+    {"url": "https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=90&contents_id=34c3493b0fcd4d6c8a796b022951795e", "reason": "2027년 첨단인재형·실전인재형 공고는 기존 NEWS-20261209-001과 동일 사건이며 실질 변경 없음"},
+    {"url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172528/view?mno=&pageIndex=1", "reason": "등록일은 2026-12-11이나 공개시각이 없어 08:00 KST 이전 공개 여부를 확정할 수 없어 본회차 신규에서 보류"},
+    {"url": "https://www.hlrobotics.co.kr/careers", "reason": "공식 원문에서 직무 세부요건·마감·대상을 모두 확인하지 못함"},
+    {"url": "https://job.gg.go.kr/empmEdu/list.do?srchNcsLcds=12%2C13%2C18%2C20%2C24", "reason": "동명 민간·청년도약 교육 후보가 섞여 있고 최근 24시간 신규 공식 직접자료가 아니어서 제외"}
+  ],
+  "previous_success_run_id": "20261211T080053+0900",
+  "coverage_gaps": [
+    "국립한국교통대·충북·충주에서 기본 24시간 안에 새로 검증된 직접 공고·정책은 채택하지 못했다.",
+    "직무·역량·상태·마감·대상을 모두 확인한 신규 국내 기업·공공기관 AI 채용을 채택하지 못했다.",
+    "산업통상부 12월 11일 자료는 정확한 공개시각이 없어 기준시각 이전 공개 여부를 확정하지 못했다.",
+    "해외 인턴 공고는 미국 현지 근무·비자 미지원 조건으로 국내 학생의 직접 적용 가능성이 제한된다."
+  ],
+  "coverage_by_scope": {
+    "domestic_government": {"searched": true, "candidates": 6, "adopted": 1, "access_failures": 2, "note": "교육부·KIAT·산업통상부 확인; 기존 직접 공고는 중복, M.AX 규제발굴단 채택"},
+    "universities": {"searched": true, "candidates": 7, "adopted": 1, "access_failures": 0, "note": "여러 권역 대학·공동교육·현장실습 검색; 전남대 AI부트캠프 인턴 모집 채택"},
+    "regions": {"searched": true, "candidates": 4, "adopted": 0, "access_failures": 0, "note": "충북·충주 우선 검색; 기준창 신규 핵심 미채택"},
+    "industry": {"searched": true, "candidates": 7, "adopted": 1, "access_failures": 0, "note": "제조AX·로봇·철도·항공·자율주행 확인; M.AX 현장 규제발굴단 채택"},
+    "jobs": {"searched": true, "candidates": 8, "adopted": 1, "access_failures": 1, "note": "국내외 공식 채용에서 직무·역량·상태·마감·대상 점검; 국내 미채택, Caterpillar 해외 인턴 채택"},
+    "international": {"searched": true, "candidates": 9, "adopted": 2, "access_failures": 0, "note": "OECD·EU·해외 대학·기업 공식자료 확인; OECD 워킹페이퍼와 Caterpillar 인턴 채택"}
+  },
+  "issue_ids": {"NEWS-20261212-001": "new", "NEWS-20261212-002": "new", "NEWS-20261212-003": "new", "NEWS-20261212-004": "new"},
+  "counts": {"collected_new": 4, "event_or_report_new_24h": 1, "supplement_72h_first_collection": 3, "supplement_7d_ongoing_first_collection": 0, "updated": 0, "unchanged_or_duplicate": 5, "unprocessed": 0, "excluded_candidates": 5},
+  "report_path": "reports/2026/12/2026-12-12.md",
+  "changed_paths": ["reports/2026/12/2026-12-12.md", "records/2026/NEWS-20261212-001.json", "records/2026/NEWS-20261212-002.json", "records/2026/NEWS-20261212-003.json", "records/2026/NEWS-20261212-004.json", "indexes/2026-12.md", "manifests/2026/12/20261212T075855+0900.json"],
+  "archive_intent": "prepared"
+}

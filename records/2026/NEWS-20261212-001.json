@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261212-001",
+  "title": "전남대 AI부트캠프 동계 인턴십 3차 추가모집",
+  "category": "bootcamp",
+  "priority": "B",
+  "priority_reason": "교육과정 이수·이수예정자를 기업 현장실습과 학생지원·채용 검토에 연결한 타 대학의 구체적 운영사례다.",
+  "first_seen_at": "2026-12-12T08:02:58+09:00",
+  "last_verified_at": "2026-12-12T08:02:58+09:00",
+  "published_date": "2026-12-09",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": "2026-12-11",
+  "freshness": "supplement_72h",
+  "change_status": "new",
+  "organizations": ["전남대학교", "전남대학교 AI부트캠프사업단", "주식회사 에이드올"],
+  "regions": ["광주", "전남"],
+  "sectors": ["AI", "IT", "현장실습", "인턴십"],
+  "keywords": ["AI부트캠프", "현장실습", "동계 인턴십", "교육과정 이수", "취업연계", "학생지원"],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {"fact_id": "NEWS-20261212-001-F1", "text": "지원 대상은 전남대학교 학부 재학생 중 AI부트캠프 교육과정 기이수자 또는 2027학년도 상반기 이수예정자이며, 휴학생·타 대학 학생·2027년 2월 졸업예정자는 제외된다. 모집인원은 약 3명이다.", "source_urls": ["https://cnutoday.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=342&key=1028&page=1"], "evidence_locator": "공식 공지 77~83행", "claim_type": "confirmed_fact"},
+    {"fact_id": "NEWS-20261212-001-F2", "text": "지원기간은 2026년 12월 11일부터 16일 23:59까지이고 기업 면접·최종 선발은 12월 23일까지이며, 실습은 2026년 12월 말부터 2027년 2월 중 기업별 4주 또는 8주로 운영된다.", "source_urls": ["https://cnutoday.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=342&key=1028&page=1"], "evidence_locator": "공식 공지 85~89행", "claim_type": "confirmed_fact"},
+    {"fact_id": "NEWS-20261212-001-F3", "text": "현재 참여기업은 광주 동구의 에이드올이며, 표준 현장실습 실습지원금, 원거리 숙박·거주비, 현업 프로젝트·기업 멘토링, 기업별 우수실습생 우선채용 검토 및 채용 확정 시 취업장학금이 안내됐다.", "source_urls": ["https://cnutoday.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=342&key=1028&page=1"], "evidence_locator": "공식 공지 67~75행", "claim_type": "announced_plan"}
+  ],
+  "sources": [
+    {"title": "[전남대 AI부트캠프사업단] 2026학년도 동계 인턴십(현장실습) 3차 추가 모집 안내", "publisher": "전남대학교", "source_type": "official_university_notice", "url": "https://cnutoday.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=342&key=1028&page=1", "normalized_url": "https://cnutoday.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=342&key=1028&page=1", "published_date": "2026-12-09", "accessed_at": "2026-12-12T08:02:58+09:00", "verification_scope": "대상·제외대상·모집인원·기업·지원·신청기간·선발·실습기간·신청경로", "evidence_locator": "공식 공지 55~95행"}
+  ],
+  "notice": {"eligibility": "전남대학교 학부 재학생이면서 AI부트캠프 교육과정 기이수자 또는 2027학년도 상반기 이수예정자. 휴학생·타 대학 학생·2027년 2월 졸업예정자 제외.", "support": "표준 현장실습 실습지원금, 원거리 숙박·거주비, 현업 프로젝트·기업 멘토링, 기업별 우선채용 검토, 채용 확정 시 취업장학금", "deadline": "2026-12-16T23:59:00+09:00", "application_url": "https://swintern.jnu.ac.kr/main/jnu?gc=PROSINSTUDENT", "current_status": "open", "university_eligibility_verified": false},
+  "analysis": {"relevance": "교육과정 이수와 기업 현장실습·학생지원·채용 검토를 연결한 운영사례다.", "interpretations": ["교육단계별 현장실습 진입기준과 기업별 과제·지원정보를 함께 제시하는 구조를 참고할 수 있다."], "proposed_action": "본교 교육과정 이수단계별 현장실습 진입기준과 기업별 과제·멘토·지원정보를 통합 제공할 수 있는지 검토한다.", "prerequisites": ["본교 현장실습 규정", "학점·이수 인정", "기업 협약", "실습지원금·보험·거주비 집행근거", "채용장학금 기준"], "limitations": ["전남대 재학생 대상 공고로 국립한국교통대 학생은 지원할 수 없다.", "우선채용은 기업별 검토사항이며 취업성과가 확정된 것은 아니다."]},
+  "development": {"use_cases": ["교육과정", "비교과", "현장실습인턴십", "취업연계", "학생지원", "성과관리"], "transferable_mechanism": "교육과정 이수·이수예정 자격을 기업 현장실습 선발, 학생지원, 멘토링과 채용 검토에 연결한다.", "evidence_fact_ids": ["NEWS-20261212-001-F1", "NEWS-20261212-001-F2", "NEWS-20261212-001-F3"], "candidate_partners": [], "resource_requirements": ["기업 현장실습 자리", "기업 멘토", "실습지원금", "보험", "원거리 거주비", "선발·이수관리"], "eligibility_checks": ["본교 학생자격", "사업지침", "현장실습·학점 규정", "지원비 집행", "기업 협약"], "evidence_gaps": ["실습과제 상세", "최종 선발결과", "학점인정", "취업성과"], "maturity": "concept_review"},
+  "related_issue_ids": ["NEWS-20261206-001"],
+  "report_paths": ["reports/2026/12/2026-12-12.md"],
+  "changes": [{"changed_at": "2026-12-12T08:02:58+09:00", "run_id": "20261212T075855+0900", "field": "record", "before": null, "after": "created", "reason": "72시간 보완 검색에서 공식 대학 공고의 진행 중 현장실습 모집을 처음 수집했고 기존 색인·URL과 중복되지 않았다.", "source_urls": ["https://cnutoday.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=342&key=1028&page=1"]}]
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261213T080417+0900",
+  "scheduled_at": "2026-12-13T08:00:00+09:00",
+  "cutoff_at": "2026-12-13T08:00:00+09:00",
+  "started_at": "2026-12-13T08:04:17+09:00",
+  "collection_completed_at": "2026-12-13T08:06:28+09:00",
+  "search_window": {"start": "2026-12-12T08:00:00+09:00", "end": "2026-12-13T08:00:00+09:00"},
+  "supplement_windows": [{"type": "72h", "start": "2026-12-10T08:00:00+09:00", "end": "2026-12-13T08:00:00+09:00", "reason": "기본 24시간의 사업 직접 관련 신규자료 부족"}, {"type": "ongoing_notice", "start": "2026-12-07T00:00:00+09:00", "end": "2026-12-13T08:00:00+09:00", "reason": "현재 신청 중이며 제조AI 기업수요·현장실습 연계에 대응 필요성이 있는 공고 확인"}],
+  "search_status": "completed_with_documented_gaps",
+  "queries": [
+    {"scope": "direct_local", "query": "site:ut.ac.kr 국립한국교통대학교 AI 부트캠프 2026년 12월 12일", "status": "completed", "adopted": 0},
+    {"scope": "direct_government", "query": "첨단산업 인재양성 부트캠프 교육부 KIAT 2026년 12월 12일", "status": "completed", "adopted": 0},
+    {"scope": "regional", "query": "충북 충주 AI 인재양성 제조AX 로봇 모빌리티 2026년 12월 12일 공식", "status": "completed", "adopted": 0},
+    {"scope": "national_policy", "query": "AI 인재양성 대학 기업 공동교육 RISE 현장실습 2026년 12월 12일 공식", "status": "completed", "adopted": 0},
+    {"scope": "universities", "query": "site:ac.kr AI 부트캠프 산학협력 현장실습 인턴십 2026년 12월 10일 이후", "status": "completed", "adopted": 0},
+    {"scope": "industry", "query": "제조AX 로봇 철도 항공 자율주행 AI 2026년 12월 12일 정부 기업 공식", "status": "completed", "adopted": 1},
+    {"scope": "jobs_domestic", "query": "국내 기업 공공기관 AI 로봇 자율주행 채용 2026년 12월 12일 공식", "status": "completed", "adopted": 0},
+    {"scope": "international_oecd_eu", "query": "site:oecd.org OR site:ec.europa.eu AI skills workforce robotics December 12 2026", "status": "completed", "adopted": 0},
+    {"scope": "international_universities", "query": "site:edu December 12 2026 AI industry partnership robotics workforce", "status": "completed", "adopted": 0},
+    {"scope": "international_jobs", "query": "official careers AI robotics autonomy internship posted December 10 2026", "status": "completed", "adopted": 1},
+    {"scope": "official_domain_crosscheck", "query": "site:moe.go.kr OR site:kiat.or.kr OR site:motir.go.kr 2026-12-12 AI 인재양성 제조AI", "status": "completed", "adopted": 0}
+  ],
+  "checked_official_sites": [
+    {"site": "대상 ChatGPT Page", "scope": "기존 회차·이슈 ID·원문 URL·Agent Instructions", "result": "2026-12-13 08:00 KST 회차 없음; 최신 회차 2026-12-12; 별도 Agent Instructions 블록 없음"},
+    {"site": "GitHub Nawii06/boot_news", "scope": "공개범위·기본 브랜치·HEAD·월별 색인·후보 중복", "result": "public, 기본 브랜치 main, 직전 HEAD 0f130c6f5fe2895999f796b5724c7090b4cae334; 채택 후보 제목·URL·공고번호 중복 없음"},
+    {"site": "국립한국교통대학교·교육부·한국산업기술진흥원", "scope": "부트캠프 직접 공고·운영지침·설명회", "result": "기준창 신규 직접 변경 없음; 2027 공고·설명회 장소는 NEWS-20261209-001과 중복·변동 없음"},
+    {"site": "충청북도·충주시·충북과학기술혁신원", "scope": "지역 AI·제조AX·모빌리티·인재양성", "result": "기본 24시간 신규 핵심 정책 미채택; 기존 사업·예산자료와 중복"},
+    {"site": "중소벤처기업부·기업마당·스마트공장 사업관리시스템", "scope": "제조AI·자율형공장·전문인력 현장실습", "result": "2027년 스마트공장 구축지원 진행 중 공고의 대상·규모·신청기간·데이터표준·현장실습 연계를 확인해 첫 수집"},
+    {"site": "국내 기업·공공기관 공식 채용", "scope": "AI·로봇·자율주행 직무·역량·상태·마감·대상", "result": "필수 항목을 모두 확인한 기본창 신규 국내 채용 미채택"},
+    {"site": "OECD·EU·영국 정부·해외 대학·기업", "scope": "AI 정책·대학-기업 연계·로봇 직무교육·채용", "result": "영국 정부 공식 IT·로봇 지원 견습 공고 1건 채택; OECD·EU·해외 대학 추가 적격자료 미채택"}
+  ],
+  "verification_failures": [{"url": "https://www.hlrobotics.co.kr/careers", "reason": "목록의 진행상태는 확인했으나 개별 공고 직무요건·마감·대상 전체를 공식 원문에서 확인하지 못해 제외"}],
+  "excluded_candidates": [
+    {"url": "https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=90&contents_id=d7056d94135f46d6b10ce798d34e256f", "reason": "기존 NEWS-20261209-001과 동일하며 장소·일정 실질 변경 없음"},
+    {"url": "https://www.samsungcareers.com/hr/?no=23407", "reason": "공식 직무내용은 확인했으나 게시일·마감·지원대상 전체를 확인하지 못함"},
+    {"url": "https://job-boards.greenhouse.io/seoulrobotics/jobs/5409079008", "reason": "공식 기업 채용페이지이나 게시일·마감이 없어 기준기간 신규 확정 불가"},
+    {"url": "https://www.hlrobotics.co.kr/careers", "reason": "개별 공고의 필수 검증항목 미확인"},
+    {"url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html", "reason": "2026-12-01 발표이며 기존 아카이브의 OECD 고용영향 이슈와 중복 가능성이 있어 신규 생성 제외"}
+  ],
+  "previous_success_run_id": "20261212T075855+0900",
+  "coverage_gaps": ["국립한국교통대·충북·충주에서 기본 24시간 안에 새로 검증된 직접 공고·정책을 채택하지 못했다.", "직무·역량·상태·마감·대상을 모두 확인한 신규 국내 기업·공공기관 AI 채용을 채택하지 못했다.", "스마트공장 공고의 국립한국교통대·협력기업 참여 여부는 확인되지 않았다.", "영국 견습 공고는 국내 학생의 체류·취업자격과 국내 제도 적용 가능성이 제한된다."],
+  "coverage_by_scope": {
+    "domestic_government": {"searched": true, "candidates": 7, "adopted": 1, "access_failures": 0, "note": "교육부·KIAT·중기부·산업부 확인; 진행 중 스마트공장 공고 첫 수집"},
+    "universities": {"searched": true, "candidates": 5, "adopted": 0, "access_failures": 0, "note": "여러 권역 대학·RISE·공동교육·현장실습 확인, 적격 신규 미채택"},
+    "regions": {"searched": true, "candidates": 4, "adopted": 0, "access_failures": 0, "note": "충북·충주 우선 검색, 기본창 신규 미채택"},
+    "industry": {"searched": true, "candidates": 8, "adopted": 1, "access_failures": 0, "note": "제조AX·로봇·철도·항공·자율주행 확인; 스마트공장 진행 중 공고 채택"},
+    "jobs": {"searched": true, "candidates": 9, "adopted": 1, "access_failures": 1, "note": "국내외 공식 채용에서 직무·역량·상태·마감·대상 점검; 국내 미채택, 영국 견습 채택"},
+    "international": {"searched": true, "candidates": 10, "adopted": 1, "access_failures": 0, "note": "OECD·EU·영국 정부·해외 대학·기업 확인; 영국 정부 견습 공고 채택"}
+  },
+  "issue_ids": {"NEWS-20261213-001": "new", "NEWS-20261213-002": "new"},
+  "counts": {"collected_new": 2, "event_or_report_new_24h": 0, "supplement_72h_first_collection": 1, "ongoing_notice_first_collection": 1, "updated": 0, "unchanged_or_duplicate": 8, "unprocessed": 0, "excluded_candidates": 5},
+  "report_path": "reports/2026/12/2026-12-13.md",
+  "changed_paths": ["reports/2026/12/2026-12-13.md", "records/2026/NEWS-20261213-001.json", "records/2026/NEWS-20261213-002.json", "indexes/2026-12.md", "manifests/2026/12/20261213T080417+0900.json"],
+  "archive_intent": "prepared"
+}
+

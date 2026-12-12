@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261213-001",
+  "title": "2027년 스마트공장 구축지원사업 진행 중",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "제조AI특화·자율형공장 지원과 전문인력 현장실습 연계가 제조AI 기업수요·산학프로젝트·현장실습 설계에 참고됨",
+  "first_seen_at": "2026-12-13T08:04:17+09:00",
+  "last_verified_at": "2026-12-13T08:06:28+09:00",
+  "published_date": "2026-11-23",
+  "modified_date": null,
+  "event_date": "2026-12-07",
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": ["중소벤처기업부", "중소기업기술정보진흥원"],
+  "regions": ["전국", "충북"],
+  "sectors": ["제조AI", "스마트공장", "피지컬AI", "자율형공장"],
+  "keywords": ["제조AI특화", "AAS", "제조데이터", "현장실습", "AX선도모델"],
+  "program_year": 2027,
+  "notice_number": "중소벤처기업부 공고 제2026-637호",
+  "verification_level": "official",
+  "verified_facts": [
+    {"fact_id": "F1", "text": "중소벤처기업부는 2027년 스마트공장 구축지원사업을 총 2,696억 원, 1,021개사 규모로 공고했고 제조AI특화·자율형공장·정부일반형·상생형 AX선도모델을 지원한다.", "source_urls": ["https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072668&cbIdx=86"], "evidence_locator": "본문 2027년 사업 규모·대상사업", "claim_type": "announced_plan"},
+    {"fact_id": "F2", "text": "AI 적용 수준에 따라 기업당 최대 2억~12억 원을 지원하며 제조데이터 수집·활용계획과 AAS 기반 데이터 표준·축적을 강화한다.", "source_urls": ["https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072668&cbIdx=86"], "evidence_locator": "본문 지원수준·데이터 표준", "claim_type": "announced_plan"},
+    {"fact_id": "F3", "text": "스마트제조 전문인력 양성사업과 연계해 신규 채용인력 현장실습을 지원하고 구축 후 점검기간을 3년에서 5년으로 확대할 계획이다.", "source_urls": ["https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072668&cbIdx=86"], "evidence_locator": "본문 전문인력·사후관리", "claim_type": "announced_plan"},
+    {"fact_id": "F4", "text": "신청기간은 2026년 12월 7일부터 2027년 1월 6일 17:00까지이며 국내 중소·중견 제조기업이 대상이다.", "source_urls": ["https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128085"], "evidence_locator": "기업마당 신청기간·지원대상", "claim_type": "confirmed_fact"}
+  ],
+  "sources": [
+    {"title": "’27년 스마트공장 구축지원사업 참여기업 모집", "publisher": "중소벤처기업부", "source_type": "official_government_press_release", "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072668&cbIdx=86", "normalized_url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072668&cbIdx=86", "published_date": "2026-11-23", "accessed_at": "2026-12-13T08:06:28+09:00", "verification_scope": "예산·지원규모·지원유형·데이터표준·전문인력 현장실습·사후관리", "evidence_locator": "공식 보도자료 본문"},
+    {"title": "2027년 스마트공장 구축지원사업 모집 공고", "publisher": "기업마당·중소벤처기업부", "source_type": "official_government_notice", "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128085", "normalized_url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128085", "published_date": "2026-11-24", "accessed_at": "2026-12-13T08:06:28+09:00", "verification_scope": "지원대상·신청기간·지원유형·신청경로", "evidence_locator": "지원사업 공고 본문"}
+  ],
+  "notice": {"eligibility": "국내 중소·중견기업 중 스마트공장 구축이 필요한 제조기업. 대학 직접 신청자격은 확인되지 않음.", "support": "총 2,696억 원·1,021개사 계획, 기업당 최대 2억~12억 원 범위", "deadline": "2027-01-06T17:00:00+09:00", "application_url": "https://www.smart-factory.kr/", "current_status": "open", "university_eligibility_verified": false},
+  "analysis": {"relevance": "제조AI 기업의 데이터·설비·운영 및 인력수요를 산학프로젝트와 현장실습에 연결할 수 있는 진행 중 공식 공고", "interpretations": ["제조AI 인재에게 모델 개발 외에 AAS·설비연동·로그·사후관리 역량이 요구된다.", "대학은 직접 지원대상으로 확인되지 않았으므로 선정기업과의 협력 가능성을 별도로 확인해야 한다."], "proposed_action": "충북지역 신청·선정기업의 제조AI 직무와 현장실습 수요를 조사", "prerequisites": ["기업 선정 여부", "대학 협력 역할", "데이터·보안·지식재산", "현장실습 규정", "중복지원 검토"], "limitations": ["이번 회차 첫 수집이며 신규 발표 사건이 아님", "국립한국교통대 또는 협력기업의 참여 여부 미확인"]},
+  "development": {"use_cases": ["교육과정", "산학프로젝트", "현장실습인턴십", "기업수요조사", "성과관리"], "transferable_mechanism": "스마트공장 구축기업의 현장문제·데이터표준·설비연동·운영로그·채용직무를 학생 프로젝트와 현장실습으로 연결", "evidence_fact_ids": ["F1", "F2", "F3", "F4"], "candidate_partners": [], "resource_requirements": ["기업수요조사", "제조데이터·설비 접근", "AAS·스마트공장 전문가", "현장실습 협약"], "eligibility_checks": ["선정기업 여부", "대학 협력 가능범위", "사업비 중복지원", "학생 현장실습 요건"], "evidence_gaps": ["충북지역 신청·선정기업", "기업별 채용·실습 직무", "대학 협력 조건"], "maturity": "concept_review"},
+  "related_issue_ids": ["NEWS-20261203-002", "NEWS-20261212-002"],
+  "report_paths": ["reports/2026/12/2026-12-13.md"],
+  "changes": [{"changed_at": "2026-12-13T08:06:28+09:00", "run_id": "20261213T080417+0900", "field": "record", "before": null, "after": "진행 중 공고 첫 수집", "reason": "신청기간이 진행 중이고 제조AI 기업수요·현장실습 연계에 대응 필요성이 있으며 기존 색인·URL 검색에서 동일 이슈를 확인하지 못함", "source_urls": ["https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072668&cbIdx=86", "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128085"]}]
+}
+

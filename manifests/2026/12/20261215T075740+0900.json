@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261215T075740+0900",
+  "scheduled_at": "2026-12-15T08:00:00+09:00",
+  "cutoff_at": "2026-12-15T08:00:00+09:00",
+  "started_at": "2026-12-15T07:57:40+09:00",
+  "collection_completed_at": null,
+  "search_window": {
+    "start": "2026-12-14T08:00:00+09:00",
+    "end": "2026-12-15T08:00:00+09:00"
+  },
+  "supplement_windows": [
+    {
+      "type": "7d",
+      "start": "2026-12-08T08:00:00+09:00",
+      "end": "2026-12-15T08:00:00+09:00",
+      "reason": "직접 공고 외 해외 공식 AI 역량·교육정책 보완 확인"
+    }
+  ],
+  "search_status": "completed_with_documented_gaps",
+  "queries": [
+    {
+      "scope": "direct_local",
+      "query": "국립한국교통대학교 AI 부트캠프 2026-12-14~15",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "direct_government",
+      "query": "첨단산업 인재양성 부트캠프 교육부 KIAT 2026-12-14~15",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "national_policy",
+      "query": "AI 인재양성 대학 기업 공동교육 RISE 현장실습 전국 2026-12-14~15",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "universities",
+      "query": "여러 권역 대학 AI 부트캠프 산학협력 현장실습 공동교육",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "regional",
+      "query": "충북 충주 AI 인재양성 제조AX 로봇 모빌리티 공식 2026-12-14~15",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "industry",
+      "query": "제조AX 로봇 철도 항공 자율주행 모빌리티 AI 기업 공식 2026-12-14~15",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "jobs_domestic",
+      "query": "국내 기업 공공기관 AI 로봇 제조AI 자율주행 채용 공식 2026-12-14~15",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "international_policy",
+      "query": "EU OECD AI skills workforce education industry partnership December 2026",
+      "status": "completed",
+      "adopted": 1
+    },
+    {
+      "scope": "international_jobs",
+      "query": "official government AI automation apprenticeship and AI engineer jobs December 2026",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "official_domain_crosscheck",
+      "query": "site:moe.go.kr OR site:kiat.or.kr OR site:chungbuk.go.kr OR site:chungju.go.kr AI 인재양성 제조AX",
+      "status": "completed",
+      "adopted": 0
+    }
+  ],
+  "checked_official_sites": [
+    {
+      "site": "Nawii06/boot_news",
+      "scope": "공개범위·기본 브랜치·최근 커밋·12월 색인·중복 ID·URL",
+      "result": "public; 기본 브랜치 main; 최신 커밋 d8523eff7f33a1b046c8503ab8d4f55f2e6bf34c; 12월 색인·12/14 리포트·NEWS-20261209-001 확인"
+    },
+    {
+      "site": "교육부·KIAT",
+      "scope": "2027년 3개 부트캠프 유형 공고·접수기간·설명회 변경",
+      "result": "기존 NEWS-20261209-001과 동일 사건; 첨단인재형·실전인재형·청년도약형 접수 2027-01-04~08 KIAT 페이지 확인; 문제해결형은 목록 접수기간과 기존 상세 공고 기록 상충"
+    },
+    {
+      "site": "Cedefop / European Commission",
+      "scope": "AI skills 행사 요약·게시일·설문 수치",
+      "result": "2026-12-14 게시 원문 열람, 행사일·설문 지표·정책 우선순위 확인"
+    },
+    {
+      "site": "충북·충주시·국내 대학·국내 기업·공공기관",
+      "scope": "지역 정책·전국 공동교육·산학협력·AI 채용",
+      "result": "검색 수행; 기준 구간에서 원문 필수항목이 확인되는 적격 신규자료 미채택"
+    },
+    {
+      "site": "EU·OECD·해외 대학·기업",
+      "scope": "AI 인력양성·교육·대학-기업 연계·채용",
+      "result": "Cedefop 공식 게시물 1건 채택; 추가 해외 대학·기업 채용 공고는 기준기간 적격자료 미채택"
+    }
+  ],
+  "verification_failures": [],
+  "excluded_candidates": [
+    {
+      "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=90&contents_id=34c3493b0fcd4d6c8a796b022951795e",
+      "reason": "기존 NEWS-20261209-001의 동일 공고, 실질 변경 확인 안 됨"
+    },
+    {
+      "url": "https://kiat.or.kr/front/board/boardContentsView.do?contents_id=de85fc9eb0074ab1996e80bf36b66de8",
+      "reason": "기존 NEWS-20261209-001의 2027년 부트캠프 운영계획 내 청년도약형 공고; 신규 이슈로 중복 생성하지 않음"
+    },
+    {
+      "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?MenuId=&board_id=90&contents_id=d7056d94135f46d6b10ce798d34e256f",
+      "reason": "기존 NEWS-20261209-001과 동일 사건; 접수기간 표기 상충은 확인사항으로 기록하고 새 이슈 미생성"
+    }
+  ],
+  "previous_success_run_id": "20261214T075758+0900",
+  "coverage_gaps": [
+    "Notion 대상 Page 및 Agent Instructions를 읽을 도구 호출이 비대화형 실행에서 'User input required' 오류로 실패; Page 중복 확인 및 삽입 미수행",
+    "국내 AI 채용·대학 공동교육은 원문 직무·요건·상태·마감 또는 운영조건을 모두 확인한 신규 후보 미채택",
+    "문제해결형 KIAT 목록 접수기간(2027-01-04~08)과 기존 상세 공고 레코드의 마감(2027-01-11 15:00) 상충; 최종 신청시스템 확인 필요",
+    "검색 실행시각이 정기 기준시각보다 약 20초 앞선 자동화 실행 컨텍스트로 제공되어 08:00 직전 공개자료 일부가 검색 결과에 반영됐는지 완전하게 시간 검증할 수 없음"
+  ],
+  "issue_ids": {
+    "NEWS-20261215-001": "new",
+    "NEWS-20261209-001": "unchanged"
+  },
+  "counts": {
+    "collected_new": 1,
+    "event_or_report_new_24h": 1,
+    "supplement_7d_first_collection": 0,
+    "updated": 0,
+    "unchanged_or_duplicate": 3,
+    "unprocessed": 0,
+    "excluded_candidates": 3
+  },
+  "report_path": "reports/2026/12/2026-12-15.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-15.md",
+    "records/2026/NEWS-20261215-001.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261215T075740+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

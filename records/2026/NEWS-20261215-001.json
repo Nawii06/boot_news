@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261215-001",
+  "title": "Cedefop: 유럽 근로자의 AI 역량 격차와 직무교육 확대 논의",
+  "category": "technology_curriculum",
+  "priority": "B",
+  "priority_reason": "유럽 근로자의 AI 역량격차·훈련참여율을 공식 EU 기관이 공개해 AI 교육과정·재직자교육의 설계 참고자료로 활용 가능하나 국내 직접 정책·공고는 아님",
+  "first_seen_at": "2026-12-15T07:57:40+09:00",
+  "last_verified_at": "2026-12-15T07:57:40+09:00",
+  "published_date": "2026-12-14",
+  "modified_date": null,
+  "event_date": "2026-12-03/2026-12-04",
+  "effective_date": null,
+  "freshness": "new_24h",
+  "change_status": "new",
+  "organizations": [
+    "Cedefop",
+    "European Commission Directorate-General for Employment, Social Affairs and Inclusion"
+  ],
+  "regions": [
+    "유럽연합",
+    "그리스 테살로니키"
+  ],
+  "sectors": [
+    "인공지능",
+    "직업교육훈련",
+    "재직자 역량개발"
+  ],
+  "keywords": [
+    "AI skills gap",
+    "AI training",
+    "human-centred AI",
+    "직무역량",
+    "재직자교육",
+    "AI literacy"
+  ],
+  "program_year": null,
+  "notice_number": null,
+  "verification_level": "official",
+  "sources": [
+    {
+      "title": "AI skills at work: building a competitive advantage for Europe",
+      "publisher": "Cedefop / European Commission Directorate-General for Employment, Social Affairs and Inclusion",
+      "source_type": "official_eu_policy_news",
+      "url": "https://employment-social-affairs.ec.europa.eu/news/ai-skills-work-building-competitive-advantage-europe-2026-12-14_en",
+      "normalized_url": "https://employment-social-affairs.ec.europa.eu/news/ai-skills-work-building-competitive-advantage-europe-2026-12-14_en",
+      "published_date": "2026-12-14",
+      "accessed_at": "2026-12-15T07:57:40+09:00",
+      "verification_scope": "게시일, 관련 행사일, 2024 AI skills survey 수치, 회의 우선순위 확인",
+      "evidence_locator": "본문 32~53행"
+    }
+  ],
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "Cedefop은 2026년 12월 3~4일 그리스 테살로니키에서 개최된 AI skills as a competitive advantage for Europe 회의의 주요 내용을 2026년 12월 14일 공개했다.",
+      "source_urls": [
+        "https://employment-social-affairs.ec.europa.eu/news/ai-skills-work-building-competitive-advantage-europe-2026-12-14_en"
+      ],
+      "evidence_locator": "본문 44~48행",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "Cedefop의 2024 AI skills survey에 따르면 유럽 근로자의 61%가 향후 5년 내 새로운 AI 역량이 필요할 것으로 예상했고 42%가 AI 역량 격차를 보고했으며, 직전 12개월 AI 교육 참여율은 15%였다.",
+      "source_urls": [
+        "https://employment-social-affairs.ec.europa.eu/news/ai-skills-work-building-competitive-advantage-europe-2026-12-14_en"
+      ],
+      "evidence_locator": "본문 48~50행",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "AI 사용자 중 67%는 업무를 더 빠르게 수행한다고 응답했고 45%는 업무 수행능력이 향상됐다고 응답했다. 회의는 AI 교육 접근성 확대와 인간 중심 AI 도입을 우선순위로 제시했다.",
+      "source_urls": [
+        "https://employment-social-affairs.ec.europa.eu/news/ai-skills-work-building-competitive-advantage-europe-2026-12-14_en"
+      ],
+      "evidence_locator": "본문 51~53행",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": null,
+    "deadline": null,
+    "application_url": null,
+    "current_status": "정책·행사 요약자료; 신청 공고 아님",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "AI 활용 교육을 직무 맥락과 연결하고 교육 참여·역량격차를 측정하는 과정 설계에 참고 가능",
+    "interpretations": [
+      "AI 사용 확산만으로 직무역량 향상이 보장되지 않으며 교육 접근성과 실제 과업 적용이 병행되어야 한다.",
+      "설문 수치는 유럽 응답자료이므로 국내 산업·학생 집단에 직접 일반화할 수 없다."
+    ],
+    "proposed_action": "전공별 AI 활용 과업을 선정하고 사전·사후 역량진단, 과업 수행 품질·시간, 결과 검증·책임성 항목을 포함한 파일럿 평가 설계 검토",
+    "prerequisites": [
+      "국내 기업·산업별 직무수요 조사",
+      "참여기업 과업·데이터 제공 및 보안 조건",
+      "교원·산업체 멘토 확보",
+      "AI 도구·클라우드 라이선스 비용",
+      "개인정보·저작권·AI 윤리 검토",
+      "사업비·학사 운영기준 확인"
+    ],
+    "limitations": [
+      "유럽 설문을 국내 통계로 해석할 수 없음",
+      "단일 행사 요약으로 산업 전반의 추세를 확정할 수 없음",
+      "국내 사업 참여자격·지원금과 관련된 공고가 아님"
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "재직자교육",
+      "성과관리",
+      "기업수요조사"
+    ],
+    "transferable_mechanism": "직무별 AI 과업 적용과 학습자 역량진단·결과 검증을 결합하고 교육 참여와 성과를 함께 측정",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "산업별 직무·과업 분석",
+      "교원 및 현업 멘토",
+      "실습 데이터·도구 라이선스",
+      "성과측정 기준"
+    ],
+    "eligibility_checks": [
+      "사업단 교육대상과 과정 편성 범위",
+      "기업 데이터 제공·보안 조건",
+      "사업비 집행 가능 항목",
+      "학점·비교과 운영기준"
+    ],
+    "evidence_gaps": [
+      "국내 AI 교육 참여율 및 직무별 역량격차",
+      "충북·충주 산업체의 구체적 AI 활용 수요",
+      "교육 적용 전후 성과자료"
+    ],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": [
+    "NEWS-20261212-003",
+    "NEWS-20261211-004"
+  ],
+  "report_paths": [
+    "reports/2026/12/2026-12-15.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-15T07:57:40+09:00",
+      "run_id": "20261215T075740+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "Cedefop의 2026-12-14 게시 공식 EU 자료로 기존 12월 색인에서 동일 URL·사건을 확인하지 못함",
+      "source_urls": [
+        "https://employment-social-affairs.ec.europa.eu/news/ai-skills-work-building-competitive-advantage-europe-2026-12-14_en"
+      ]
+    }
+  ]
+}

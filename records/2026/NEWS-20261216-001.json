@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261216-001",
+  "title": "부산대 AI·SW 채용연계형 단기인턴십(샌드버그) 모집",
+  "category": "bootcamp",
+  "priority": "B",
+  "priority_reason": "AI·SW 기업 과제 수행과 채용 검토를 결합한 대학 공식 인턴십 사례로 현장실습·취업연계 운영 설계에 참고 가능하나 지원대상은 부산대 특정 학부 재학생으로 한정",
+  "first_seen_at": "2026-12-16T08:00:42+09:00",
+  "last_verified_at": "2026-12-16T08:00:42+09:00",
+  "published_date": "2026-12-14",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "supplement_72h",
+  "change_status": "new",
+  "organizations": [
+    "부산대학교 AI융합교육원",
+    "㈜샌드버그"
+  ],
+  "regions": [
+    "부산광역시"
+  ],
+  "sectors": [
+    "인공지능",
+    "소프트웨어",
+    "데이터 분석",
+    "업무자동화"
+  ],
+  "keywords": [
+    "채용연계형 인턴십",
+    "AI 문서 분석",
+    "데이터 처리",
+    "업무자동화",
+    "산학협력 프로젝트",
+    "현장실습"
+  ],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "부산대학교 AI융합교육원은 2026년도 채용연계형 단기인턴십 참여 학생 2명을 모집하며, 지원대상은 부산대 정보컴퓨터공학부 및 의생명융합공학부 데이터사이언스전공 재학생 중 3학년 이상 학부생이다.",
+      "source_urls": [
+        "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do"
+      ],
+      "evidence_locator": "모집 개요, 게시일 및 모집대상",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "실습은 2026-12-21부터 2027-02-18까지 8주·320시간으로 계획됐으며, AI 기반 문서 분석·검증, 데이터 처리, 웹 기반 시각화·서비스 연동, 업무자동화 과제를 포함한다.",
+      "source_urls": [
+        "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do"
+      ],
+      "evidence_locator": "실습 기간 및 주요 실습 내용",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F3",
+      "text": "실습비는 1인당 8주 기준 총 440만원으로 안내됐고, 실습 이행 및 증빙 확인 후 지급한다. 참여기업은 수행 역량과 직무 적합성을 바탕으로 채용을 검토하나 채용을 보장하지 않는다.",
+      "source_urls": [
+        "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do"
+      ],
+      "evidence_locator": "지원 내용 및 참여 혜택",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F4",
+      "text": "지원 마감은 2026-12-18이며 모집인원 충족 시 조기 마감할 수 있다. 선발평가·결과 안내는 12월 14~18일, 사전교육은 12월 16~20일로 안내됐다.",
+      "source_urls": [
+        "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do"
+      ],
+      "evidence_locator": "모집 기간 및 추진 일정",
+      "claim_type": "announced_plan"
+    }
+  ],
+  "sources": [
+    {
+      "title": "[AI융합교육원] 2026년도 채용연계형 단기인턴십(㈜샌드버그) 참가 신청 모집",
+      "publisher": "부산대학교 AI융합교육원",
+      "source_type": "official_university_notice",
+      "url": "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do",
+      "normalized_url": "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do",
+      "published_date": "2026-12-14",
+      "accessed_at": "2026-12-16T08:00:42+09:00",
+      "verification_scope": "게시일·지원대상·모집인원·실습기간·업무·실습비·채용연계·마감·신청방식 확인",
+      "evidence_locator": "본문 §§1~6"
+    }
+  ],
+  "notice": {
+    "eligibility": "부산대학교 정보컴퓨터공학부 및 의생명융합공학부 데이터사이언스전공 재학생 중 3학년 이상 학부생. 타 대학 학생 지원 불가.",
+    "support": "기업 현장실습 8주(320시간), 1인당 실습비 총 440만원(이행·증빙 확인 후 지급), 산업체 멘토링·포트폴리오 및 채용 검토 기회",
+    "deadline": "2026-12-18",
+    "application_url": "https://forms.gle/wK3X5rMnvHvbe8J16",
+    "current_status": "recruitment_open_at_2026-12-16_cutoff; early_close_if_filled",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "대학-기업 과제형 AI·SW 인턴십의 운영방식과 학생성과 증빙구조 참고 사례",
+    "interpretations": [
+      "대학 비교과·산학프로젝트와 기업 현장 과제를 8주 실습으로 연결하고 수행 결과를 채용 검토에 활용하는 구조다.",
+      "지원대상이 부산대 특정 전공 재학생으로 한정되므로 국립한국교통대 학생이 해당 공고에 지원할 수 있는 것은 아니다."
+    ],
+    "proposed_action": "유사 프로그램 설계 시 기업 과제 정의, 사전교육, 주간 활동보고, 결과보고서, 출결·실습비 증빙, 채용 검토와 채용 비보장 고지를 하나의 운영 프로세스로 검토",
+    "prerequisites": [
+      "참여기업의 실제 과제·멘토 확보",
+      "현장실습 관련 학칙·운영지침 및 표준협약 검토",
+      "학생 안전·보험·근로성·실습비 지급 기준 확인",
+      "사업비 집행 가능 항목 및 증빙 기준 확인",
+      "개인정보·기업 데이터·산출물 지식재산권 및 보안 조건 합의"
+    ],
+    "limitations": [
+      "부산대 학생만 지원 가능하며 국립한국교통대 학생 대상 공고가 아님",
+      "채용은 보장되지 않음",
+      "공고 게시일은 2026-12-14로 기본 24시간 범위 밖이어서 72시간 보완자료로 분류",
+      "실습비는 실습 이행과 증빙 확인을 조건으로 함"
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "비교과",
+      "산학프로젝트",
+      "현장실습인턴십",
+      "취업연계",
+      "성과관리"
+    ],
+    "transferable_mechanism": "기업 현장 과제를 AI·SW 실습으로 구체화하고 사전교육-현장 수행-주간 기록-최종 결과물-직무 적합성 검토로 연결",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "기업 과제·데이터·멘토",
+      "현장실습 지도·안전관리",
+      "사전교육 및 실습 장비",
+      "출결·주간보고·결과보고 체계"
+    ],
+    "eligibility_checks": [
+      "학생 소속·전공·학년 요건",
+      "현장실습 학사 규정",
+      "실습비·보험·안전 기준",
+      "기업 데이터 보안·지식재산권",
+      "채용연계 표현 및 비보장 고지"
+    ],
+    "evidence_gaps": [
+      "기업과의 실제 채용 결과는 공고에서 확인되지 않음",
+      "국립한국교통대 적용 시 기업 수요·예산·학사 승인 별도 검토"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-16.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-16T08:00:42+09:00",
+      "run_id": "20261216T080042+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 이슈 레코드 생성",
+      "reason": "72시간 보완 검색에서 대학 공식 원문으로 운영조건·대상·마감이 확인된 신규 인턴십 사례",
+      "source_urls": [
+        "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do"
+      ]
+    }
+  ]
+}

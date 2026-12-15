@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261216T080042+0900",
+  "scheduled_at": "2026-12-16T08:00:00+09:00",
+  "cutoff_at": "2026-12-16T08:00:00+09:00",
+  "started_at": "2026-12-16T08:00:42+09:00",
+  "collection_completed_at": "2026-12-16T08:02:00+09:00",
+  "search_window": {
+    "start": "2026-12-15T08:00:00+09:00",
+    "end": "2026-12-16T08:00:00+09:00"
+  },
+  "supplement_windows": [
+    {
+      "type": "72h",
+      "start": "2026-12-13T08:00:00+09:00",
+      "end": "2026-12-16T08:00:00+09:00",
+      "reason": "기본 24시간에서 적격 대학-기업 AI 인턴십 원문 미발견; 2026-12-14 게시 부산대 공고를 보완 채택"
+    }
+  ],
+  "search_status": "completed_with_documented_gaps",
+  "queries": [
+    {
+      "scope": "direct_local",
+      "query": "국립한국교통대학교 AI 부트캠프 2026-12-15~16",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "direct_government",
+      "query": "첨단산업 인재양성 부트캠프 교육부 KIAT 2026-12-15~16",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "national_policy",
+      "query": "AI 인재양성 대학 기업 공동교육 RISE 현장실습 전국 2026-12-15~16",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "universities",
+      "query": "여러 권역 대학 AI 부트캠프 산학협력 현장실습 공동교육",
+      "status": "completed",
+      "adopted": 1
+    },
+    {
+      "scope": "regional",
+      "query": "충북 충주 AI 인재양성 제조AX 로봇 모빌리티 공식 2026-12-15~16",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "industry",
+      "query": "제조AX 로봇 철도 항공 자율주행 모빌리티 AI 기업 공식 2026-12-15~16",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "jobs_domestic",
+      "query": "국내 기업 공공기관 AI 로봇 제조AI 자율주행 채용 공식 2026-12-15~16",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "international_policy",
+      "query": "EU OECD AI skills workforce education university industry partnership December 15 2026 official",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "international_jobs",
+      "query": "official AI robotics manufacturing apprenticeship jobs December 15 2026",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "official_domain_crosscheck",
+      "query": "site:moe.go.kr OR site:kiat.or.kr AI 인재양성 2026-12-15",
+      "status": "completed",
+      "adopted": 0
+    }
+  ],
+  "checked_official_sites": [
+    {
+      "site": "Nawii06/boot_news",
+      "scope": "공개범위·기본 브랜치·최근 커밋·색인·이슈 ID·원문 URL 중복 확인",
+      "result": "public; main; 최신 커밋 및 12월 색인·12/15 리포트·기존 NEWS-20261209-001 확인; 12/16 정기 기록 미존재"
+    },
+    {
+      "site": "교육부·KIAT",
+      "scope": "2027년 부트캠프 공고와 문제해결형 신청기간",
+      "result": "기존 NEWS-20261209-001과 동일 사건; KIAT 문제해결형 개별 공고 및 2026-12-15 업데이트 목록에서 접수기간 2027-01-06~11 확인"
+    },
+    {
+      "site": "부산대학교 AI융합교육원",
+      "scope": "AI·SW 채용연계 단기인턴십 원문",
+      "result": "2026-12-14 게시; 대상·2명·8주·과제·실습비·마감·신청경로 확인; 72시간 보완자료로 채택"
+    },
+    {
+      "site": "충북·충주시·국내 대학·기업·공공기관",
+      "scope": "지역 제조AX·전국 공동교육·AI 인력수요·채용",
+      "result": "검색 수행; 기준기간 적격 신규자료는 채택하지 않음"
+    },
+    {
+      "site": "EU·OECD·해외 대학·기업",
+      "scope": "영문 AI 산업·정책·대학-기업 연계·인력양성·채용",
+      "result": "검색 수행; 기준기간 내 원문 요건을 충족하는 신규 적격자료 미채택"
+    }
+  ],
+  "verification_failures": [],
+  "excluded_candidates": [
+    {
+      "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=90&contents_id=d7056d94135f46d6b10ce798d34e256f",
+      "reason": "기존 NEWS-20261209-001과 동일 사건; 접수기간은 기존 기록과 일치해 신규 이슈 미생성"
+    },
+    {
+      "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=90&contents_id=34c3493b0fcd4d6c8a796b022951795e",
+      "reason": "기존 NEWS-20261209-001과 동일한 2027년 첨단인재형·실전인재형 공고"
+    },
+    {
+      "url": "https://www.angel-robotics.com/ko/recruit/notice",
+      "reason": "기업 공식 채용목록은 확인했으나 개별 직무별 요건·게시일·지원대상 확인이 불충분해 이번 회차 채용 이슈로 채택하지 않음"
+    }
+  ],
+  "previous_success_run_id": "20261215T075740+0900",
+  "coverage_gaps": [
+    "Notion 대상 Page와 Agent Instructions는 비대화형 도구에서 'User input required' 오류가 발생해 읽기·기준시각 중복 확인·삽입·재조회 미수행",
+    "국내 제조·모빌리티 AI 채용은 공식 원문에서 직무·역량·마감·지원대상을 모두 확인한 신규 후보 미채택",
+    "해외 정책·대학·기업·채용 검색은 수행했으나 기준기간 내 원문 요건을 충족한 신규 자료 미채택"
+  ],
+  "issue_ids": {
+    "NEWS-20261216-001": "new",
+    "NEWS-20261209-001": "unchanged"
+  },
+  "counts": {
+    "collected_new": 1,
+    "event_or_report_new_24h": 0,
+    "supplement_72h_first_collection": 1,
+    "updated": 0,
+    "unchanged_or_duplicate": 2,
+    "unprocessed": 0,
+    "excluded_candidates": 3
+  },
+  "report_path": "reports/2026/12/2026-12-16.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-16.md",
+    "records/2026/NEWS-20261216-001.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261216T080042+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

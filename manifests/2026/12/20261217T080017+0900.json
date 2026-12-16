@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261217T080017+0900",
+  "scheduled_at": "2026-12-17T08:00:00+09:00",
+  "cutoff_at": "2026-12-17T08:00:00+09:00",
+  "started_at": "2026-12-17T08:00:17+09:00",
+  "collection_completed_at": "2026-12-17T08:05:30+09:00",
+  "search_window": {
+    "start": "2026-12-16T08:00:00+09:00",
+    "end": "2026-12-17T08:00:00+09:00"
+  },
+  "supplement_windows": [
+    {
+      "type": "72h",
+      "start": "2026-12-14T08:00:00+09:00",
+      "end": "2026-12-17T08:00:00+09:00",
+      "reason": "KIAT 게시일은 2026-12-16이나 게시 시각이 없어 cutoff 이후 공개 여부를 판별할 수 없음; 보수적으로 보완자료 처리"
+    }
+  ],
+  "search_status": "completed_with_documented_gaps",
+  "queries": [
+    {
+      "scope": "direct_bootcamp",
+      "query": "첨단산업 인재양성 부트캠프 KIAT 2026-12-16 가신청 수요조사",
+      "status": "completed",
+      "adopted": 1
+    },
+    {
+      "scope": "direct_local",
+      "query": "국립한국교통대학교 AI 부트캠프 2026-12-16~17",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "national_policy",
+      "query": "AI 인재양성 대학 기업 공동교육 RISE 전국 2026-12-16~17",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "universities",
+      "query": "대학 AI 부트캠프 산학협력 현장실습 공동교육 2026-12-16~17",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "regional",
+      "query": "충북 충주 AI 제조AX 로봇 모빌리티 공식 2026-12-16~17",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "industry",
+      "query": "제조AX 로봇 철도 항공 자율주행 모빌리티 AI 기업 공식 2026-12-16~17",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "jobs_domestic",
+      "query": "국내 기업 공공기관 AI 로봇 제조AI 자율주행 채용 공식 2026-12-16~17",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "international_policy",
+      "query": "EU OECD AI skills workforce education university industry partnership December 16 2026 official",
+      "status": "completed",
+      "adopted": 0
+    },
+    {
+      "scope": "international_jobs",
+      "query": "official AI robotics manufacturing jobs apprenticeship December 2026",
+      "status": "completed",
+      "adopted": 0
+    }
+  ],
+  "checked_official_sites": [
+    {
+      "site": "한국산업기술진흥원(KIAT)",
+      "scope": "사업공고 목록 및 문제해결형 가신청",
+      "result": "공고일·접수기간 확인; 상세 가신청 첨부문서 본문은 미확인"
+    },
+    {
+      "site": "KIAT 과제관리시스템(K-PASS)",
+      "scope": "유형별 공고번호·접수기간·상태",
+      "result": "문제해결형 1755 접수중, 청년도약형 1757 접수중, 첨단인재형·실전인재형 1756 접수중; 특성화대학 1748 접수전"
+    },
+    {
+      "site": "교육부·KIAT",
+      "scope": "2027 특성화대학 통합 공고",
+      "result": "교육부 공고 제2026-452호, 접수기간 2026-12-17~2027-01-08, 분야별 첨부자료 목록 확인"
+    },
+    {
+      "site": "국립한국교통대학교·충북·충주시",
+      "scope": "직접 공지·지역 AI/제조AX 정책",
+      "result": "기준기간 내 채택 가능한 신규 원문 미확인"
+    },
+    {
+      "site": "국내 타 대학·기업·공공기관",
+      "scope": "AI 공동교육·인턴십·산학협력·공식 채용",
+      "result": "기준기간 내 필수항목 검증을 완료한 신규 적격자료 미채택"
+    },
+    {
+      "site": "EU·OECD·해외 대학·기업",
+      "scope": "AI 산업·정책·대학-기업 연계·인력양성·채용",
+      "result": "기준기간 내 원문 검증 요건을 충족한 신규 적격자료 미채택"
+    }
+  ],
+  "verification_failures": [
+    {
+      "source": "KIAT 상세 가신청 수요조사 첨부문서",
+      "reason": "공식 목록에서 공고명·접수기간은 확인했으나 상세 첨부 공고문 본문 및 제출요건 미열람"
+    }
+  ],
+  "excluded_candidates": [],
+  "previous_success_run_id": "20261216T080042+0900",
+  "coverage_gaps": [
+    "대상 ChatGPT Space Page 및 Agent Instructions는 현재 사용 가능한 Page 읽기·편집 도구가 확인되지 않아 읽기·기준시각 중복확인·삽입·재조회 미수행",
+    "KIAT 문제해결형 가신청 상세 공고문·첨부서식의 자격·지원내용·마감시각 미확인",
+    "국내 기업·공공기관 채용 및 해외 정책·기업·채용은 검색했으나 기준기간 내 필수 원문요건을 충족한 신규 적격자료 미채택"
+  ],
+  "issue_ids": {
+    "NEWS-20261217-001": "new",
+    "NEWS-20261217-002": "new"
+  },
+  "counts": {
+    "collected_new": 2,
+    "event_or_report_new_24h": 0,
+    "supplement_72h_first_collection": 1,
+    "ongoing_notice_first_collection": 1,
+    "updated": 0,
+    "unchanged_or_duplicate": 0,
+    "unprocessed": 0
+  },
+  "report_path": "reports/2026/12/2026-12-17.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-17.md",
+    "records/2026/NEWS-20261217-001.json",
+    "records/2026/NEWS-20261217-002.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261217T080017+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

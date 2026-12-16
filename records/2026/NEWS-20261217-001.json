@@ -42,22 +42,6 @@
         "https://www.kiat.or.kr/front/board/boardContentsListAjax.do?MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90"
       ],
       "evidence_locator": "KIAT 사업공고 목록, 게시글 2631"
-    },
-    {
-      "fact_id": "F2",
-      "text": "KIAT 과제관리시스템(K-PASS)은 동일 제목의 문제해결형 사업 가신청 수요조사를 공고번호 1755, 접수기간 2026-12-17~2026-12-24, 상태 '접수중'으로 표시한다.",
-      "source_urls": [
-        "https://www.k-pass.kr/notice/ancList.do?pageIndex=1"
-      ],
-      "evidence_locator": "K-PASS 사업공고 목록, 번호 1755"
-    },
-    {
-      "fact_id": "F3",
-      "text": "같은 K-PASS 목록에는 2027년 청년도약 인재양성 부트캠프 및 첨단인재형·실전인재형 가신청 수요조사도 각각 2026-12-17~2026-12-24 접수중으로 표시된다. 이는 별도 유형의 공고이며 본 레코드의 문제해결형 공고와 구분해야 한다.",
-      "source_urls": [
-        "https://www.k-pass.kr/notice/ancList.do?pageIndex=1"
-      ],
-      "evidence_locator": "K-PASS 사업공고 목록, 번호 1756~1757"
     }
   ],
   "sources": [
@@ -71,17 +55,6 @@
       "accessed_at": "2026-12-17T08:05:30+09:00",
       "verification_scope": "공고명·공고일·접수기간 확인; 게시 시각 및 상세 첨부 공고문은 확인되지 않음",
       "evidence_locator": "게시글 2631"
-    },
-    {
-      "title": "KIAT 과제관리시스템 사업공고 목록",
-      "publisher": "한국산업기술진흥원",
-      "source_type": "official_application_system",
-      "url": "https://www.k-pass.kr/notice/ancList.do?pageIndex=1",
-      "normalized_url": "https://www.k-pass.kr/notice/ancList.do?pageIndex=1",
-      "published_date": null,
-      "accessed_at": "2026-12-17T08:05:30+09:00",
-      "verification_scope": "문제해결형 가신청 공고번호·접수기간·접수 상태와 타 유형 공고 분리 확인",
-      "evidence_locator": "번호 1755~1757"
     }
   ],
   "notice": {
@@ -89,7 +62,7 @@
     "support": "가신청 수요조사; 지원내용·규모·제출서류는 이번 확인 자료에서 확정하지 않음",
     "deadline": "2026-12-24",
     "application_url": "https://www.k-pass.kr/notice/ancList.do?pageIndex=1",
-    "current_status": "K-PASS 목록에서 2026-12-17 기준 접수중으로 표시",
+    "current_status": "상세 접수상태는 기준시각 이후 자료로 확인하지 않음",
     "university_eligibility_verified": false
   },
   "analysis": {
@@ -110,7 +83,8 @@
     "limitations": [
       "이번 확인은 KIAT 목록과 K-PASS 목록에 한정되며 상세 수요조사 공고문·첨부서식 본문은 확인하지 못함",
       "지원금·지원규모·세부 자격·제출서류·마감 시각은 미확인",
-      "공고일만 확인되고 게시 시각은 확인되지 않아 기준시각 이후 공개 여부가 불명확"
+      "공고일만 확인되고 게시 시각은 확인되지 않아 기준시각 이후 공개 여부가 불명확",
+      "K-PASS 시스템의 2026-12-17 접수상태는 기준시각 이후 조회되어 본 회차 판단에서 제외"
     ]
   },
   "development": {
@@ -121,9 +95,7 @@
     ],
     "transferable_mechanism": "가신청 수요조사와 본사업 신청을 별도 마일스톤으로 분리하고 유형별 제출요건·승인·증빙을 추적",
     "evidence_fact_ids": [
-      "F1",
-      "F2",
-      "F3"
+      "F1"
     ],
     "candidate_partners": [],
     "resource_requirements": [
@@ -160,6 +132,17 @@
       "source_urls": [
         "https://www.kiat.or.kr/front/board/boardContentsListAjax.do?MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90",
         "https://www.k-pass.kr/notice/ancList.do?pageIndex=1"
+      ]
+    },
+    {
+      "changed_at": "2026-12-17T08:09:00+09:00",
+      "run_id": "20261217T080017+0900",
+      "field": "sources/verified_facts",
+      "before": "K-PASS 목록의 접수상태 및 유형별 공고 포함",
+      "after": "KIAT 2026-12-16 공고목록의 제목·게시일·접수기간만 유지",
+      "reason": "K-PASS 목록은 기준시각 08:00 이후 조회되어 기준시각 이후 정보 혼입을 방지하기 위해 근거에서 제외",
+      "source_urls": [
+        "https://www.kiat.or.kr/front/board/boardContentsListAjax.do?MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90"
       ]
     }
   ]

@@ -45,15 +45,6 @@
     },
     {
       "fact_id": "F2",
-      "text": "KIAT 공고 페이지와 K-PASS 목록은 접수기간을 2026-12-17~2027-01-08로 표시한다. K-PASS 목록에서는 2026-12-17 기준 접수전으로 표시된다.",
-      "source_urls": [
-        "https://kiat.or.kr/front/board/boardContentsView.do?contents_id=3969413cfab540c4b0426ad6d7254e0d",
-        "https://www.k-pass.kr/notice/ancList.do?pageIndex=1"
-      ],
-      "evidence_locator": "KIAT 공고 상단 접수기간; K-PASS 번호 1748"
-    },
-    {
-      "fact_id": "F3",
       "text": "KIAT 공고 첨부자료 목록에는 반도체 분야 최종보고서·사업계획서 제출 안내, 로봇·항공방산 분야 사업계획서 제출 안내, 특성화대학 지정신청서 및 증빙목록표가 포함된다.",
       "source_urls": [
         "https://kiat.or.kr/front/board/boardContentsView.do?contents_id=3969413cfab540c4b0426ad6d7254e0d"
@@ -72,17 +63,6 @@
       "accessed_at": "2026-12-17T08:05:30+09:00",
       "verification_scope": "공고번호·목적·접수기간·첨부자료 범위 확인; 세부 지원요건·지원액은 첨부 원문 미검토",
       "evidence_locator": "본문 및 첨부자료 목록"
-    },
-    {
-      "title": "KIAT 과제관리시스템 사업공고 목록",
-      "publisher": "한국산업기술진흥원",
-      "source_type": "official_application_system",
-      "url": "https://www.k-pass.kr/notice/ancList.do?pageIndex=1",
-      "normalized_url": "https://www.k-pass.kr/notice/ancList.do?pageIndex=1",
-      "published_date": null,
-      "accessed_at": "2026-12-17T08:05:30+09:00",
-      "verification_scope": "접수기간 및 접수상태 대조",
-      "evidence_locator": "번호 1748"
     }
   ],
   "notice": {
@@ -155,6 +135,17 @@
       "source_urls": [
         "https://kiat.or.kr/front/board/boardContentsView.do?contents_id=3969413cfab540c4b0426ad6d7254e0d",
         "https://www.k-pass.kr/notice/ancList.do?pageIndex=1"
+      ]
+    },
+    {
+      "changed_at": "2026-12-17T08:09:00+09:00",
+      "run_id": "20261217T080017+0900",
+      "field": "sources/verified_facts",
+      "before": "K-PASS 접수상태 근거 포함",
+      "after": "KIAT 공식 공고 원문만 유지",
+      "reason": "K-PASS 목록은 기준시각 이후 조회되어 제외",
+      "source_urls": [
+        "https://kiat.or.kr/front/board/boardContentsView.do?contents_id=3969413cfab540c4b0426ad6d7254e0d"
       ]
     }
   ]

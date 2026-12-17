@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261218-001",
+  "title": "에이플 조선소 AI 자율제조 로봇 운영 소프트웨어 개발 채용",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "AI 비전·로봇제어·경로계획·산업 자동화의 실제 직무요건을 확인할 수 있어 제조AX 교육역량 설계에 참고 가치가 있으나, 책임급 경력직 채용으로 학생 직접 채용기회는 아님.",
+  "first_seen_at": "2026-12-18T08:01:27+09:00",
+  "last_verified_at": "2026-12-18T08:01:27+09:00",
+  "published_date": "2026-12-15",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "supplement_72h",
+  "change_status": "new",
+  "organizations": [
+    "에이플",
+    "고용노동부",
+    "한국고용정보원"
+  ],
+  "regions": [
+    "대한민국",
+    "대전",
+    "서울"
+  ],
+  "sectors": [
+    "조선",
+    "제조AX",
+    "AI로봇",
+    "산업자동화"
+  ],
+  "keywords": [
+    "로봇 운영 소프트웨어",
+    "C/C++",
+    "Python",
+    "PyTorch",
+    "OpenCV",
+    "컴퓨터비전",
+    "로봇 모션제어",
+    "경로계획",
+    "강화학습",
+    "디지털트윈",
+    "MES",
+    "SPC"
+  ],
+  "program_year": null,
+  "notice_number": null,
+  "verification_level": "mixed",
+  "sources": [
+    {
+      "title": "로봇 운영S/W 개발(책임급)",
+      "publisher": "고용24(한국고용정보원) / 정보제공처 원티드",
+      "source_type": "government_employment_portal_with_third_party_listing",
+      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CWT&infoTypeGroup=tb_workinfogubun&wantedAuthNo=398078",
+      "normalized_url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CWT&infoTypeGroup=tb_workinfogubun&wantedAuthNo=398078",
+      "published_date": "2026-12-15",
+      "accessed_at": "2026-12-18T08:01:27+09:00",
+      "verification_scope": "고용24 원문에서 게시일, 상시 접수 표기, 직무, 근무형태·지역, 요구 학력·경력·기술요건을 확인. 채용 정보 제공처는 원티드로 표시됨.",
+      "evidence_locator": "직무내용·주요업무·자격요건·접수기간 항목"
+    }
+  ],
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "고용24 게시물은 에이플의 로봇 운영S/W 개발 책임급 정규직 채용을 안내하며 게시일은 2026-12-15, 접수기간은 2026-12-15부터 상시로 표시한다.",
+      "source_urls": [
+        "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CWT&infoTypeGroup=tb_workinfogubun&wantedAuthNo=398078"
+      ],
+      "evidence_locator": "접수 기간·고용형태 항목",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "주요업무는 C/C++ 로봇제어 및 응용 SW, 로봇 모션제어, 경로계획·생성·시뮬레이션, 로봇 비전·센서 통합, 강화학습 기반 경로 최적화, 딥러닝 품질검사 등이다.",
+      "source_urls": [
+        "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CWT&infoTypeGroup=tb_workinfogubun&wantedAuthNo=398078"
+      ],
+      "evidence_locator": "주요업무 항목",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "필수요건에는 석사 또는 박사 학위, 관련 경력 7년 이상, Python·PyTorch, 컴퓨터비전, Linux·OpenCV 경험 등이 제시되어 있으며, 우대사항에는 MES/SPC 및 웹 기반 Digital Twin·관제 SW 경험이 포함된다.",
+      "source_urls": [
+        "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CWT&infoTypeGroup=tb_workinfogubun&wantedAuthNo=398078"
+      ],
+      "evidence_locator": "자격요건·우대사항 항목",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F4",
+      "text": "채용 게시물은 정규직, 대전 본사 또는 서울 R&D 센터 근무 협의로 안내하며, 책임급 급여는 연 7,000만~8,000만원으로 기재한다.",
+      "source_urls": [
+        "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CWT&infoTypeGroup=tb_workinfogubun&wantedAuthNo=398078"
+      ],
+      "evidence_locator": "근무조건 항목",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "notice": {
+    "eligibility": "석사 또는 박사 학위, 관련 경력 7년 이상 등 책임급 요건. 학생 대상 공고 아님.",
+    "support": "에이플 정규직 로봇 운영S/W 개발 책임급 채용",
+    "deadline": "상시(고용24 게시물 표기)",
+    "application_url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CWT&infoTypeGroup=tb_workinfogubun&wantedAuthNo=398078",
+    "current_status": "2026-12-18 조회 시 상시 접수로 표시",
+    "university_eligibility_verified": null
+  },
+  "analysis": {
+    "relevance": "조선소 무인 자율제조의 로봇 운영 SW·모션제어·경로계획·비전·강화학습 직무요건을 확인할 수 있는 제조AI 인력수요 사례.",
+    "interpretations": [
+      "현장형 로봇AI 직무는 모델 개발만이 아니라 제어 SW, 센서 통합, 경로 생성·시뮬레이션, 품질검사와 제조시스템 연동을 함께 요구하는 것으로 해석할 수 있다.",
+      "책임급 경력직 채용이므로 학부생 채용 수요의 직접 증거로 사용해서는 안 된다."
+    ],
+    "proposed_action": "제조·로봇 연계 교육과정의 역량 점검표에 로봇제어 SW, 비전·센서 통합, 경로계획·시뮬레이션, Linux/C++ 및 제조시스템 연동 항목을 참고 지표로 반영하는 방안을 검토한다.",
+    "prerequisites": [
+      "참여기업의 실제 직무기술서와 학생 대상 초급·중급 직무요건 추가 조사",
+      "교원·실습장비·SW 라이선스·교육시간 및 사업비 집행기준 확인"
+    ],
+    "limitations": [
+      "게시물의 기업 설명·성과 주장은 기업 측 제공 정보로 독립 검증되지 않음",
+      "고용24는 채용정보 제공처를 원티드로 표시하며, 접수상태는 추후 변경될 수 있음",
+      "고경력 책임급 요건이므로 학생 취업·인턴십 공고로 분류하지 않음"
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "기업수요조사",
+      "산학프로젝트"
+    ],
+    "transferable_mechanism": "산업현장 로봇 운영 문제를 제어 SW·비전·센서·경로계획·품질검사로 분해하여 프로젝트형 역량요건으로 전환하는 참고 사례.",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "ROS/로봇제어 실습환경",
+      "Linux·C/C++·Python·OpenCV·PyTorch 개발환경",
+      "산업용 로봇·비전센서 및 시뮬레이션 환경"
+    ],
+    "eligibility_checks": [
+      "실제 기업 수요와 학부생 대상 직무 수준을 별도 확인",
+      "기존 교과목·학사규정·사업비 집행 가능 항목 확인"
+    ],
+    "evidence_gaps": [
+      "기업 공식 채용 페이지의 동일 공고 원문은 별도 확인하지 못함",
+      "공고의 상시 접수 종료 여부는 채용 담당 측 재확인 필요"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-18.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-18T08:01:27+09:00",
+      "run_id": "20261218T080127+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 등록",
+      "reason": "고용24 게시물의 직무·요구역량·접수상태 원문 확인",
+      "source_urls": [
+        "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=CWT&infoTypeGroup=tb_workinfogubun&wantedAuthNo=398078"
+      ]
+    }
+  ]
+}

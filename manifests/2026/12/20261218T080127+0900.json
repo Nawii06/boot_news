@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261218T080127+0900",
+  "scheduled_at": "2026-12-18T08:00:00+09:00",
+  "cutoff_at": "2026-12-18T08:00:00+09:00",
+  "started_at": "2026-12-18T08:01:27+09:00",
+  "collection_completed_at": null,
+  "search_window": {
+    "start": "2026-12-17T08:00:00+09:00",
+    "end": "2026-12-18T08:00:00+09:00",
+    "timezone": "Asia/Seoul"
+  },
+  "supplement_windows": [
+    {
+      "start": "2026-12-15T08:00:00+09:00",
+      "end": "2026-12-18T08:00:00+09:00",
+      "reason": "국내 기업 AI·로봇 채용 후보 보완 확인",
+      "issue_ids": [
+        "NEWS-20261218-001"
+      ]
+    }
+  ],
+  "search_status": "partial_verified",
+  "queries": [
+    {
+      "query": "AI 첨단산업 인재양성 부트캠프 교육부 공고 2026 대학 기업 공동교육",
+      "scope": "전국 사업·정책",
+      "status": "searched"
+    },
+    {
+      "query": "전국 대학 AI 부트캠프 RISE 공동교육 현장실습 인턴십 2026 대학 공식",
+      "scope": "타 대학·RISE·공동교육",
+      "status": "searched_no_new_eligible_candidate"
+    },
+    {
+      "query": "국내 기업 AI 채용 공고 인공지능 엔지니어 제조AI 로봇 자율주행 2026 공식",
+      "scope": "국내 기업·공공기관 채용",
+      "status": "searched_candidate_found_72h"
+    },
+    {
+      "query": "충북 충주 AI 제조AX 모빌리티 인재양성 정책 2026 공식",
+      "scope": "직접·지역",
+      "status": "searched_no_new_eligible_candidate"
+    },
+    {
+      "query": "EU AI skills academy December 2026 training university industry official",
+      "scope": "해외 정책·교육",
+      "status": "searched_no_new_eligible_candidate"
+    },
+    {
+      "query": "OECD AI skills workforce education industry partnership 2026 official",
+      "scope": "해외 국제기구 정책",
+      "status": "searched_reference_only"
+    },
+    {
+      "query": "AI manufacturing robotics railway aviation autonomous mobility workforce skills university industry 2026 official",
+      "scope": "산업·기술 인력수요",
+      "status": "searched_candidate_found_72h"
+    }
+  ],
+  "checked_official_sites": [
+    "한국산업기술진흥원(KIAT) 사업공고 목록 및 2027 문제해결형 공고 원문",
+    "교육부 공고 제2026-445호 첨단인재형·실전인재형 사업계획(PDF, KIAT 게시)",
+    "고용24(한국고용정보원) 채용정보 상세",
+    "부산외국어대학교 AI부트캠프 현장실습 안내(교차 사례 확인)",
+    "OECD Skills in the AI age(기존 정책자료 참고)",
+    "로보티즈 공식 채용 페이지(공고 목록 확인; 게시일·상세요건이 충분치 않아 미채택)"
+  ],
+  "verification_failures": [
+    {
+      "source": "대상 ChatGPT Space Page 및 Agent Instructions",
+      "reason": "현재 제공된 연결 도구에서 chatgpt.com/space 페이지를 읽거나 편집하는 기능을 사용할 수 없었음. Notion fetch/page_view는 비대화형 실행에서 사용자 입력 필요 오류로 종료."
+    },
+    {
+      "source": "충청북도 공식 게시물 원문",
+      "reason": "검색 결과는 확인했으나 원문 페이지 열기 도구에서 내부 오류로 본문 재검증 불가. 이번 회차 신규 이슈로 채택하지 않음."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://employment-social-affairs.ec.europa.eu/european-skills-and-vet-week/ai-skills-competitive-advantage-europe-ai-adoption-effective-workplace-practice-2026-12-03_en",
+      "reason": "2026-12-03 개최된 기존 행사로 기준기간 신규 자료 아님."
+    },
+    {
+      "url": "https://events.educause.edu/ai",
+      "reason": "상시 교육·행사 목록으로 특정 신규 프로그램의 신청대상·조건 및 기준기간 공개시점을 확정하기 어려움."
+    },
+    {
+      "url": "https://www.chungbuk.go.kr/www/selectBbsNttView.do?bbsNo=65&key=429&nttNo=417295",
+      "reason": "2026-02-27 과거 선정 보도자료이며 이번 회차 신규 정책이 아님; 원문 재열람도 실패."
+    }
+  ],
+  "previous_success_run_id": null,
+  "coverage_gaps": [
+    "저장소의 전체 파일 트리와 이전 manifest 전수 열람은 현재 제공 도구로 수행하지 못함. 2026-12 색인·README·최근 일일 리포트·스키마를 직접 조회함.",
+    "기준기간 내 해외 공식 대학·기업의 신규 공동교육·인력양성 공고를 채택하지 못함. 검색 범위의 부재를 실제 자료 부재로 단정하지 않음.",
+    "Page 누적 및 Agent Instructions 확인은 미수행."
+  ],
+  "issue_ids": {
+    "NEWS-20261218-001": "new"
+  },
+  "counts": {
+    "collection_new": 1,
+    "event_new_24h": 0,
+    "supplement_first_collected": 1,
+    "material_updates": 0,
+    "duplicate_or_unchanged": 2,
+    "unprocessed": 0
+  },
+  "report_path": "reports/2026/12/2026-12-18.md",
+  "changed_paths": [
+    "records/2026/NEWS-20261218-001.json",
+    "reports/2026/12/2026-12-18.md",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261218T080127+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

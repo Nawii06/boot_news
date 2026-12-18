@@ -11,7 +11,7 @@
   "modified_date": null,
   "event_date": null,
   "effective_date": "2027-01-29",
-  "freshness": "supplement_72h",
+  "freshness": "supplement_7d",
   "change_status": "new",
   "organizations": [
     "University of Nottingham",

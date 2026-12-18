@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261219-003",
+  "title": "로보티즈 제조현장 AI 상황인식 시스템 엔지니어 채용",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "실제 제조·로봇 시스템의 인지·비전 직무에서 요구하는 멀티모달 인식·현장검증·ROS 2 연동 역량을 공식 채용 페이지에서 확인할 수 있어 교육역량 설계 참고 가치가 있음. 게시일은 미공개이며 학생 채용 전용 공고는 아님.",
+  "first_seen_at": "2026-12-19T07:59:47+09:00",
+  "last_verified_at": "2026-12-19T07:59:47+09:00",
+  "published_date": null,
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": [
+    "로보티즈"
+  ],
+  "regions": [
+    "대한민국",
+    "서울 강서구"
+  ],
+  "sectors": [
+    "제조AI",
+    "로봇",
+    "컴퓨터비전",
+    "Physical AI"
+  ],
+  "keywords": [
+    "Python",
+    "딥러닝",
+    "대형 비전 모델",
+    "VLM",
+    "멀티모달",
+    "RGB-D",
+    "6D 자세 추정",
+    "ROS 2",
+    "카메라 보정",
+    "추론 최적화"
+  ],
+  "program_year": null,
+  "notice_number": null,
+  "verification_level": "official",
+  "sources": [
+    {
+      "title": "[로보티즈AI] 제조현장 AI 상황인식 시스템 엔지니어 모집",
+      "publisher": "로보티즈 공식 채용 페이지",
+      "source_type": "official_company_recruitment",
+      "url": "https://robotisrecruiter.ninehire.site/job_posting/Q7mTWQWI",
+      "normalized_url": "https://robotisrecruiter.ninehire.site/job_posting/Q7mTWQWI",
+      "published_date": null,
+      "accessed_at": "2026-12-19T07:59:47+09:00",
+      "verification_scope": "채용 직무·업무·자격·우대역량·고용형태·근무지·접수 상태 확인; 게시일은 페이지에 표시되지 않음",
+      "evidence_locator": "모집분야·담당업무·지원자격·근무조건·채용절차"
+    }
+  ],
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "로보티즈 공식 채용 페이지는 제조현장 AI 상황인식 시스템 엔지니어 연구직을 모집하며 페이지에 '경력 무관', 정규직·계약직, 채용 시 마감으로 표시한다. 게시일은 공개 페이지에서 확인되지 않았다.",
+      "source_urls": [
+        "https://robotisrecruiter.ninehire.site/job_posting/Q7mTWQWI"
+      ],
+      "evidence_locator": "페이지 상단 모집 개요",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "업무는 물체 위치·자세·관계와 설비·작업 상태 인식, 대형 비전·비전언어·멀티모달 사전학습 모델 커스터마이징, RGB·깊이 영상·설비신호 기반 상태추정, 오탐·미탐·추론지연 평가, 로봇 좌표계 및 설비 시스템 연동을 포함한다.",
+      "source_urls": [
+        "https://robotisrecruiter.ninehire.site/job_posting/Q7mTWQWI"
+      ],
+      "evidence_locator": "담당업무 항목",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "지원자격은 관련 분야 학사 이상 또는 이에 준하는 역량, Python·딥러닝 프레임워크 기반 인식모델 구현, 비전·멀티모달 모델 커스터마이징, 현장·실로봇 검증, 조건별 평가 및 시스템 연동 경험을 제시한다. 우대사항에는 RGB-D·다중카메라·힘/토크 융합, 카메라 보정·좌표변환, ROS 2·로봇 SDK 연동이 포함된다.",
+      "source_urls": [
+        "https://robotisrecruiter.ninehire.site/job_posting/Q7mTWQWI"
+      ],
+      "evidence_locator": "지원자격·우대사항",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "notice": {
+    "eligibility": "관련 분야 학사 이상 또는 이에 준하는 역량; 세부 경력 요건은 직무 상세 확인",
+    "support": "로보티즈 제조현장 AI 상황인식 시스템 엔지니어 연구직 채용",
+    "deadline": "채용 시 마감",
+    "application_url": "https://robotisrecruiter.ninehire.site/job_posting/Q7mTWQWI",
+    "current_status": "2026-12-19 07:59 KST 조회 시 공식 채용 페이지에 게시 중·채용 시 마감으로 표시",
+    "university_eligibility_verified": null
+  },
+  "analysis": {
+    "relevance": "제조현장 로봇 인지·비전 직무의 모델 학습부터 센서·설비·로봇 좌표계 연동과 실기체 검증까지 요구하는 기업 직무 사례",
+    "interpretations": [
+      "로봇AI 역량은 모델 정확도뿐 아니라 조명·가림·센서누락·시간 변화에 대한 강건성, 추론지연, 오탐·미탐, 로봇 동작 영향까지 평가하는 시스템 수준 검증을 포함한다.",
+      "공식 페이지의 경력 무관 표기와 고난도 실무요건을 함께 고려해야 하며, 학부생이 요구 수준을 바로 충족한다고 볼 수 없다."
+    ],
+    "proposed_action": "Vision AI·로봇 프로젝트 평가표에 데이터 조건별 검증, 카메라 보정·좌표변환, RGB-D·센서융합, ROS 2 연동, 추론지연·실패상태 분석 항목을 참고 반영",
+    "prerequisites": [
+      "학부생 대상 초급·중급 수준으로 과제 난이도 조정",
+      "비전센서·RGB-D·로봇·ROS 2 실습환경 및 교원 전문성 확인",
+      "기업의 인턴·신입 직무기술서와 채용수준 추가 확인",
+      "기업 데이터·실기체 안전·보안 조건 검토"
+    ],
+    "limitations": [
+      "게시일 미공개로 신규 게시일을 확정할 수 없음",
+      "현재 채용상태는 조회 시점의 페이지 표시이며 추후 변경 가능",
+      "채용 정원·급여·세부 마감일 미확인",
+      "학생 전용 인턴십·신입 채용으로 명시되지 않음"
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "산학프로젝트",
+      "기업수요조사",
+      "취업연계"
+    ],
+    "transferable_mechanism": "제조현장 물체·설비·작업상태 인식 문제를 비전모델·센서융합·좌표계·로봇 연동·현장검증까지 연결하는 프로젝트형 역량모델",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "Python·딥러닝 프레임워크",
+      "RGB-D·다중카메라·로봇 실습환경",
+      "ROS 2·로봇 SDK",
+      "조건별 평가 데이터 및 검증 체계"
+    ],
+    "eligibility_checks": [
+      "학생 수준별 직무역량 요구수준",
+      "장비·SW·GPU 비용과 사업비 적격성",
+      "현장실습 안전·기업데이터 보안·지식재산권"
+    ],
+    "evidence_gaps": [
+      "공고 게시일·정원·급여 미확인",
+      "학부생·인턴 대상 별도 직무 공고 미확인"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-19.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-19T07:59:47+09:00",
+      "run_id": "20261219T075947+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 등록",
+      "reason": "기업 공식 채용 페이지에서 직무·역량·접수 상태 확인",
+      "source_urls": [
+        "https://robotisrecruiter.ninehire.site/job_posting/Q7mTWQWI"
+      ]
+    }
+  ]
+}

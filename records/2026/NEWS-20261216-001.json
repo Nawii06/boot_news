@@ -6,7 +6,7 @@
   "priority": "B",
   "priority_reason": "AI·SW 기업 과제 수행과 채용 검토를 결합한 대학 공식 인턴십 사례로 현장실습·취업연계 운영 설계에 참고 가능하나 지원대상은 부산대 특정 학부 재학생으로 한정",
   "first_seen_at": "2026-12-16T08:00:42+09:00",
-  "last_verified_at": "2026-12-16T08:00:42+09:00",
+  "last_verified_at": "2026-12-19T07:59:47+09:00",
   "published_date": "2026-12-14",
   "modified_date": null,
   "event_date": null,
@@ -73,6 +73,15 @@
       ],
       "evidence_locator": "모집 기간 및 추진 일정",
       "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F5",
+      "text": "부산대학교 AI융합교육원 SW교육센터가 2026-12-16 게시한 동일 샌드버그 채용연계형 인턴십 공지에는 모집인원 2명, 모집 마감 2026-12-24(충원 시 조기 마감), 실습 종료일 2027-02-18 및 8주·320시간 운영이 기재되어 있다. 기존 2026-12-14 게시 공지의 마감일 2026-12-18과 달라 모집기간이 연장된 것으로 판단한다.",
+      "source_urls": [
+        "https://swedu.pusan.ac.kr/bbs/swedu/2265/1494303/artclView.do"
+      ],
+      "evidence_locator": "작성일 2026.12.16; 모집 개요 §§1~2",
+      "claim_type": "confirmed_fact"
     }
   ],
   "sources": [
@@ -86,14 +95,25 @@
       "accessed_at": "2026-12-16T08:00:42+09:00",
       "verification_scope": "게시일·지원대상·모집인원·실습기간·업무·실습비·채용연계·마감·신청방식 확인",
       "evidence_locator": "본문 §§1~6"
+    },
+    {
+      "title": "2026년도 채용연계형 인턴십(샌드버그) 참가 신청 모집",
+      "publisher": "부산대학교 AI융합교육원(SW교육센터)",
+      "source_type": "official_university_notice",
+      "url": "https://swedu.pusan.ac.kr/bbs/swedu/2265/1494303/artclView.do",
+      "normalized_url": "https://swedu.pusan.ac.kr/bbs/swedu/2265/1494303/artclView.do",
+      "published_date": "2026-12-16",
+      "accessed_at": "2026-12-19T07:59:47+09:00",
+      "verification_scope": "기존 샌드버그 인턴십과 동일 기업·모집인원·8주 실습·실습비·과제 내용 확인; 새 게시물의 모집 마감 2026-12-24 및 조기 마감 가능 여부 확인",
+      "evidence_locator": "본문 §§1~5, 작성일 2026.12.16"
     }
   ],
   "notice": {
     "eligibility": "부산대학교 정보컴퓨터공학부 및 의생명융합공학부 데이터사이언스전공 재학생 중 3학년 이상 학부생. 타 대학 학생 지원 불가.",
     "support": "기업 현장실습 8주(320시간), 1인당 실습비 총 440만원(이행·증빙 확인 후 지급), 산업체 멘토링·포트폴리오 및 채용 검토 기회",
-    "deadline": "2026-12-18",
+    "deadline": "2026-12-24 (2026-12-16 게시 공지 기준; 모집인원 충족 시 조기 마감)",
     "application_url": "https://forms.gle/wK3X5rMnvHvbe8J16",
-    "current_status": "recruitment_open_at_2026-12-16_cutoff; early_close_if_filled",
+    "current_status": "2026-12-19 07:59 KST 조회 시 2026-12-24까지 모집으로 안내; 충원 시 조기 마감 가능",
     "university_eligibility_verified": false
   },
   "analysis": {
@@ -155,7 +175,8 @@
   },
   "related_issue_ids": [],
   "report_paths": [
-    "reports/2026/12/2026-12-16.md"
+    "reports/2026/12/2026-12-16.md",
+    "reports/2026/12/2026-12-19.md"
   ],
   "changes": [
     {
@@ -167,6 +188,18 @@
       "reason": "72시간 보완 검색에서 대학 공식 원문으로 운영조건·대상·마감이 확인된 신규 인턴십 사례",
       "source_urls": [
         "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do"
+      ]
+    },
+    {
+      "changed_at": "2026-12-19T07:59:47+09:00",
+      "run_id": "20261219T075947+0900",
+      "field": "notice.deadline",
+      "before": "2026-12-18 (2026-12-14 게시 공지)",
+      "after": "2026-12-24 (2026-12-16 게시 공지; 조기 마감 가능)",
+      "reason": "부산대학교 공식 SW교육센터의 동일 기업·모집인원·실습기간·지원내용을 가진 후속 공지에서 변경된 접수 마감일을 확인",
+      "source_urls": [
+        "https://cse.pusan.ac.kr/bbs/cse/2055/1494146/artclView.do",
+        "https://swedu.pusan.ac.kr/bbs/swedu/2265/1494303/artclView.do"
       ]
     }
   ]

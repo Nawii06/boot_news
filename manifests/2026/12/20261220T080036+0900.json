@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261220T080036+0900",
+  "scheduled_at": "2026-12-20T08:00:00+09:00",
+  "cutoff_at": "2026-12-20T08:00:00+09:00",
+  "started_at": "2026-12-20T08:00:36+09:00",
+  "collection_completed_at": "2026-12-20T08:04:00+09:00",
+  "search_window": {
+    "start": "2026-12-19T08:00:00+09:00",
+    "end": "2026-12-20T08:00:00+09:00",
+    "timezone": "Asia/Seoul"
+  },
+  "supplement_windows": [
+    {
+      "start": "2026-12-17T08:00:00+09:00",
+      "end": "2026-12-20T08:00:00+09:00",
+      "reason": "KIAT 12월 17일 공고 게시 시각 미공개로 72시간 보완",
+      "issue_ids": [
+        "NEWS-20261220-001"
+      ]
+    }
+  ],
+  "search_status": "partial_verified",
+  "queries": [
+    {
+      "query": "한국교통대 AI 부트캠프",
+      "scope": "사업단 직접",
+      "status": "searched_no_new_eligible_candidate"
+    },
+    {
+      "query": "AI 첨단산업 인재양성 부트캠프 대학 기업 공동교육",
+      "scope": "기관명 없는 전국 사업·정책",
+      "status": "searched_candidate_found_supplement_72h"
+    },
+    {
+      "query": "전국 대학 AI 부트캠프 RISE 공동교육 현장실습 인턴십",
+      "scope": "여러 권역 타 대학·RISE·공동교육·현장실습",
+      "status": "searched_no_new_eligible_candidate"
+    },
+    {
+      "query": "충북 충주 AI 인재양성 산학협력 제조AX 모빌리티",
+      "scope": "직접·지역 정책",
+      "status": "searched_no_new_eligible_candidate"
+    },
+    {
+      "query": "국내 기업 공공기관 AI 채용 제조AI 로봇 자율주행 공식 채용",
+      "scope": "국내 기업·공공기관 채용",
+      "status": "candidate_found_but_excluded_official_source_unverified"
+    },
+    {
+      "query": "AI workforce skills university industry partnership official Europe OECD",
+      "scope": "영문 해외 AI 산업·정책·대학-기업 연계",
+      "status": "searched_no_new_eligible_candidate"
+    },
+    {
+      "query": "site:career.kia.com 제조AI 로보틱스 물류지능화 채용",
+      "scope": "국내 기업 공식 채용 교차검색",
+      "status": "searched_no_matching_official_source"
+    }
+  ],
+  "checked_official_sites": [
+    "한국산업기술진흥원(KIAT) 2027 첨단인재형·실전인재형 가신청 공고",
+    "KIAT 2027 문제해결형 가신청 공고(기존 이슈 재확인)",
+    "KIAT 2027 첨단인재형·실전인재형 본사업 공고(기존 이슈 재확인)"
+  ],
+  "verification_failures": [
+    {
+      "source": "대상 ChatGPT Space Page 및 Agent Instructions",
+      "reason": "Notion fetch 호출이 비대화형 실행에서 'User input required'로 종료되어 Page 본문·Agent Instructions를 읽지 못함. Page 중복 확인·삽입·저장 후 재조회 미수행."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://kr.linkedin.com/jobs/view/경력-제조AI-로보틱스-물류지능화-부문별-채용-at-kia-worldwide-4499791664",
+      "reason": "LinkedIn 게시물은 확인했으나 직무별 기아 공식 채용 원문에 접근·대조하지 못해 제외."
+    },
+    {
+      "url": "https://www.cbtp.or.kr/bbs/view.do?key=2608180018&pstSn=2610131343",
+      "reason": "충주 제조 AI 현장 적용 지원사업은 2026-10 공고로 보완기간 밖."
+    }
+  ],
+  "previous_success_run_id": "20261219T075947+0900",
+  "coverage_gaps": [
+    "기준 24시간 내 사업 직접·정부·지역·대학·기업·해외 신규 적격 원문은 확인되지 않음.",
+    "KIAT 12월 17일 공고는 게시 시각 미공개로 72시간 보완 분류.",
+    "국내 채용은 공식 직무 원문 미확인 후보를 제외했으며 신규 공식 채용은 없음.",
+    "해외 정부·국제기구·대학·기업의 신규 적격 공식자료는 확인하지 못함.",
+    "대상 Page·Agent Instructions는 접근 실패로 누적 작업 미수행."
+  ],
+  "issue_ids": {
+    "NEWS-20261220-001": "new",
+    "NEWS-20261217-001": "unchanged",
+    "NEWS-20261209-001": "unchanged"
+  },
+  "counts": {
+    "collection_new": 1,
+    "event_new_24h": 0,
+    "supplement_first_collected": 1,
+    "material_updates": 0,
+    "duplicate_or_unchanged": 2,
+    "unprocessed": 0
+  },
+  "report_path": "reports/2026/12/2026-12-20.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-20.md",
+    "records/2026/NEWS-20261220-001.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261220T080036+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

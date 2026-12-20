@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261221T080016+0900",
+  "scheduled_at": "2026-12-21T08:00:00+09:00",
+  "cutoff_at": "2026-12-21T08:00:00+09:00",
+  "started_at": "2026-12-21T08:00:16+09:00",
+  "collection_completed_at": "2026-12-21T08:01:58.765+09:00",
+  "search_window": {
+    "start": "2026-12-20T08:00:00+09:00",
+    "end": "2026-12-21T08:00:00+09:00",
+    "timezone": "Asia/Seoul"
+  },
+  "supplement_windows": [
+    {
+      "start": "2026-12-14T08:00:00+09:00",
+      "end": "2026-12-21T08:00:00+09:00",
+      "reason": "대학 AI 기본교육 공고 게시일 12-16 및 현재 진행 중인 공식 채용 공고 확인",
+      "issue_ids": [
+        "NEWS-20261221-001",
+        "NEWS-20261221-002"
+      ]
+    }
+  ],
+  "search_status": "partial_verified",
+  "queries": [
+    {
+      "query": "국립한국교통대학교 AI 부트캠프 / 한국교통대 인공지능 부트캠프",
+      "scope": "사업단 직접",
+      "status": "searched_no_new_eligible_candidate"
+    },
+    {
+      "query": "AI bootcamp higher education industry partnership internship policy",
+      "scope": "기관명 없는 전국 사업·정책",
+      "status": "searched_no_new_eligible_candidate"
+    },
+    {
+      "query": "university AI industry partnership internship Korea December 2026 official",
+      "scope": "타 권역 대학·공동교육·현장실습",
+      "status": "searched_no_new_eligible_candidate; existing Nottingham issue rechecked unchanged"
+    },
+    {
+      "query": "충북 충주 제조AX AI 모빌리티 인재양성 공고",
+      "scope": "지역정책",
+      "status": "searched_no_new_eligible_candidate"
+    },
+    {
+      "query": "Korea AI workforce hiring robotics manufacturing AI jobs official careers",
+      "scope": "국내 기업·공공기관 채용",
+      "status": "official ROBOTIS active listings found; two distinct job pages recorded as ongoing notice"
+    },
+    {
+      "query": "EU AI skills academy workforce training university industry December 2026 official; OECD AI skills education workforce",
+      "scope": "영문 해외 정책·대학·산업",
+      "status": "searched; no additional eligible new source beyond already indexed Nottingham item"
+    },
+    {
+      "query": "AI robotics railway aviation autonomous mobility engineering jobs December 2026 careers official",
+      "scope": "해외 교통·철도·항공·모빌리티 직무",
+      "status": "candidate LTA official listing found but page access failed; excluded from confirmed issues"
+    }
+  ],
+  "checked_official_sites": [
+    "교육부 보도자료(한국대학교육협의회 호스팅 PDF)",
+    "한국대학교육협의회 2027 대학 AI 기본교육과정 개발 지원사업 공고",
+    "로보티즈 공식 채용 페이지 및 개별 직무공고",
+    "University of Nottingham 공식 AI Leadership Apprenticeship 공지(기존 이슈 재확인)"
+  ],
+  "verification_failures": [
+    {
+      "source": "대상 ChatGPT Space Page 및 Agent Instructions",
+      "reason": "Notion fetch 호출이 비대화형 실행에서 'User input required'로 종료되어 페이지·지시문을 읽지 못함. 페이지 기준시각 중복 확인·삽입·재조회 불가."
+    },
+    {
+      "source": "Singapore LTA Workday official job page",
+      "reason": "공식 검색 결과에서 직무 내용은 확인했으나 원문 페이지 열람 요청이 접근 오류로 실패하여 핵심 이슈로 채택하지 않음."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://sggovterp.wd102.myworkdayjobs.com/publicservicecareers/job/xmlname--lta-rdg--senior--executive-robotics-engineer_jr-10000058452",
+      "reason": "공식 검색 결과는 확인했으나 원문 페이지 열람 실패; 원문 검증 원칙에 따라 미채택."
+    },
+    {
+      "url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+      "reason": "공식 OECD 자료 게시일 2026-12-04로 7일 보완기간 밖; 참고자료로만 확인."
+    }
+  ],
+  "previous_success_run_id": "20261220T080036+0900",
+  "coverage_gaps": [
+    "기본 24시간 내 사업 직접·정부·지역·대학·기업의 신규 적격 원문은 확인되지 않음.",
+    "교육부 공고의 세부 신청 마감일·시각은 첨부 공고문 원문 확인이 추가로 필요.",
+    "로보티즈 채용공고 게시일·급여·모집인원 미표시.",
+    "해외 LTA 철도 AI 로봇 채용 원문은 접근 실패로 제외.",
+    "Notion 대상 Page와 Agent Instructions 접근 실패로 Page 누적 미수행."
+  ],
+  "issue_ids": {
+    "NEWS-20261221-001": "new",
+    "NEWS-20261221-002": "new",
+    "NEWS-20261219-002": "unchanged"
+  },
+  "counts": {
+    "collection_new": 2,
+    "event_new_24h": 0,
+    "supplement_first_collected": 1,
+    "ongoing_notice_first_collected": 1,
+    "material_updates": 0,
+    "duplicate_or_unchanged": 1,
+    "unprocessed": 0
+  },
+  "report_path": "reports/2026/12/2026-12-21.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-21.md",
+    "records/2026/NEWS-20261221-001.json",
+    "records/2026/NEWS-20261221-002.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261221T080016+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

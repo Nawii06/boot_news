@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261224-001",
+  "title": "영국 MITEQ AI·자동화 실무 견습 채용",
+  "category": "technology_curriculum",
+  "priority": "B",
+  "priority_reason": "영국 정부 공식 견습 공고로 기업 업무분석·AI 자동화·현장 적용·성과측정의 직무·훈련 통합구조를 확인할 수 있어 교육·프로젝트 설계 참고가 됨",
+  "first_seen_at": "2026-12-24T07:59:35+09:00",
+  "last_verified_at": "2026-12-24T07:59:35+09:00",
+  "published_date": "2026-12-21",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "supplement_72h",
+  "change_status": "new",
+  "organizations": [
+    "MITEQ LTD",
+    "UK Find an apprenticeship"
+  ],
+  "regions": [
+    "영국 Devizes"
+  ],
+  "sectors": [
+    "AI",
+    "업무자동화",
+    "저코드",
+    "직업훈련"
+  ],
+  "keywords": [
+    "AI 자동화",
+    "Level 4",
+    "업무 프로세스 분석",
+    "Power Automate",
+    "책임 있는 AI"
+  ],
+  "program_year": null,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "영국 정부 Find an apprenticeship에 MITEQ LTD의 유급 AI & Automation Apprentice 1명 채용이 2026-12-21 게시되었고, 마감은 2027-01-11 23:59(영국 현지 표기), 시작 예정일은 2027-02-01이다.",
+      "source_urls": [
+        "https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000068785"
+      ],
+      "evidence_locator": "§§8-16, 56-68",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "직무에는 업무 프로세스 분석, AI·자동화 기회 발굴, Power Automate·Zapier·Make 구성, 워크플로 테스트·문서화, 사용자 교육, 시간·비용·품질 절감 측정이 포함된다.",
+      "source_urls": [
+        "https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000068785"
+      ],
+      "evidence_locator": "§§73-96",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "교육은 Level 4 AI and Automation Practitioner이며, 데이터 보안·책임 있는 AI·프로세스 매핑·프롬프트 반복시험·API 및 저코드 통합·성과측정을 포함한다.",
+      "source_urls": [
+        "https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000068785"
+      ],
+      "evidence_locator": "§§104-147",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI & Automation Apprentice",
+      "publisher": "UK Find an apprenticeship (UK Government)",
+      "source_type": "official_government_job_listing",
+      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000068785",
+      "normalized_url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000068785",
+      "published_date": "2026-12-21",
+      "accessed_at": "2026-12-24T07:59:35+09:00",
+      "verification_scope": "게시일·마감일·고용주·직무·교육과정·급여·근무시간·업무 및 역량요건 확인",
+      "evidence_locator": "페이지 §§ Summary, Work, Training"
+    }
+  ],
+  "notice": {
+    "eligibility": "영국 고용주 MITEQ LTD의 견습 채용. 국내 재학생의 지원 가능성 및 비자·취업자격은 확인 필요.",
+    "support": "유급 정규직 견습, Level 4 전문자격 훈련 포함. 고용주 표기 연봉 £23,000~£26,000.",
+    "deadline": "2027-01-11 23:59 UK local time",
+    "application_url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000068785",
+    "current_status": "open_at_verification",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "기업 업무 프로세스 문제를 AI·자동화 솔루션 설계, 구현, 사용자 교육 및 성과 측정으로 연결한 직무훈련 사례",
+    "interpretations": [
+      "AI 현장역량은 도구 사용뿐 아니라 문제발견·업무흐름 분석·적합성 평가·안전한 도입·성과검증을 포함한다."
+    ],
+    "proposed_action": "기업 프로젝트 결과물에 업무흐름도, 자동화 설계, 보안·윤리 위험평가, 테스트 결과, 사용자 안내서 및 전후 성과지표를 포함하는 방안 검토",
+    "prerequisites": [
+      "국내 사업비·학사·교육과정 기준 확인",
+      "기업 데이터 접근권한·개인정보·영업비밀 보호",
+      "학생 수준과 지도인력 확보"
+    ],
+    "limitations": [
+      "영국 견습제도·자격·고용지원 구조로 국내 사업에 직접 적용 불가",
+      "국내 재학생의 지원자격 및 비자 조건 미확인"
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "비교과",
+      "산학프로젝트",
+      "기업수요조사",
+      "취업연계"
+    ],
+    "transferable_mechanism": "기업 업무 프로세스 진단→자동화 기회 선정→저코드·AI 워크플로 구현→테스트·문서화→사용자 교육→성과 측정",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "기업 업무사례·데이터",
+      "저코드 자동화 도구",
+      "보안·윤리 지도",
+      "현장 멘토"
+    ],
+    "eligibility_checks": [
+      "국내 교육·사업비 기준",
+      "데이터 보호·보안",
+      "교육과정 학점·비교과 인정"
+    ],
+    "evidence_gaps": [
+      "국내 사업 적용 시 재원·지원요건",
+      "해외 견습의 국제 지원자격"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-24.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-24T07:59:35+09:00",
+      "run_id": "20261224T075935+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "공식 원문에서 모집·직무·교육 구조를 확인했고 기존 2026년 12월 색인에서 동일 사건·원문 URL을 확인하지 못함",
+      "source_urls": [
+        "https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000068785"
+      ]
+    }
+  ]
+}

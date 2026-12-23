@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261224T075935+0900",
+  "scheduled_at": "2026-12-24T08:00:00+09:00",
+  "cutoff_at": "2026-12-24T08:00:00+09:00",
+  "started_at": "2026-12-24T07:59:35+09:00",
+  "collection_completed_at": null,
+  "search_window": {
+    "start": "2026-12-23T08:00:00+09:00",
+    "end": "2026-12-24T08:00:00+09:00",
+    "timezone": "Asia/Seoul"
+  },
+  "supplement_windows": [
+    {
+      "start": "2026-12-21T08:00:00+09:00",
+      "end": "2026-12-24T08:00:00+09:00",
+      "reason": "MITEQ 공식 견습 채용 게시일 2026-12-21 확인"
+    },
+    {
+      "start": "ongoing_notice",
+      "end": "2026-12-24T08:00:00+09:00",
+      "reason": "서울로보틱스 공식 채용 페이지 게시일 미표시, 지원 기능 현시점 확인"
+    }
+  ],
+  "search_status": "verified_with_coverage_gaps",
+  "queries": [
+    {
+      "query": "첨단산업 인재양성 부트캠프 AI 교육부 공고 운영 선정 2026",
+      "scope": "기관명 없는 전국 사업·정책",
+      "status": "수행; 기준시각 직전 24시간 신규 공고 미확인; 기존 교육부 공고 진행 상태 재확인"
+    },
+    {
+      "query": "AI 인재양성 대학 기업 공동교육 현장실습 인턴십 RISE 2026 전국",
+      "scope": "타 권역 대학·공동교육·현장실습",
+      "status": "수행; 신규 적격 공식 원문 미채택"
+    },
+    {
+      "query": "국립한국교통대학교 AI 부트캠프 충북 충주 제조AI 모빌리티 2026",
+      "scope": "직접·지역",
+      "status": "수행; 24시간 신규 적격 원문 미확인"
+    },
+    {
+      "query": "Korea AI engineer hiring official careers robotics autonomous driving manufacturing December 2026",
+      "scope": "국내 기업·공공기관 채용",
+      "status": "수행; 서울로보틱스 공식 채용 1건 확인, 게시일·마감 미표시"
+    },
+    {
+      "query": "영국 정부 AI 자동화 견습 채용 2026년 12월",
+      "scope": "해외 공식 채용",
+      "status": "수행; MITEQ AI & Automation Apprentice 72시간 보완 1건 채택"
+    },
+    {
+      "query": "EU OECD AI skills workforce university industry training December 23 2026 official",
+      "scope": "해외 공식 정책·대학·기업",
+      "status": "수행; 기준시각 전 24시간 적격 원문 미채택"
+    },
+    {
+      "query": "AI manufacturing robotics railway aerospace autonomous mobility university industry partnership official news December 2026",
+      "scope": "산업·기술·대학기업 연계",
+      "status": "수행; 신규 적격 공식 원문 미채택"
+    },
+    {
+      "query": "충북 충주 AI 제조AX 제조AI 모빌리티 인재양성 2026",
+      "scope": "충북·충주 지역정책",
+      "status": "수행; 신규 적격 공식 원문 미채택"
+    }
+  ],
+  "checked_official_sites": [
+    "교육부 공고 PDF",
+    "한국산업기술진흥원(KIAT) 사업공고",
+    "영국 정부 Find an apprenticeship",
+    "서울로보틱스 공식 채용 페이지"
+  ],
+  "verification_failures": [
+    {
+      "source": "대상 ChatGPT Space Page 및 Agent Instructions",
+      "reason": "Notion fetch가 비대화형 실행에서 'User input required' 오류로 종료되어 Page·Agent Instructions·기준시각 중복·인접 블록 ID/base_sequence를 확인하지 못함. Page 삽입 및 재조회 불가."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://www.42dot.ai/en/careers/open-roles/b320bc9b-5a50-4127-84fe-bb8183cf1bd6",
+      "reason": "게시일 2026-12-10로 기본 및 7일 보완 범위 밖"
+    },
+    {
+      "url": "https://www.42dot.ai/en/careers/open-roles/96c1501f-070c-4c0f-b883-af957746e84c",
+      "reason": "게시일 2026-11월로 7일 보완 범위 밖"
+    },
+    {
+      "url": "https://kr.linkedin.com/jobs/view/경력-제조ai-로보틱스-물류지능화-부문별-채용-at-kia-worldwide-4499791664",
+      "reason": "공식 개별 공고 원문 교차검증 불가 및 마감일 2026-12-23 13:00으로 기준시각 이전 종료"
+    },
+    {
+      "url": "https://m.kwater.or.kr/recr/sub01/recruitPage.do?s_mid=2123",
+      "reason": "2026년 하반기 AI 체험형 인턴 접수기간 2026-12-04 종료"
+    }
+  ],
+  "previous_success_run_id": "20261223T080246+0900",
+  "coverage_gaps": [
+    "Page 접근 실패로 누적·중복검증 및 Agent Instructions 확인 불가",
+    "충북·충주 신규 지역정책 원문 미채택",
+    "타 권역 대학 공동교육·현장실습 신규 공식 원문 미채택",
+    "해외 EU·OECD 정책의 24시간 신규 원문 미채택",
+    "국내 서울로보틱스 채용 게시일·마감일 미표시",
+    "영국 견습제도의 국내 재학생 자격·비자 조건 미확인"
+  ],
+  "issue_ids": {
+    "NEWS-20261224-001": "new",
+    "NEWS-20261224-002": "new",
+    "NEWS-20261209-001": "unchanged"
+  },
+  "counts": {
+    "collection_new": 2,
+    "event_new_24h": 0,
+    "supplement_first_collected": 1,
+    "ongoing_notice_first_collected": 1,
+    "material_updates": 0,
+    "duplicate_or_unchanged": 1,
+    "unprocessed": 0
+  },
+  "report_path": "reports/2026/12/2026-12-24.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-24.md",
+    "records/2026/NEWS-20261224-001.json",
+    "records/2026/NEWS-20261224-002.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261224T075935+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

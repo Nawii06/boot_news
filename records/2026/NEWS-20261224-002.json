@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261224-002",
+  "title": "서울로보틱스 자율주행 소프트웨어 엔지니어 채용",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "기업 공식 채용 페이지에서 자율주행 계획·제어·추정 및 C++·Python·시뮬레이션 검증 역량을 구체적으로 제시해 산업 직무역량 참고가 됨",
+  "first_seen_at": "2026-12-24T07:59:35+09:00",
+  "last_verified_at": "2026-12-24T07:59:35+09:00",
+  "published_date": null,
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": [
+    "서울로보틱스"
+  ],
+  "regions": [
+    "대한민국 판교"
+  ],
+  "sectors": [
+    "산업용 자율주행",
+    "로봇",
+    "모빌리티"
+  ],
+  "keywords": [
+    "자율주행",
+    "Planning",
+    "Control",
+    "State Estimation",
+    "C++",
+    "Python",
+    "Simulation",
+    "CI/CD"
+  ],
+  "program_year": null,
+  "notice_number": null,
+  "verification_level": "company_claim",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "서울로보틱스 공식 채용 페이지에 판교 근무 정규직 Software Engineer- Autonomy 공고와 지원 기능이 노출되어 있으며 게시일·마감일은 표시되지 않는다.",
+      "source_urls": [
+        "https://job-boards.greenhouse.io/seoulrobotics/jobs/5409079008"
+      ],
+      "evidence_locator": "§§3-7, 39-45, 98-182",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "직무는 자율주행 계획·제어·추정 파이프라인, Python·C++ 구현, 로그·시뮬레이션·운영데이터 분석, 테스트·검증 워크플로를 포함한다.",
+      "source_urls": [
+        "https://job-boards.greenhouse.io/seoulrobotics/jobs/5409079008"
+      ],
+      "evidence_locator": "§§34-44",
+      "claim_type": "company_claim"
+    },
+    {
+      "fact_id": "F3",
+      "text": "필수 역량은 C++ 소프트웨어 개발, 선형대수·미적분·기하학, 디버깅 및 테스트 가능한 코드이며, 로봇·자율주행·계획·제어·추정·시뮬레이션·Linux·CI/CD 경험은 우대사항이다.",
+      "source_urls": [
+        "https://job-boards.greenhouse.io/seoulrobotics/jobs/5409079008"
+      ],
+      "evidence_locator": "§§45-59",
+      "claim_type": "company_claim"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Software Engineer- Autonomy",
+      "publisher": "Seoul Robotics / Greenhouse",
+      "source_type": "company_official_career_page",
+      "url": "https://job-boards.greenhouse.io/seoulrobotics/jobs/5409079008",
+      "normalized_url": "https://job-boards.greenhouse.io/seoulrobotics/jobs/5409079008",
+      "published_date": null,
+      "accessed_at": "2026-12-24T07:59:35+09:00",
+      "verification_scope": "지원 페이지 노출·근무지·직무·필수/우대 역량·마감 미표시 확인",
+      "evidence_locator": "페이지 About the Role, What You Will Do, Required Qualifications"
+    }
+  ],
+  "notice": {
+    "eligibility": "판교 근무 정규직. 세부 경력수준은 Junior/Mid로 설명되며 개별 지원자격은 공식 페이지 확인 필요.",
+    "support": "정규직 채용. 급여·채용인원 미표시.",
+    "deadline": null,
+    "application_url": "https://job-boards.greenhouse.io/seoulrobotics/jobs/5409079008",
+    "current_status": "application_page_available_at_verification",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "산업용 자율주행 시스템 개발 직무의 구현·운영·검증 역량 수요 참고",
+    "interpretations": [
+      "자율주행 분야의 실무역량은 AI 알고리즘 외에 계획·제어·추정, 시스템 소프트웨어, 시뮬레이션과 현장데이터 기반 검증을 포함한다."
+    ],
+    "proposed_action": "자율주행·로봇 프로젝트 평가항목에 C++·Python 코드 품질, 계획·제어·추정 결과, 시뮬레이션 테스트, 로그 기반 디버깅 및 안전성 검증을 반영할지 검토",
+    "prerequisites": [
+      "기업 수요조사와 직무분석",
+      "교원·멘토 역량",
+      "시뮬레이션·실습환경 및 예산",
+      "학생 수준과 기존 교과목 중복 검토"
+    ],
+    "limitations": [
+      "게시일·마감일 미표시",
+      "단일 기업 공고이므로 산업 전체 수요로 일반화 불가",
+      "급여·인원 미확인"
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "산학프로젝트",
+      "기업수요조사",
+      "취업연계"
+    ],
+    "transferable_mechanism": "자율주행 기능 구현을 계획·제어·추정과 시뮬레이션·로그 기반 검증으로 연결",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "C++·Python 개발환경",
+      "시뮬레이션 도구",
+      "센서·운영데이터",
+      "검증 지도인력"
+    ],
+    "eligibility_checks": [
+      "교육과정·학사 반영 가능성",
+      "실습장비·SW 확보",
+      "기업 데이터·보안 조건"
+    ],
+    "evidence_gaps": [
+      "공고 게시일·마감일",
+      "급여·채용인원",
+      "기업 수요의 지속성"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-24.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-24T07:59:35+09:00",
+      "run_id": "20261224T075935+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "공식 원문에서 모집·직무·교육 구조를 확인했고 기존 2026년 12월 색인에서 동일 사건·원문 URL을 확인하지 못함",
+      "source_urls": [
+        "https://job-boards.greenhouse.io/seoulrobotics/jobs/5409079008"
+      ]
+    }
+  ]
+}

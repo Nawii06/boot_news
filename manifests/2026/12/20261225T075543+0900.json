@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261225T075543+0900",
+  "scheduled_at": "2026-12-25T08:00:00+09:00",
+  "cutoff_at": "2026-12-25T07:55:43+09:00",
+  "started_at": "2026-12-25T07:55:43+09:00",
+  "collection_completed_at": "2026-12-25T07:55:43+09:00",
+  "search_window": {
+    "start": "2026-12-24T08:00:00+09:00",
+    "end": "2026-12-25T07:55:43+09:00"
+  },
+  "supplement_windows": [],
+  "search_status": "completed_with_scope_limits",
+  "queries": [
+    "첨단산업 인재양성 부트캠프 AI 교육부 공고 2026 12월",
+    "대학 AI 부트캠프 산학협력 현장실습 인턴십 2026년 12월",
+    "국내 AI 인재 채용 공고 제조AI 로봇 자율주행 2026년 12월 공식 채용",
+    "South Korea AI skills workforce training university industry partnership December 2026 official",
+    "site:europa.eu AI skills academy workforce training industry university 2026 official",
+    "site:oecd.org AI skills workforce training 2026 policy official",
+    "site:gov.uk AI skills training industry university 2026 official",
+    "AI engineer hiring Korea manufacturing robotics autonomous driving careers 2026 official company careers",
+    "2026년 12월 AI 인재양성 부트캠프 전국 대학 사업 공고 정부 공식",
+    "2026년 12월 RISE 대학 기업 공동교육 현장실습 인턴십 전국 대학 공식",
+    "충북도 충주시 AI 제조 로봇 모빌리티 정책 공고 2026 12월 공식",
+    "AI robotics manufacturing railway autonomous driving jobs careers December 2026 official"
+  ],
+  "checked_official_sites": [
+    "교육부·KIAT 사업공고",
+    "42dot 공식 채용",
+    "OpenAI 공식 채용",
+    "충북과학기술혁신원 사업안내",
+    "Mobileye 공식 채용 검색"
+  ],
+  "verification_failures": [
+    "Notion 대상 Page와 Agent Instructions 조회 실패: 비대화형 실행에서 User input required 오류. Page 중복 확인·삽입·저장 후 재조회 미수행."
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://careers.mobileye.com/jobs?location=Seoul",
+      "reason": "공식 서울 필터 결과 0 Open positions"
+    },
+    {
+      "url": "https://www.cbist.or.kr/home/sub.do?code2=1086&code3=1177&mncd=1223",
+      "reason": "충주 제조·모빌리티 사업 설명은 있으나 기준기간 내 신규 게시·공고를 확인하지 못함"
+    },
+    {
+      "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&contents_id=34c3493b0fcd4d6c8a796b022951795e",
+      "reason": "2026-12-08 기존 공고로 24시간 신규 사건이 아님"
+    }
+  ],
+  "previous_success_run_id": "20261224T075935+0900",
+  "coverage_gaps": [
+    "정기 기준시각 08:00 이전 실행으로 cutoff는 07:55:43 KST. 07:55:43~08:00 공개자료는 본 회차에 포함하지 않음.",
+    "EU·OECD 해외 AI 정책 및 대학-기업 연계는 기준기간 내 적격 신규 공식 원문 채택 없음.",
+    "국내 RISE·타 대학 공동교육/현장실습은 기준기간 내 적격 신규 원문 채택 없음.",
+    "Notion Page 접근 불가로 Page 누적 작업 미수행."
+  ],
+  "issue_ids": {
+    "NEWS-20261225-001": "new (ongoing_notice; archive first collection, posted 2026-11-05)",
+    "NEWS-20261225-002": "new (ongoing_notice; archive first collection, published date not displayed)"
+  },
+  "counts": {
+    "collection_new": 2,
+    "event_new_24h": 0,
+    "material_updates": 0,
+    "unchanged_or_duplicate": 0,
+    "unprocessed": 0
+  },
+  "report_path": "reports/2026/12/2026-12-25.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-25.md",
+    "records/2026/NEWS-20261225-001.json",
+    "records/2026/NEWS-20261225-002.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261225T075543+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

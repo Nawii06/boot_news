@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261225-001",
+  "title": "42dot Edge AI SW Engineer(자율주행) 채용 공고 재확인",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "기업 공식 채용 원문에서 차량용 Edge AI 추론 최적화·GPU/NPU·임베디드 소프트웨어 역량과 경력요건을 확인할 수 있어 모빌리티 AI 직무분석 자료로 활용 가능",
+  "first_seen_at": "2026-12-25T07:55:43+09:00",
+  "last_verified_at": "2026-12-25T07:55:43+09:00",
+  "published_date": "2026-11-05",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": [
+    "42dot"
+  ],
+  "regions": [
+    "대한민국 판교"
+  ],
+  "sectors": [
+    "자율주행",
+    "Edge AI",
+    "Embedded AI",
+    "모빌리티"
+  ],
+  "keywords": [
+    "GPU",
+    "NPU",
+    "C/C++",
+    "Python",
+    "Linux",
+    "QNX",
+    "추론 최적화",
+    "성능 검증"
+  ],
+  "program_year": null,
+  "notice_number": null,
+  "verification_level": "company_claim",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "42dot 공식 채용 페이지는 Edge AI SW Engineer (Autonomous Driving)를 판교 근무 정규직으로 게시하고 있으며 Post Date는 2026-11-05로 표시한다.",
+      "source_urls": [
+        "https://www.42dot.ai/ko/careers/open-roles/96c1501f-070c-4c0f-b883-af957746e84c"
+      ],
+      "evidence_locator": "페이지 직무 상단 및 Post Date",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "직무는 GPU/NPU 가속기 기반 AI 추론 최적화, 입력 전처리·출력 후처리, 임베디드 시스템 프로파일링, 차량 시스템 통합·모델 배포·성능 검증 프레임워크 개발을 포함한다.",
+      "source_urls": [
+        "https://www.42dot.ai/ko/careers/open-roles/96c1501f-070c-4c0f-b883-af957746e84c"
+      ],
+      "evidence_locator": "Responsibilities §§48-65",
+      "claim_type": "company_claim"
+    },
+    {
+      "fact_id": "F3",
+      "text": "필수요건은 관련 분야 5년 이상 개발경험, 관련 석사 이상 또는 이에 준하는 실무경험, CPU/GPU/NPU 아키텍처 이해, C/C++·Shell/Python, Linux 또는 QNX 개발 경험이다.",
+      "source_urls": [
+        "https://www.42dot.ai/ko/careers/open-roles/96c1501f-070c-4c0f-b883-af957746e84c"
+      ],
+      "evidence_locator": "Qualifications §§66-80",
+      "claim_type": "company_claim"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Edge AI SW Engineer (Autonomous Driving)",
+      "publisher": "42dot",
+      "source_type": "company_official_career_page",
+      "url": "https://www.42dot.ai/ko/careers/open-roles/96c1501f-070c-4c0f-b883-af957746e84c",
+      "normalized_url": "https://www.42dot.ai/ko/careers/open-roles/96c1501f-070c-4c0f-b883-af957746e84c",
+      "published_date": "2026-11-05",
+      "accessed_at": "2026-12-25T07:55:43+09:00",
+      "verification_scope": "게시일·근무지·고용형태·직무·필수 및 우대역량·지원 링크 확인",
+      "evidence_locator": "페이지 직무 설명·Post Date"
+    }
+  ],
+  "notice": {
+    "eligibility": "관련 분야 경력 5년 이상 및 석사 이상 또는 동등 실무경험 등. 세부 자격은 공식 원문 확인.",
+    "support": "판교 근무 정규직 채용. 급여·마감·채용인원 미표시.",
+    "deadline": null,
+    "application_url": "https://www.42dot.ai/ko/careers/open-roles/96c1501f-070c-4c0f-b883-af957746e84c",
+    "current_status": "application_page_available_at_verification",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "자율주행 차량 내 AI 추론을 실제 하드웨어에 배포·최적화하는 임베디드/Edge AI 직무수요 참고",
+    "interpretations": [
+      "모델 학습 성능만으로는 차량 적용 역량을 설명하기 어렵고, 하드웨어 가속·실행환경·프로파일링·배포 후 검증 역량이 함께 요구됨."
+    ],
+    "proposed_action": "Edge AI 실습 성과물에 모델 추론시간·메모리·전력 또는 자원 사용량 측정, CPU/GPU/NPU별 비교, 배포 및 회귀검증을 포함할지 검토",
+    "prerequisites": [
+      "학생 수준에 맞춘 기초·심화 단계 구분",
+      "GPU/NPU 보드 및 Linux 개발환경·프로파일링 도구 확보",
+      "교원·산업체 멘토 및 실습 예산 확인"
+    ],
+    "limitations": [
+      "경력 5년 이상을 요구하는 경력직 성격으로 학부생 직접 채용 적합성은 낮음",
+      "단일 기업 공고이며 산업 전체 수요로 일반화 불가",
+      "급여·마감일·인원 미표시"
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "산학프로젝트",
+      "기업수요조사",
+      "취업연계"
+    ],
+    "transferable_mechanism": "자율주행 AI 모델의 하드웨어 가속 추론→임베디드 프로파일링→차량 시스템 통합→배포·성능검증",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "GPU/NPU 임베디드 개발보드",
+      "Linux/QNX 및 C/C++·Python 개발환경",
+      "성능 프로파일링·검증 도구"
+    ],
+    "eligibility_checks": [
+      "학부생 수준에 맞는 학습목표·난이도 설정",
+      "장비·SW 라이선스·유지관리 예산",
+      "기업 데이터·차량 시스템 접근 및 보안"
+    ],
+    "evidence_gaps": [
+      "현재 접수 마감 여부와 상세 보상조건",
+      "학부생 인턴·신입 채용 별도 공고 여부"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-25.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-25T07:55:43+09:00",
+      "run_id": "20261225T075543+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성",
+      "reason": "기존 12월 색인에서 동일 원문 URL·동일 공고 ID를 확인하지 못했으며 공식 채용 페이지의 직무·게시일을 재검증",
+      "source_urls": [
+        "https://www.42dot.ai/ko/careers/open-roles/96c1501f-070c-4c0f-b883-af957746e84c"
+      ]
+    }
+  ]
+}

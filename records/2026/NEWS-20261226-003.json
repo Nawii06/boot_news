@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261226-003",
+  "title": "Superb AI Robotics Engineer 채용(Physical AI 실물 로봇 통합·운용)",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "기업 공식 채용 페이지에서 ROS2·실물 로봇·로봇팔·텔레오퍼레이션·안전·현장실증을 연결하는 직무요건을 상세히 확인할 수 있음.",
+  "first_seen_at": "2026-12-26T08:04:22+09:00",
+  "last_verified_at": "2026-12-26T08:04:22+09:00",
+  "published_date": null,
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": [
+    "Superb AI"
+  ],
+  "regions": [
+    "대한민국"
+  ],
+  "sectors": [
+    "Physical AI",
+    "로봇",
+    "제조·물류 자동화",
+    "Vision AI"
+  ],
+  "keywords": [
+    "ROS2",
+    "Python",
+    "C++",
+    "6–7 DoF",
+    "Teleoperation",
+    "Reinforcement Learning",
+    "VLA",
+    "E-stop",
+    "Sim2Real"
+  ],
+  "program_year": null,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "Superb AI 공식 채용 페이지에 Robotics Engineer 정규직 공고가 게시되어 있으며 경력 3년 이상, 접수기간은 채용 시 마감으로 표시된다.",
+      "source_urls": [
+        "https://careers.superb-ai.com/job_posting/Ui3luzTR"
+      ],
+      "evidence_locator": "직군·경력·고용형태·접수기간",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "직무는 사족로봇과 6–7 DoF 로봇팔·그리퍼의 ROS2 통합, motion planning·IK·collision avoidance, RL·VLA 정책 적용, teleoperation 데이터 수집·품질평가, 실물 로봇 배포를 포함한다.",
+      "source_urls": [
+        "https://careers.superb-ai.com/job_posting/Ui3luzTR"
+      ],
+      "evidence_locator": "주요 업무",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "필수 역량은 Python·C++·ROS2 구현, 실물 하드웨어·센서 디버깅, 로봇팔 통합제어, 산업현장 운용·실증 경험이며, 우대사항은 RL 정책 적용·폐쇄망 배포·fail-safe 안전설계·PyTorch다.",
+      "source_urls": [
+        "https://careers.superb-ai.com/job_posting/Ui3luzTR"
+      ],
+      "evidence_locator": "자격 요건·우대 사항",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Robotics Engineer",
+      "publisher": "Superb AI 공식 채용 페이지",
+      "source_type": "official_company_job_listing",
+      "url": "https://careers.superb-ai.com/job_posting/Ui3luzTR",
+      "normalized_url": "https://careers.superb-ai.com/job_posting/Ui3luzTR",
+      "published_date": null,
+      "accessed_at": "2026-12-26T08:04:22+09:00",
+      "verification_scope": "직무·필수/우대 역량·고용형태·경력·접수 상태 확인. 게시일은 페이지에 표시되지 않음.",
+      "evidence_locator": "공식 채용 페이지 본문"
+    }
+  ],
+  "notice": {
+    "eligibility": "로보틱스 관련 실무 경력 3년 이상 또는 이에 상응하는 학위·경험. 학부 재학생 대상 공고 아님.",
+    "support": "정규직, 채용 시 마감.",
+    "deadline": null,
+    "application_url": "https://careers.superb-ai.com/job_posting/Ui3luzTR",
+    "current_status": "open_until_filled_at_verification",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "실물 로봇을 대상으로 데이터 수집·학습·평가·배포·안전운영까지 포함하는 Physical AI 직무의 전주기 요구역량 사례.",
+    "interpretations": [
+      "시뮬레이션 데모를 넘어 실물 로봇에서 반복 가능한 데이터 수집, 안전 가드레일, 장시간 운용 안정성을 확보하는 능력이 요구된다."
+    ],
+    "proposed_action": "협동로봇·로봇팔 교육 및 LEAD 프로젝트의 실습 성과물에 실물 로봇 통합·센서 디버깅·안전정지·반복평가 항목을 포함할지 검토.",
+    "prerequisites": [
+      "로봇팔·그리퍼·센서·ROS2 환경 확보",
+      "안전관리자·교원 지도 및 E-stop·속도/힘 제한",
+      "실물 로봇 실습의 보험·안전·사업비 기준 확인"
+    ],
+    "limitations": [
+      "경력직 공고로 학생의 직접 지원 대상 아님",
+      "기업이 제시한 직무요건이며 산업 전체의 표준으로 일반화할 수 없음"
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "산학프로젝트",
+      "기업수요조사"
+    ],
+    "transferable_mechanism": "실물 로봇 통합→teleoperation 데이터 수집→학습·평가→현장 배포→안전·안정성 검증",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "ROS2·Python·C++ 실습환경",
+      "로봇팔·그리퍼·센서",
+      "시뮬레이터 및 데이터 수집 장비",
+      "안전제어·실증 공간"
+    ],
+    "eligibility_checks": [
+      "장비 도입·운영 예산",
+      "안전관리 및 학생 실습 기준",
+      "교원·기업 멘토 전문성"
+    ],
+    "evidence_gaps": [
+      "게시일·급여·구체적 근무지 미표시"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-26.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-26T08:04:22+09:00",
+      "run_id": "20261226T080422+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성(진행 중 공고 첫 수집)",
+      "reason": "기업 공식 채용 페이지 원문에서 직무·자격·고용형태·접수 상태 확인, 기존 색인에 동일 공고 없음",
+      "source_urls": [
+        "https://careers.superb-ai.com/job_posting/Ui3luzTR"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261226-002",
+  "title": "두산로보틱스 Physical AI Engineer 채용",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "기업 공식 채용 페이지에서 로봇 인식·3D 장면 이해·조작계획·VLM 기반 작업계획의 요구역량과 접수 종료일을 확인할 수 있어 Physical AI 직무역량 참고가 됨.",
+  "first_seen_at": "2026-12-26T08:04:22+09:00",
+  "last_verified_at": "2026-12-26T08:04:22+09:00",
+  "published_date": "2026-10-08",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": [
+    "두산로보틱스",
+    "두산그룹"
+  ],
+  "regions": [
+    "대한민국 경기 성남 분당"
+  ],
+  "sectors": [
+    "Physical AI",
+    "로봇",
+    "3D Vision",
+    "Manipulation"
+  ],
+  "keywords": [
+    "3D Perception",
+    "Spatial Reasoning",
+    "Motion Planning",
+    "Manipulation Policy",
+    "VLM Agent",
+    "Sim2Real",
+    "PyTorch"
+  ],
+  "program_year": 2026,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "두산 공식 채용 페이지의 Physical AI Engineer 공고는 2026-10-08부터 2026-12-31까지 접수기간을 표시하며, 근무지는 분당(오리), 채용형태는 경력직으로 기재되어 있다.",
+      "source_urls": [
+        "https://career.doosan.com/dsp/sa/RecList.jsp?REC_ID=1000363504&mode=goDetail",
+        "https://career.doosan.com/dsp/sa/RecList.jsp"
+      ],
+      "evidence_locator": "공식 채용 상세 및 채용목록 검색 결과",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "직무는 객체 인식·3D 장면 이해, affordance 추론, motion·grasp planning, 학습 기반 manipulation policy, VLM·LLM agent 기반 장기 작업계획 개발을 포함한다.",
+      "source_urls": [
+        "https://career.doosan.com/dsp/sa/RecList.jsp?REC_ID=1000363504&mode=goDetail"
+      ],
+      "evidence_locator": "수행업무",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "지원 자격은 석사 및 관련 경력 3년 이상 또는 박사 수준이며, 딥러닝 기반 CV·3D Perception, motion planning·manipulation policy 개발 경험, Python·PyTorch 역량을 요구하고 C++·Open3D 활용 역량을 제시한다.",
+      "source_urls": [
+        "https://career.doosan.com/dsp/sa/RecList.jsp?REC_ID=1000363504&mode=goDetail"
+      ],
+      "evidence_locator": "지원 자격·우대 사항",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physical AI Engineer",
+      "publisher": "두산그룹 채용(두산로보틱스)",
+      "source_type": "official_company_job_listing",
+      "url": "https://career.doosan.com/dsp/sa/RecList.jsp?REC_ID=1000363504&mode=goDetail",
+      "normalized_url": "https://career.doosan.com/dsp/sa/RecList.jsp?REC_ID=1000363504&mode=goDetail",
+      "published_date": "2026-10-08",
+      "accessed_at": "2026-12-26T08:04:22+09:00",
+      "verification_scope": "공식 채용 검색결과 및 상세 페이지 검색 색인에서 직무·자격·근무지·접수기간 확인. 상세 페이지 직접 열람은 도구 접근 오류로 제한됨.",
+      "evidence_locator": "공식 상세 공고 검색 결과 및 공식 채용목록"
+    }
+  ],
+  "notice": {
+    "eligibility": "석사+관련 경력 3년 이상 또는 박사 수준의 경력직 요건. 학부 재학생 대상 공고 아님.",
+    "support": "정규직 경력 채용.",
+    "deadline": "2026-12-31",
+    "application_url": "https://career.doosan.com/dsp/sa/RecList.jsp?REC_ID=1000363504&mode=goDetail",
+    "current_status": "공식 채용목록에 공고가 노출되며 마감일 2026-12-31로 기재. 실제 접수 버튼 작동 여부는 지원 페이지 재확인 필요.",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "Physical AI의 핵심 업무가 인식·공간추론·조작계획·학습정책·VLM 기반 장기 작업계획으로 연결되는 경력직 채용 사례.",
+    "interpretations": [
+      "로봇 AI 직무에서 비전 인식 단독보다 3D 공간 이해, 조작계획과 실제 작업정책의 통합 역량이 중요하게 제시된다."
+    ],
+    "proposed_action": "로봇·자율주행 프로젝트의 심화 역량 매핑과 학생 포트폴리오 안내에 활용 검토.",
+    "prerequisites": [
+      "학부 수준과 경력직 요건의 차이 구분",
+      "교원·장비·실습안전·실물 로봇 접근성 검토"
+    ],
+    "limitations": [
+      "경력직 고급 채용이므로 학부생의 직접 지원 가능 공고로 해석할 수 없음",
+      "상세 페이지 직접 열람 실패; 공고목록 및 검색 색인 기반 검증"
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "산학프로젝트",
+      "기업수요조사",
+      "취업연계"
+    ],
+    "transferable_mechanism": "3D 인식·공간추론→모션·그립 계획→학습기반 조작정책→VLM 에이전트의 작업계획을 실물 로봇에서 검증",
+    "evidence_fact_ids": [
+      "F2",
+      "F3"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "3D Vision·로봇 조작 실습환경",
+      "로봇팔·그리퍼 및 시뮬레이션",
+      "안전 제어·평가 데이터"
+    ],
+    "eligibility_checks": [
+      "학생 선수역량과 학부 수준 적합성",
+      "실습장비·교원 전문성·사업비",
+      "로봇 안전·실험실 운영 기준"
+    ],
+    "evidence_gaps": [
+      "공고 세부 전형일정·급여 미확인"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-26.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-26T08:04:22+09:00",
+      "run_id": "20261226T080422+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 레코드 생성(진행 중 공고 첫 수집)",
+      "reason": "두산 공식 채용페이지에서 현재 목록과 접수기간·직무요건을 확인했고 기존 색인에 동일 공고가 없음",
+      "source_urls": [
+        "https://career.doosan.com/dsp/sa/RecList.jsp?REC_ID=1000363504&mode=goDetail",
+        "https://career.doosan.com/dsp/sa/RecList.jsp"
+      ]
+    }
+  ]
+}

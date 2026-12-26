@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261227T075607+0900",
+  "scheduled_at": "2026-12-27T08:00:00+09:00",
+  "cutoff_at": "2026-12-27T07:56:07+09:00",
+  "started_at": "2026-12-27T07:56:07+09:00",
+  "collection_completed_at": "2026-12-27T07:56:07+09:00",
+  "search_window": {
+    "start": "2026-12-26T07:56:07+09:00",
+    "end": "2026-12-27T07:56:07+09:00"
+  },
+  "supplement_windows": [],
+  "search_status": "completed_with_scope_limits",
+  "queries": [
+    "첨단산업 인재양성 부트캠프 AI 교육부 공고 운영 2026 12월",
+    "AI 인재양성 대학 기업 공동교육 현장실습 인턴십 RISE 2026 12월",
+    "국내 기업 AI 채용공고 제조AI 로봇 자율주행 2026 12월",
+    "충북 충주 AI 제조AX 소부장 모빌리티 정책",
+    "site:knut.ac.kr 인공지능 부트캠프 한국교통대학교 2026",
+    "EU AI skills workforce university industry training December 2026 official",
+    "OECD AI skills workforce education industry 2026 official",
+    "university industry AI robotics manufacturing internship jobs December 2026 official",
+    "AI 부트캠프 대학 기업 공동교육 현장실습 공고 2026년 12월 26일 27일",
+    "제조AI 로봇 자율주행 AI 채용 공고 2026년 12월 26일 27일 공식 채용",
+    "충북 충주 제조AX AI 정책 공고 2026년 12월 26일 27일",
+    "AI talent skills university industry partnership December 26 2026 official",
+    "site:europa.eu AI skills education industry December 2026",
+    "site:oecd.org AI skills workforce December 2026"
+  ],
+  "checked_official_sites": [
+    "한국산업기술진흥원(KIAT) 사업공고 상세",
+    "국가인공지능전략위원회 검색 결과 원문(기간 밖 자료 확인)",
+    "OECD 공식 출판물 검색",
+    "BMW Group 공식 채용 상세",
+    "충북테크노파크·기업마당 검색 결과(기존 공고 확인)"
+  ],
+  "verification_failures": [
+    "Notion 대상 Page 및 Agent Instructions fetch 실패: 비대화형 실행에서 User input required 오류. Page 중복 확인·삽입·저장 후 재조회 미수행."
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?cat=&condition=&condition1=&cpage=9&hashCode=&keyword=&orderGb=&pblancId=PBLN_000000000128206&preKeywords=&rows=15&rowsSel=&schAreaDetailCodes=&schEndAt=N&schJrsdCodeTy=&schWntyAt=&sort=",
+      "reason": "충북 AX 수준진단·컨설팅 공고는 신청기간 2026-12-25 종료로 신규 공고 아님"
+    },
+    {
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127196",
+      "reason": "충주시 제조 AI 현장 적용 지원 공고는 2026년 10월 게시로 기준기간 밖"
+    },
+    {
+      "url": "https://jobs.bmwgroup.com/job/Munich-Intern-Embodied-AI-and-Robot-Learning-%28fmx%29-BY-80809/201673-en_US/",
+      "reason": "공식 채용이지만 게시일 2026-12-16으로 기본 24시간·보완 7일 범위 밖"
+    },
+    {
+      "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html",
+      "reason": "OECD 공식 정책브리프 게시일 2026-12-01로 기본 24시간·보완 7일 범위 밖"
+    },
+    {
+      "url": "https://kr.linkedin.com/jobs/view/%EA%B2%BD%EB%A0%A5-%EC%A0%9C%EC%A1%B0ai-%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4-%EB%AC%BC%EB%A5%98%EC%A7%80%EB%8A%A5%ED%99%94-%EB%B6%80%EB%AC%B8%EB%B3%84-%EC%B1%84%EC%9A%A9-at-kia-worldwide-4499791664",
+      "reason": "제3자 채용 페이지에 마감 2026-12-23으로 표시되어 기준일 현재 마감; 기업 공식 원문 미확인"
+    }
+  ],
+  "previous_success_run_id": "20261226T080422+0900",
+  "coverage_gaps": [
+    "기준기간 내 부트캠프 직접 신규 공고·운영 변경을 확인하지 못함.",
+    "전국 타 대학 RISE·공동교육·현장실습의 24시간 내 신규 공식 원문 채택 없음.",
+    "국내 기업·공공기관 AI 채용은 기준기간 내 공식 원문에서 게시일·접수상태가 확인되는 신규 적격 공고 채택 없음.",
+    "해외 정부·국제기구·대학·기업의 24시간 내 AI 산업·정책·인재양성 신규 공식자료 채택 없음.",
+    "철도·항공·자율주행·모빌리티 인프라 신규 적격 자료를 기준기간 내 확인하지 못함.",
+    "검색 도구 조회가 07:56:07에 종료되어 07:56:07~08:00:00 자료는 미확인.",
+    "Notion Page 접근 실패로 누적 페이지 작성·검증 미수행."
+  ],
+  "issue_ids": {
+    "NEWS-20261209-001": "unchanged (KIAT 공식 페이지에서 접수기간 2027-01-04~01-08 재확인; 실질 변경 없음)"
+  },
+  "counts": {
+    "collection_new": 0,
+    "event_new_24h": 0,
+    "material_updates": 0,
+    "unchanged_or_duplicate": 1,
+    "unprocessed": 0
+  },
+  "report_path": "reports/2026/12/2026-12-27.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-27.md",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261227T075607+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

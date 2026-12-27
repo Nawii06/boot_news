@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261228-001",
+  "title": "유럽 산업용 AI 로봇의 제조현장 협력·실증 전략",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "제조현장 AI 로봇의 실제 공정 데이터·산업 파트너십·실물 검증 구조를 교육·산학프로젝트 설계에 참고할 수 있으나, 언론보도 기반의 해외 개별 사례이며 국내 적용의 직접성은 제한적임.",
+  "first_seen_at": "2026-12-28T07:59:08+09:00",
+  "last_verified_at": "2026-12-28T07:59:08+09:00",
+  "published_date": "2026-12-23",
+  "modified_date": "2026-12-23",
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "supplement_7d",
+  "change_status": "new",
+  "organizations": [
+    "Humanoid",
+    "Schaeffler",
+    "Bosch",
+    "NEURA Robotics"
+  ],
+  "regions": [
+    "영국",
+    "독일",
+    "유럽"
+  ],
+  "sectors": [
+    "AI로봇",
+    "제조AX",
+    "자동차부품"
+  ],
+  "keywords": [
+    "산업용 AI 로봇",
+    "제조현장 데이터",
+    "실물 검증",
+    "반복운용 신뢰성",
+    "산업 파트너십",
+    "로봇 학습"
+  ],
+  "program_year": null,
+  "notice_number": null,
+  "verification_level": "media_only",
+  "sources": [
+    {
+      "title": "Europe bets on factory know-how in AI robot race against US, China",
+      "publisher": "Reuters",
+      "source_type": "언론보도",
+      "url": "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/",
+      "normalized_url": "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/",
+      "published_date": "2026-12-23",
+      "accessed_at": "2026-12-28T07:59:08+09:00",
+      "verification_scope": "본문 원문 열람. 기업별 실증 일정·계획과 공급망 협력 설명을 확인했으며, 기업 발표·취재에 귀속함.",
+      "evidence_locator": "본문 152~156행, 166~188행, 190~206행"
+    }
+  ],
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "Humanoid는 Schaeffler의 독일 내 두 사업장에서 로봇 배치를 시작할 계획이며, 3~6개월 동안 하루 16시간 운용 신뢰성을 시험할 계획이라고 보도됐다. 이는 향후 실증 계획이지 완료 실적이 아니다.",
+      "source_urls": [
+        "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/"
+      ],
+      "evidence_locator": "Reuters 본문 201행",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F2",
+      "text": "Humanoid 측이 제시한 2032년까지 1,000~2,000대 배치 목표는 기업 계획으로 보도됐으며 실현된 설치 대수가 아니다.",
+      "source_urls": [
+        "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/"
+      ],
+      "evidence_locator": "Reuters 본문 201행",
+      "claim_type": "announced_plan"
+    },
+    {
+      "fact_id": "F3",
+      "text": "Bosch는 제조, Schaeffler는 액추에이터 공급에 참여한다고 보도됐다.",
+      "source_urls": [
+        "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/"
+      ],
+      "evidence_locator": "Reuters 본문 194~196행",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F4",
+      "text": "NEURA Robotics는 제조기업이 로봇 작업을 학습시키고 결과 기술을 공유·라이선스할 수 있는 훈련센터를 계획한다고 보도됐다.",
+      "source_urls": [
+        "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/"
+      ],
+      "evidence_locator": "Reuters 본문 206행",
+      "claim_type": "announced_plan"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": null,
+    "deadline": null,
+    "application_url": null,
+    "current_status": "해당 없음",
+    "university_eligibility_verified": null
+  },
+  "analysis": {
+    "relevance": "제조기업의 공정 전문성·실제 데이터·로봇 공급망을 결합해 산업용 AI 로봇을 학습·실증하는 구조는 제조AX·로봇 산학프로젝트 및 현장실습 평가 설계에 참고 가능하다.",
+    "interpretations": [
+      "현장 작업의 반복성·성공률·장시간 운용 안정성이 실물 적용의 중요한 검증축으로 제시된다.",
+      "기업별 계획과 언론 취재를 기반으로 한 사례이며 국내 산업 전반의 수요나 성과로 일반화할 수 없다."
+    ],
+    "proposed_action": "기업 현장 문제를 기준으로 데이터 수집, 작업학습, 실물 반복시험, 오류·안전 분석을 연결하는 프로젝트 평가요소 검토",
+    "prerequisites": [
+      "기업 과제·현장 데이터 접근권한 및 개인정보·영업비밀 보호",
+      "로봇·설비 사용 승인과 산업안전·로봇 안전관리",
+      "지도교원·산업체 전문가 및 장비·실습공간 확보",
+      "사업비 집행 가능성·학생 현장실습 인정요건 확인"
+    ],
+    "limitations": [
+      "언론보도만 확인했으며 관련 기업의 공식 원문·계약·실증 결과는 별도 확인하지 않음",
+      "실증은 기사 시점 이후 계획으로 제시된 내용이며 완료 실적이 아님",
+      "국내 적용 시 제도·비용·안전기준 검토가 필요함"
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "산학프로젝트",
+      "현장실습인턴십",
+      "기업수요조사",
+      "성과관리"
+    ],
+    "transferable_mechanism": "제조기업이 현장 작업·데이터·공정 전문성을 제공하고 로봇 개발·부품 기업이 시스템을 구성해 실물 공정에서 반복 운용과 안정성을 검증하는 산학협력 구조",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "산업현장 문제·데이터 제공 협의",
+      "로봇·센서·제조설비 실습 접근",
+      "실물 검증 지도인력과 안전관리",
+      "시험·평가 및 유지보수 예산"
+    ],
+    "eligibility_checks": [
+      "해당 사업비 지침상 기업 현장 실습·장비 활용 가능 여부",
+      "학생 현장실습 학칙·보험·안전 요건",
+      "기업 데이터·성과물 IP·비밀유지 조건"
+    ],
+    "evidence_gaps": [
+      "국내 기업의 유사 실증사업·공식 성과 자료",
+      "관련 기업의 공식 기술·교육협력 프로그램 원문",
+      "국내 적용 시 안전·비용·데이터 공유 조건"
+    ],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-28.md"
+  ],
+  "changes": []
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261228T075908+0900",
+  "scheduled_at": "2026-12-28T08:00:00+09:00",
+  "cutoff_at": "2026-12-28T08:00:00+09:00",
+  "started_at": "2026-12-28T07:59:08+09:00",
+  "collection_completed_at": "2026-12-28T07:59:08+09:00",
+  "search_window": {
+    "start": "2026-12-27T08:00:00+09:00",
+    "end": "2026-12-28T08:00:00+09:00"
+  },
+  "supplement_windows": [
+    {
+      "start": "2026-12-21T08:00:00+09:00",
+      "end": "2026-12-28T08:00:00+09:00",
+      "reason": "24시간 내 적격 신규자료 부족 및 해외 산업·정책·기업협력 사례 보완"
+    }
+  ],
+  "search_status": "partial_verified",
+  "queries": [
+    {
+      "query": "첨단산업 인재양성 부트캠프 AI 교육부 공고 운영 2026",
+      "scope": "전국 사업·정책",
+      "status": "searched"
+    },
+    {
+      "query": "대학 AI 인재양성 RISE 공동교육 현장실습 인턴십 2026",
+      "scope": "타지역 대학·공동교육",
+      "status": "searched"
+    },
+    {
+      "query": "국내 AI 채용 공고 제조AI 로봇 자율주행 철도 항공 2026",
+      "scope": "국내 기업·공공기관 채용",
+      "status": "searched"
+    },
+    {
+      "query": "AI industry policy university industry partnership workforce training 2026 EU OECD",
+      "scope": "해외 정책·대학-기업 연계",
+      "status": "searched"
+    },
+    {
+      "query": "충북 충주 AI 제조AX 소부장 모빌리티 인재양성 2026",
+      "scope": "충북·충주 직접·지역",
+      "status": "searched"
+    },
+    {
+      "query": "AI robotics manufacturing automation recruitment job posting December 27 2026 official",
+      "scope": "해외·국내 기업 채용 교차검색",
+      "status": "searched"
+    },
+    {
+      "query": "artificial intelligence skills university industry training policy December 27 2026 official",
+      "scope": "해외 공식 정책 교차검색",
+      "status": "searched"
+    }
+  ],
+  "checked_official_sites": [
+    {
+      "name": "한국산업기술진흥원(KIAT)",
+      "url": "https://www.kiat.or.kr/",
+      "scope": "2027년 첨단산업 인재양성 부트캠프 첨단인재형·실전인재형 공고 및 접수기간 재확인"
+    },
+    {
+      "name": "충북테크노파크",
+      "url": "https://www.cbtp.or.kr/",
+      "scope": "충주시 제조 AI 현장 적용 지원 공고 검색 결과 확인; 과거 공고로 분류"
+    },
+    {
+      "name": "교육부",
+      "url": "https://www.moe.go.kr/",
+      "scope": "전국 부트캠프·인재양성 공식자료 검색 결과 확인"
+    },
+    {
+      "name": "OECD",
+      "url": "https://www.oecd.org/",
+      "scope": "AI·양자 인재 대학-산업 협력 정책브리프 검색; 게시일 2026-12-08로 7일 보완기간 밖이라 제외"
+    },
+    {
+      "name": "에이로봇 공식 채용페이지(링크 확인)",
+      "url": "https://arobot4all.career.greetinghr.com/",
+      "scope": "공식 지원 경로가 제3자 채용요약 페이지에 연결됨을 확인했으나 게시일·공식 원문 조건 검증 미완료로 제외"
+    }
+  ],
+  "verification_failures": [
+    {
+      "source": "에이로봇 로봇 필드·생산 엔지니어 공고",
+      "reason": "제3자 요약 페이지는 확인했으나 기준기간 내 게시 여부와 공식 원문 상세 조건을 확인하지 못해 채택하지 않음"
+    },
+    {
+      "source": "Knut 사업단 누적 Page 및 Agent Instructions",
+      "reason": "Notion fetch가 비대화형 실행에서 사용자 입력 필요 오류로 종료되어 페이지·지시문·기존 블록 ID·base_sequence 확인 불가"
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://www.koreatech.ac.kr/notice/view.es?board_id=150&mid=a10604040000&post_seq=869&prefix_id=0",
+      "reason": "한국기술교육대 AI·AX 사업직원 채용. 접수마감 2026-12-27로 기준시각 이전 종료; 채용조건·마감 원문은 확인했으나 신규 진행 공고로 제외"
+    },
+    {
+      "url": "https://tukorea.ac.kr/tukorea/1103/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGdHVrb3JlYSUyRjM4MCUyRjE1NTcxNiUyRmFydGNsVmlldy5kbyUzRnBhZ2UlM0QxJTI2c3JjaENvbHVtbiUzRCUyNnNyY2hXcmQlM0QlMjZiYnNDbFNlYyUzRCUyNmJic09wZW5XcmRTZXElM0QlMjZyZ3NCZ25kZVN0ciUzRGZhbHNlJTI2aXNWaWV3TWluZSUzRGZhbHNlJTI2cGFzc3dvcmQlM0QlMjY%3D",
+      "reason": "한국공학대 산학협력단 연구사업 계약직원 채용은 접수 개시일이 2026-12-28로 검색됐으나 구조해석·Solidworks·LS-Dyna 중심으로 AI 직무수요와 직접 관련성이 확인되지 않아 제외"
+    },
+    {
+      "url": "https://banseog.co.kr/physical-ai/jobs/335952",
+      "reason": "에이로봇 채용 제3자 요약 페이지; 게시일·공식 공고의 기준시각 내 신규 여부를 검증하지 못해 제외"
+    },
+    {
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127196",
+      "reason": "충주시 제조 AI 현장 적용 지원 2026년 10월 모집·연장 공고로 기준기간 내 신규가 아님"
+    }
+  ],
+  "previous_success_run_id": "20261227T075607+0900",
+  "coverage_gaps": [
+    "Notion 대상 Page 및 Agent Instructions 접근 불가로 Page 중복확인·삽입·저장 후 재조회 미수행",
+    "기준시각 07:59:08에 검색을 마쳐 기준시각 08:00까지의 마지막 52초 구간은 확인하지 못함",
+    "기업·대학의 공식 채용 페이지 전수 확인은 불가하며 공식 원문 미확인 후보는 제외함"
+  ],
+  "issue_ids": {
+    "NEWS-20261228-001": "new",
+    "NEWS-20261209-001": "unchanged"
+  },
+  "counts": {
+    "collection_new": 1,
+    "new_24h": 0,
+    "supplement_7d": 1,
+    "substantive_updates": 0,
+    "unchanged_rechecked": 1,
+    "duplicate_review": 0,
+    "unprocessed_verification": 0,
+    "storage_pending": 4
+  },
+  "report_path": "reports/2026/12/2026-12-28.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-28.md",
+    "records/2026/NEWS-20261228-001.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261228T075908+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261230T080336+0900",
+  "scheduled_at": "2026-12-30T08:00:00+09:00",
+  "cutoff_at": "2026-12-30T08:00:00+09:00",
+  "started_at": "2026-12-30T08:03:36+09:00",
+  "collection_completed_at": null,
+  "search_window": {
+    "start": "2026-12-29T08:00:00+09:00",
+    "end": "2026-12-30T08:00:00+09:00",
+    "timezone": "Asia/Seoul"
+  },
+  "supplement_windows": [
+    {
+      "start": "2026-12-23T08:00:00+09:00",
+      "end": "2026-12-30T08:00:00+09:00",
+      "reason": "24시간 내 신규 적격 공고가 제한적이어서 대학·기업·해외 공식자료를 최대 7일 보완 확인. 첫날 공개시각 불명 자료는 신규 확정 보류."
+    }
+  ],
+  "search_status": "completed_with_access_gaps",
+  "queries": [
+    {
+      "scope": "direct_bootcamp",
+      "query": "국립한국교통대학교 AI 부트캠프 및 첨단산업 인재양성 부트캠프 교육부 KIAT 2026-12-29~30",
+      "status": "searched",
+      "result": "기준기간 내 신규 직접 공고·운영 변경 미확인. KIAT 기존 공고 접수기간 재확인."
+    },
+    {
+      "scope": "national_policy_university",
+      "query": "AI 인재양성 대학 기업 공동교육 RISE 초광역 현장실습 인턴십 2026-12-29~30",
+      "status": "searched",
+      "result": "기준기간 내 신규 적격 전국 정책·대학 공식자료 확인 제한. 전주대 과정은 진행 중 모집으로 채택."
+    },
+    {
+      "scope": "regional",
+      "query": "충북 충주 AI 제조AX 로봇 모빌리티 인재양성 2026-12-29~30",
+      "status": "searched",
+      "result": "기준기간 내 신규 적격 지역 공식자료 미확인."
+    },
+    {
+      "scope": "domestic_jobs",
+      "query": "AI engineer robotics autonomous driving manufacturing AX railway aviation mobility careers Korea official 2026-12-29",
+      "status": "searched",
+      "result": "신규 공고 원문에서 직무·역량·상태를 모두 확인할 수 있는 자료 미채택. 부산대 채용 검색결과는 원문 접근 실패."
+    },
+    {
+      "scope": "overseas_policy",
+      "query": "EU OECD Physical AI robotics industrial skills university industry policy official December 2026",
+      "status": "searched",
+      "result": "EU AI Office 2026-12-23 공식자료 확인. 7일 보완기간 시작일 공개시각 불명으로 신규 이슈 제외."
+    },
+    {
+      "scope": "universities",
+      "query": "AI bootcamp university robotics autonomous driving synthetic data multimodal course recruitment 2026 December Korea",
+      "status": "searched",
+      "result": "전주대 공식 ND3·ND2 과정 페이지 확인, 진행 중 모집으로 단일 이슈 채택."
+    },
+    {
+      "scope": "government",
+      "query": "AI talent development bootcamp government policy Korea December 2026 official",
+      "status": "searched",
+      "result": "기준기간 내 신규 공고 미확인; 기존 교육부·KIAT 2027 공고 상태 재확인."
+    }
+  ],
+  "checked_official_sites": [
+    "KIAT 2027년 첨단산업 인재양성 부트캠프 공고: https://www.kiat.or.kr/front/board/boardContentsView.do?MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&contents_id=34c3493b0fcd4d6c8a796b022951795e",
+    "전주대 부트캠프 ND3: https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314533041270",
+    "전주대 부트캠프 ND2: https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314011356674",
+    "European Commission AI Office: https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics"
+  ],
+  "verification_failures": [
+    {
+      "source": "Notion 대상 Page 및 Agent Instructions",
+      "url": "https://chatgpt.com/space/page_669cf84246d08191b51809ad1351969c",
+      "reason": "Notion fetch가 비대화형 실행에서 'User input required' 오류로 중단. 기존 Page·Agent Instructions·인접 블록 ID·base_sequence를 확인하지 못해 Page 누적 미실행."
+    },
+    {
+      "source": "부산대학교 AI융합교육원 채용 원문",
+      "url": "https://www.pnu.ac.kr/kor/CMS/Board/Board.do?board_seq=1513091&mCode=MN103&mode=view",
+      "reason": "검색결과에 게시일 2026-12-28, 직무 개요 및 게시종료일 2027-01-15가 표시되나 원문 열람 도구에서 접근 오류. 요구역량·대상 등 핵심 세부사항 미검증."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://www.pnu.ac.kr/kor/CMS/Board/Board.do?board_seq=1513091&mCode=MN103&mode=view",
+      "reason": "공식 원문 접근 실패로 직무·요구 역량·대상 검증 불충분."
+    },
+    {
+      "url": "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics",
+      "reason": "2026-12-23 게시, 보완기간 첫날의 공개시각을 확인할 수 없어 7일 이내 여부 불확실. 참고자료로만 보고서에 기재."
+    },
+    {
+      "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&contents_id=34c3493b0fcd4d6c8a796b022951795e",
+      "reason": "2026-12-08 기존 공고. 접수기간 재확인만으로 신규 또는 실질 갱신 처리하지 않음."
+    }
+  ],
+  "previous_success_run_id": "20261229T080057+0900",
+  "coverage_gaps": [
+    "Notion Page·Agent Instructions 접근 실패로 Page 삽입·중복 확인·저장 후 재조회 미수행.",
+    "해외 공식 Physical AI 자료의 7일 보완 시작일 게시시각 불명.",
+    "부산대 공식 채용 원문 접근 실패로 채용 세부 요건 검증 불가.",
+    "국내 채용은 신규 게시일·공식 원문·직무 요건을 함께 검증할 수 있는 적격 사례 미확보.",
+    "충북·충주 및 전국 정책 영역에서 기준기간 신규 적격 공식자료 미확인."
+  ],
+  "issue_ids": {
+    "NEWS-20261230-001": "new",
+    "NEWS-20261209-001": "unchanged"
+  },
+  "counts": {
+    "collected_new": 1,
+    "event_new_24h": 0,
+    "substantive_updates": 0,
+    "unchanged_rechecks": 1,
+    "excluded": 3,
+    "unprocessed": 0
+  },
+  "report_path": "reports/2026/12/2026-12-30.md",
+  "changed_paths": [
+    "reports/2026/12/2026-12-30.md",
+    "records/2026/NEWS-20261230-001.json",
+    "indexes/2026-12.md",
+    "manifests/2026/12/20261230T080336+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

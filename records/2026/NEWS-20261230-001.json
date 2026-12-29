@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261230-001",
+  "title": "전주대 AI 부트캠프 중급 나노디그리 2개 과정 모집",
+  "category": "technology_curriculum",
+  "priority": "B",
+  "priority_reason": "타대학 부트캠프의 중급 자율주행·로봇인지 및 합성데이터·멀티모달 실습과정의 모듈 구성과 신청·운영 일정을 공식 페이지에서 확인할 수 있어 교육과정 설계 참고 가치가 있음. 개별 대학 모집으로 사업단의 참여자격이나 성과를 의미하지 않음.",
+  "first_seen_at": "2026-12-30T08:03:36+09:00",
+  "last_verified_at": "2026-12-30T08:03:36+09:00",
+  "published_date": null,
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": [
+    "전주대학교 첨단산업인재양성 부트캠프사업단"
+  ],
+  "regions": [
+    "전북특별자치도 전주시"
+  ],
+  "sectors": [
+    "자율주행",
+    "로봇인지",
+    "합성데이터",
+    "멀티모달 AI",
+    "VLM",
+    "시뮬레이션"
+  ],
+  "keywords": [
+    "ROS2",
+    "로봇 제어·경로계획",
+    "로봇 비전·인지",
+    "SLAM·내비게이션",
+    "Isaac Sim",
+    "Omniverse",
+    "VLM Grounding",
+    "합성데이터",
+    "라벨링 파이프라인",
+    "캡스톤디자인"
+  ],
+  "program_year": 2027,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "전주대 공식 교육과정 페이지는 ND3 자율주행 및 로봇인지 과정을 중급 나노디그리로 표시하고, 운영기간을 2027-01-11~2027-01-23, 신청기간을 2026-12-29~2027-01-05, 모집정원을 20명으로 표시한다.",
+      "source_urls": [
+        "https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314533041270"
+      ],
+      "evidence_locator": "교육과정 상세정보: 유형·수준·운영기간·신청기간·모집 정원",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "ND3 편성 프로그램은 ROS2 실습, 로봇 제어·경로계획, 로봇 비전·인지, 시뮬레이션 기반 SLAM·내비게이션 및 캡스톤디자인을 포함한다.",
+      "source_urls": [
+        "https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314533041270"
+      ],
+      "evidence_locator": "편성 프로그램 목록",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "전주대 공식 교육과정 페이지는 ND2 합성데이터 및 멀티모달 데이터셋 구축 과정을 중급 나노디그리로 표시하고, 운영기간을 2027-01-11~2027-01-23, 신청기간을 2026-12-29~2027-01-05, 모집정원을 20명으로 표시한다.",
+      "source_urls": [
+        "https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314011356674"
+      ],
+      "evidence_locator": "교육과정 상세정보: 유형·수준·운영기간·신청기간·모집 정원",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F4",
+      "text": "ND2 편성 프로그램은 Isaac Sim·Omniverse 입문, 로봇 비전·인지, 멀티모달 LLM(VLM)·Grounding, 합성데이터·라벨링 파이프라인 구축 및 캡스톤디자인을 포함한다.",
+      "source_urls": [
+        "https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314011356674"
+      ],
+      "evidence_locator": "편성 프로그램 목록",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ND3 자율주행 및 로봇인지",
+      "publisher": "전주대학교 첨단산업인재양성 부트캠프사업단",
+      "source_type": "official_university_curriculum",
+      "url": "https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314533041270",
+      "normalized_url": "https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314533041270",
+      "published_date": null,
+      "accessed_at": "2026-12-30T08:03:36+09:00",
+      "verification_scope": "과정 수준·신청 및 운영기간·정원·편성 프로그램 확인. 게시일·세부 지원자격·타대학 학생 참여 가능 여부는 페이지에 표시되지 않음.",
+      "evidence_locator": "교육과정 상세정보 및 편성 프로그램 목록"
+    },
+    {
+      "title": "ND2 합성데이터 및 멀티모달 데이터셋 구축",
+      "publisher": "전주대학교 첨단산업인재양성 부트캠프사업단",
+      "source_type": "official_university_curriculum",
+      "url": "https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314011356674",
+      "normalized_url": "https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314011356674",
+      "published_date": null,
+      "accessed_at": "2026-12-30T08:03:36+09:00",
+      "verification_scope": "과정 수준·신청 및 운영기간·정원·편성 프로그램 확인. 게시일·세부 지원자격·타대학 학생 참여 가능 여부는 페이지에 표시되지 않음.",
+      "evidence_locator": "교육과정 상세정보 및 편성 프로그램 목록"
+    }
+  ],
+  "notice": {
+    "eligibility": null,
+    "support": null,
+    "deadline": "2027-01-05 (신청기간 종료일; 시각 미표시)",
+    "application_url": "https://www.jjcamp.ac.kr/",
+    "current_status": "2026-12-29~2027-01-05 신청기간으로 공식 과정 페이지에 모집 중 표시. 로그인 후 신청. 모집 마감시각과 외부 대학 학생 참여 가능 여부는 미확인.",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "대학 부트캠프에서 로봇 인지·제어·시뮬레이션과 합성데이터·멀티모달 모델링을 서로 다른 중급 나노디그리로 구성하고 캡스톤으로 연결한 교육과정 사례",
+    "interpretations": [
+      "자율주행·로봇인지 축은 ROS2·제어·비전·SLAM을 연결하고, 데이터 축은 시뮬레이터·VLM·합성데이터 구축을 연결하는 구조로 해석할 수 있다.",
+      "과정 모집정보만 확인되었으므로 교육 효과, 산업체 참여, 수료·취업 성과가 입증된 사례로 볼 수 없다."
+    ],
+    "proposed_action": "기존 교육과정·비교과와의 중복 및 기업 과제 적합성을 검토한 뒤 ROS2·SLAM·로봇비전 또는 Isaac Sim·합성데이터·VLM 모듈의 단기 프로젝트 적용 가능성을 검토한다.",
+    "prerequisites": [
+      "참여기업의 실제 문제·기술 수요 확인",
+      "교원 및 산업체 멘토 확보 가능성",
+      "GPU·로봇·센서·시뮬레이터·라이선스 등 실습자원",
+      "학생 선수역량 및 교육시간",
+      "데이터·소프트웨어 사용권, 보안·지식재산권",
+      "학사 승인 및 사업비 집행기준"
+    ],
+    "limitations": [
+      "공식 과정 페이지에 게시일이 표시되지 않아 24시간 내 신규 공개 여부를 확정할 수 없음.",
+      "세부 지원자격·타 대학 학생 참여 가능 여부·지원비는 확인되지 않음.",
+      "모집 정원은 계획된 정원으로 실제 선발·수료 인원을 의미하지 않음.",
+      "기업 협력 및 성과지표는 페이지에서 확인되지 않음."
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "비교과",
+      "산학프로젝트"
+    ],
+    "transferable_mechanism": "로봇 인지·제어·SLAM 실습과 합성데이터·VLM 기반 데이터 구축을 중급 단기과정으로 나누고 캡스톤으로 통합하는 교육 모듈 구성",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "ROS2·로봇 및 센서 실습환경",
+      "GPU·Isaac Sim·Omniverse 등 시뮬레이션 환경",
+      "VLM·합성데이터·라벨링 도구",
+      "캡스톤 지도인력"
+    ],
+    "eligibility_checks": [
+      "학생 선수역량",
+      "교과·비교과 중복 및 학점 인정",
+      "교원·기업 멘토",
+      "장비·라이선스·GPU 비용",
+      "데이터 권리·보안·IP",
+      "사업비 집행 가능 항목"
+    ],
+    "evidence_gaps": [
+      "교육과정 게시일 및 실제 모집 결과",
+      "기업 참여·현장 문제 기반 여부",
+      "수료·프로젝트 성과·취업 연계",
+      "외부 대학 학생 참여 자격"
+    ],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-30.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-30T08:03:36+09:00",
+      "run_id": "20261230T080336+0900",
+      "field": "record",
+      "before": null,
+      "after": "전주대 공식 부트캠프 과정 페이지에서 2개 중급 나노디그리 모집·운영정보를 신규 수집",
+      "reason": "기존 12월 색인에서 과정 URL·동일 모집회차를 찾지 못했고, 공식 페이지에 신청기간 및 편성 프로그램이 명시됨",
+      "source_urls": [
+        "https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314533041270",
+        "https://www.jjcamp.ac.kr/curriculum/view.do?sId=CURR26111314011356674"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20261231-001",
+  "title": "엔젤로보틱스 Physical AI 연구직 채용(VLA 매니퓰레이션·비전/음성 인식)",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "기업 공식 채용 페이지에서 VLA 기반 로봇 조작 및 비전·음성·사용자 상호작용 연구직의 직무와 요구 역량을 확인할 수 있어 Physical AI 교육·프로젝트 설계 참고 가치가 있음. 게시일은 기준기간 이전이며 신규 공개 사건이 아닌 진행 중 공고의 첫 수집임.",
+  "first_seen_at": "2026-12-31T08:04:08+09:00",
+  "last_verified_at": "2026-12-31T08:04:08+09:00",
+  "published_date": "2026-12-07",
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": [
+    "㈜엔젤로보틱스"
+  ],
+  "regions": [
+    "대한민국·서울"
+  ],
+  "sectors": [
+    "Physical AI",
+    "로봇",
+    "VLA",
+    "로봇 매니퓰레이션",
+    "비전AI",
+    "음성인식",
+    "온디바이스AI"
+  ],
+  "keywords": [
+    "VLA",
+    "VLM",
+    "Diffusion Policy",
+    "ACT",
+    "모방학습",
+    "ROS2",
+    "Isaac Sim",
+    "MuJoCo",
+    "Jetson",
+    "RGB-D",
+    "실시간 추론",
+    "로봇 데이터 수집"
+  ],
+  "program_year": null,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "엔젤로보틱스 공식 채용 페이지는 2026-12-07 시작으로 표시된 Physical AI 관련 연구직 공고를 현재 채용 중 목록에 게시하고 있으며, 전체 진행 공고 수를 17건으로 표시한다. 공고별 마감일은 'D-00' 또는 채용 시 마감으로 표시되어 구체적 마감일은 확인되지 않는다.",
+      "source_urls": [
+        "https://recruit.angel-robotics.com/ko/recruit/notice",
+        "https://recruit.angel-robotics.com/ko/recruit/notice/76",
+        "https://recruit.angel-robotics.com/ko/recruit/notice/77"
+      ],
+      "evidence_locator": "채용 중 공고 목록 및 개별 공고 상단",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "VLA 기반 매니퓰레이션 제어 연구직은 영상·명령·로봇 상태 데이터 수집·동기화, 시연 데이터 환경, 정책모델 학습 및 실제 로봇 적용을 담당하며 Python·PyTorch, 딥러닝 로봇제어 또는 모방학습, 실제 로봇팔 실험 경험 등을 요구한다.",
+      "source_urls": [
+        "https://recruit.angel-robotics.com/ko/recruit/notice/76"
+      ],
+      "evidence_locator": "개별 공고 담당업무·자격요건·우대사항",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "비전/음성 인식 및 사용자 상호작용 연구직은 카메라·3D 카메라 인식, Jetson 기반 실시간 경량화, 음성인식·빔포밍, 로봇 반응·이동 기능 개발을 담당하며 딥러닝 영상인식, Python·PyTorch 역량을 요구한다. RGB-D·다중카메라·ROS2·SLAM 경험은 우대사항이다.",
+      "source_urls": [
+        "https://recruit.angel-robotics.com/ko/recruit/notice/77"
+      ],
+      "evidence_locator": "개별 공고 담당업무·자격요건·우대사항",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "엔젤로보틱스 채용 중 공고",
+      "publisher": "㈜엔젤로보틱스",
+      "source_type": "official_company_careers",
+      "url": "https://recruit.angel-robotics.com/ko/recruit/notice",
+      "normalized_url": "https://recruit.angel-robotics.com/ko/recruit/notice",
+      "published_date": null,
+      "accessed_at": "2026-12-31T08:04:08+09:00",
+      "verification_scope": "현재 진행 공고 목록 및 게시일·상태 확인",
+      "evidence_locator": "채용 중 공고 목록"
+    },
+    {
+      "title": "[신입/경력] VLA 기반 매니퓰레이션 제어 연구원",
+      "publisher": "㈜엔젤로보틱스",
+      "source_type": "official_company_job_posting",
+      "url": "https://recruit.angel-robotics.com/ko/recruit/notice/76",
+      "normalized_url": "https://recruit.angel-robotics.com/ko/recruit/notice/76",
+      "published_date": "2026-12-07",
+      "accessed_at": "2026-12-31T08:04:08+09:00",
+      "verification_scope": "담당업무·자격요건·우대사항·공고 상태 확인",
+      "evidence_locator": "본문 상단 및 담당업무·자격요건"
+    },
+    {
+      "title": "[신입/경력] 비전/음성 인식 및 사용자 상호작용 연구원",
+      "publisher": "㈜엔젤로보틱스",
+      "source_type": "official_company_job_posting",
+      "url": "https://recruit.angel-robotics.com/ko/recruit/notice/77",
+      "normalized_url": "https://recruit.angel-robotics.com/ko/recruit/notice/77",
+      "published_date": "2026-12-07",
+      "accessed_at": "2026-12-31T08:04:08+09:00",
+      "verification_scope": "담당업무·자격요건·우대사항·공고 상태 확인",
+      "evidence_locator": "본문 상단 및 담당업무·자격요건"
+    }
+  ],
+  "notice": {
+    "eligibility": "VLA 공고: 관련 전공 석사 이상, 학위 취득자 또는 예정자. 비전/음성 공고: 관련 전공 석사 이상, 학위 보유자 또는 취득 예정자. 세부 전형은 개별 공고 확인.",
+    "support": null,
+    "deadline": null,
+    "application_url": "https://recruit.angel-robotics.com/ko/recruit/notice",
+    "current_status": "공식 채용 목록에 진행 중으로 표시. 개별 공고의 구체적 마감일은 D-00 또는 채용 시 마감으로 표시되어 확정 불가.",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "Physical AI 연구직의 데이터 수집·동기화, 로봇 조작 정책, 비전·음성 인식, 임베디드 추론 및 실제 로봇 검증 역량 수요를 구체적으로 확인할 수 있는 기업 채용 사례",
+    "interpretations": [
+      "고급 연구직의 요구 역량은 데이터 파이프라인·딥러닝·로봇 실험·실시간 임베디드 구현을 통합하는 형태로 구성되어 있다.",
+      "공고는 석사 이상 중심이므로 학부 교육과정에 동일한 채용자격을 요구하는 근거가 아니라, 학부 프로젝트에서 기초 역량을 단계화할 참고자료로 해석해야 한다."
+    ],
+    "proposed_action": "로봇·모빌리티 교육과정의 프로젝트 평가요소에 센서 데이터 동기화, ROS2 기반 로봇 연동, 실제 장치 추론, 안전성·성능 검증 항목을 반영할 수 있는지 검토한다.",
+    "prerequisites": [
+      "기업 수요 인터뷰 또는 공개 직무기술서 추가 확보",
+      "학부생 선수역량에 맞춘 난이도 조정",
+      "로봇팔·RGB-D 카메라·Jetson 등 실습장비와 라이선스 확보",
+      "데이터 수집·활용 동의, 보안·지식재산권 확인",
+      "교원·산업체 멘토 및 사업비 집행 가능 항목 확인"
+    ],
+    "limitations": [
+      "공고 게시일은 2026-12-07로 기준 24시간 신규자료가 아님.",
+      "채용 목록상 진행 중 여부는 확인했으나 구체적 마감일·채용 인원·급여는 확인되지 않음.",
+      "채용 수요 사례 1개 기업만으로 산업 전체의 인력수요 추세를 일반화할 수 없음."
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "산학프로젝트",
+      "기업수요조사",
+      "취업연계"
+    ],
+    "transferable_mechanism": "로봇 시연·센서 데이터 수집→VLA/비전 모델 학습→ROS2·임베디드 장치 배포→실물 로봇 동작·안전 검증으로 연결하는 역량 구조",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "로봇팔 및 센서",
+      "RGB-D·다중카메라",
+      "Jetson급 엣지 컴퓨팅",
+      "ROS2·시뮬레이션 환경",
+      "데이터 수집·라벨링·평가 도구"
+    ],
+    "eligibility_checks": [
+      "학생 교육 수준과 선수역량",
+      "실습 장비·소프트웨어 비용",
+      "기업 과제·멘토 참여 가능성",
+      "데이터·보안·IP",
+      "학사 및 사업비 집행기준"
+    ],
+    "evidence_gaps": [
+      "실제 채용 인원·마감일·급여",
+      "학부 신입 지원 가능 여부의 세부 해석",
+      "기업의 대학 공동교육·인턴십 참여 의향"
+    ],
+    "maturity": "concept_review"
+  },
+  "related_issue_ids": [],
+  "report_paths": [
+    "reports/2026/12/2026-12-31.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2026-12-31T08:04:08+09:00",
+      "run_id": "20261231T080408+0900",
+      "field": "record",
+      "before": null,
+      "after": "엔젤로보틱스 공식 채용 중인 Physical AI 연구직 2개 공고 첫 수집",
+      "reason": "기존 12월 색인에서 해당 개별 공고 URL과 동일 채용사건을 확인하지 못했고, 공식 채용 원문에서 직무·역량·상태를 검증함",
+      "source_urls": [
+        "https://recruit.angel-robotics.com/ko/recruit/notice",
+        "https://recruit.angel-robotics.com/ko/recruit/notice/76",
+        "https://recruit.angel-robotics.com/ko/recruit/notice/77"
+      ]
+    }
+  ]
+}

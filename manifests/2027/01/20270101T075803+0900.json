@@ -14,26 +14,26 @@
     {
       "start": "2026-12-25T08:00:00+09:00",
       "end": "2027-01-01T08:00:00+09:00",
-      "reason": "진행 중 공식 채용공고의 현재 상태 및 관련 직무 중복 여부 확인"
+      "reason": "진행 중 공식 채용공고 및 대학 현장실습 운영사례 상태·중복 여부 확인"
     }
   ],
   "search_status": "completed_with_access_gaps",
   "queries": [
     {
       "scope": "direct_bootcamp",
-      "query": "첨단산업 인재양성 부트캠프 교육부 KIAT AI 공고 운영 2026-12-31 2027-01-01",
+      "query": "국립한국교통대학교 첨단산업 인재양성 부트캠프 AI 2026-12-31~2027-01-01",
       "status": "searched",
-      "result": "기준기간 내 신규 공고·운영 변경 미확인"
+      "result": "기준기간 내 사업단 신규 공개 공지·운영 변경 미확인"
     },
     {
       "scope": "national_policy",
-      "query": "AI 인재양성 대학 기업 공동교육 RISE 현장실습 인턴십 전국 2026-12-31 2027-01-01",
+      "query": "AI 인재양성 대학 기업 공동교육 RISE 현장실습 인턴십 전국 2026-12-31~2027-01-01",
       "status": "searched",
       "result": "기준기간 내 신규 적격 전국 정책자료 미확인"
     },
     {
       "scope": "regional",
-      "query": "충북 충주 AI 제조AX 로봇 모빌리티 인재양성 산학협력 2026-12-31 2027-01-01",
+      "query": "충북 충주 AI 제조AX 로봇 모빌리티 인재양성 산학협력 2026-12-31~2027-01-01",
       "status": "searched",
       "result": "기준기간 내 신규 적격 지역자료 미확인; 산업통상부 M.AX 보도자료는 공개시각 불명확으로 보류"
     },
@@ -41,7 +41,7 @@
       "scope": "universities",
       "query": "AI university industry partnership internship field training RISE Korea December 31 2026",
       "status": "searched",
-      "result": "기준기간 내 신규 적격 대학 공고를 확정하지 못함"
+      "result": "경북대 공식 페이지에서 진행 중 동계 첨단분야 인턴십 운영현황 첫 수집; 전남대 기존 모집은 종료되어 신규 이슈 미생성"
     },
     {
       "scope": "domestic_jobs",
@@ -53,7 +53,7 @@
       "scope": "overseas_policy_industry",
       "query": "EU OECD AI skills industry university collaboration workforce manufacturing policy December 2026 official",
       "status": "searched",
-      "result": "OECD·EU·영국 공식자료를 확인했으나 기준기간 내 신규 발표로 확정할 자료 미확인"
+      "result": "OECD·EU·영국 공식자료 확인; 기준기간 내 신규 발표 미확인"
     },
     {
       "scope": "cross_domain",
@@ -63,6 +63,8 @@
     }
   ],
   "checked_official_sites": [
+    "국립한국교통대학교 관련 검색: https://www.ut.ac.kr/",
+    "경북대학교 AI부트캠프 공식 운영 페이지: https://aibootcamp.knu.ac.kr/activities/internship/",
     "로보티즈 공식 채용 원문: https://robotisrecruiter.ninehire.site/job_posting/3OSdPTXu?lang=en",
     "산업통상부 공식 보도자료: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172605/view?mno=&pageIndex=1",
     "OECD AI·양자 산학협력 정책브리프: https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html",
@@ -85,15 +87,16 @@
   "previous_success_run_id": "20261231T080408+0900",
   "coverage_gaps": [
     "대상 ChatGPT Page 및 Agent Instructions 접근 실패로 Page 중복 확인·누적·저장 후 재조회 미수행",
-    "충북·충주 및 전국 대학 공동교육·RISE 분야에서 기준기간 내 신규 적격 원문 미확인",
+    "충북·충주 분야에서 기준기간 내 신규 적격 지역 원문 미확인",
     "해외 AI 정책·산업·대학-기업 협력 분야에서 기준기간 내 신규 발표 미확인",
     "산업통상부 M.AX 보도자료의 공개시각을 확인하지 못해 다음 회차 재확인 필요"
   ],
   "issue_ids": {
-    "NEWS-20270101-001": "new"
+    "NEWS-20270101-001": "new",
+    "NEWS-20270101-002": "new"
   },
   "counts": {
-    "collected_new": 1,
+    "collected_new": 2,
     "event_new_24h": 0,
     "substantive_updates": 0,
     "unchanged_rechecks": 0,
@@ -103,6 +106,7 @@
   "report_path": "reports/2027/01/2027-01-01.md",
   "changed_paths": [
     "records/2027/NEWS-20270101-001.json",
+    "records/2027/NEWS-20270101-002.json",
     "reports/2027/01/2027-01-01.md",
     "indexes/2027-01.md",
     "manifests/2027/01/20270101T075803+0900.json"

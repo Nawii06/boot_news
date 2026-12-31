@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "issue_id": "NEWS-20270101-001",
+  "title": "로보티즈 제조·물류 롱호리즌 행동제어 엔지니어 채용",
+  "category": "industry",
+  "priority": "B",
+  "priority_reason": "로보티즈 공식 채용 원문에서 제조·물류 로봇의 장기 작업계획·스킬 실행·실패 복구·실물 시스템 연동 직무와 요구역량을 확인할 수 있어 로봇·제조AI 교육 및 프로젝트 설계 참고 가치가 있음. 게시일 미표시의 진행 중 공고 첫 수집임.",
+  "first_seen_at": "2027-01-01T07:58:03+09:00",
+  "last_verified_at": "2027-01-01T07:58:03+09:00",
+  "published_date": null,
+  "modified_date": null,
+  "event_date": null,
+  "effective_date": null,
+  "freshness": "ongoing_notice",
+  "change_status": "new",
+  "organizations": [
+    "로보티즈"
+  ],
+  "regions": [
+    "대한민국",
+    "서울 강서구"
+  ],
+  "sectors": [
+    "제조AI",
+    "Physical AI",
+    "로봇",
+    "제조·물류 자동화",
+    "행동계획·제어"
+  ],
+  "keywords": [
+    "롱호리즌 행동제어",
+    "작업계획",
+    "계층적 정책",
+    "스킬 선택",
+    "행동 트리",
+    "상태 머신",
+    "실행 복구",
+    "재계획",
+    "Python",
+    "C++",
+    "ROS 2",
+    "설비 인터페이스",
+    "안전 인터록"
+  ],
+  "program_year": null,
+  "notice_number": null,
+  "verification_level": "official",
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "text": "로보티즈 공식 채용 페이지는 제조·물류 작업의 장기 계획, 스킬 선택·실행·복구를 담당하는 제조물류 행동제어 롱호리즌 엔지니어를 모집 중이며, 채용 기간은 채용 시 마감으로 표시한다. 게시일은 페이지에 표시되지 않는다.",
+      "source_urls": [
+        "https://robotisrecruiter.ninehire.site/job_posting/3OSdPTXu?lang=en"
+      ],
+      "evidence_locator": "공고 상단 모집 개요 및 채용절차",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F2",
+      "text": "담당업무는 작업 목표의 단계·스킬 표현, 계층적 정책과 학습 기반 스킬 선택, 행동 트리·상태 머신과 학습모델 연결, 상태 추적, 재관측·재시도·재계획·사람 개입 선택, 매니퓰레이션 및 설비 인터페이스 연동을 포함한다.",
+      "source_urls": [
+        "https://robotisrecruiter.ninehire.site/job_posting/3OSdPTXu?lang=en"
+      ],
+      "evidence_locator": "담당업무 항목",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F3",
+      "text": "지원자격은 관련 분야 학사 이상 또는 이에 준하는 역량, Python 또는 C++ 기반 작업계획·의사결정·실행 시스템 구현, 실제 로봇·설비 연동, 학습 기반 모델 수정 및 반복 평가·복구 검증 경험을 제시한다. ROS 2·로봇 SDK·설비 통신 인터페이스 경험은 우대사항이다.",
+      "source_urls": [
+        "https://robotisrecruiter.ninehire.site/job_posting/3OSdPTXu?lang=en"
+      ],
+      "evidence_locator": "지원자격 및 우대사항",
+      "claim_type": "confirmed_fact"
+    },
+    {
+      "fact_id": "F4",
+      "text": "공고는 정규직(수습계약 3개월), 서울 강서구 근무, 주 5일 근무로 표시하며 이력서와 포트폴리오를 자사 홈페이지로 접수하도록 안내한다. 급여는 면접 후 결정으로 표시되어 있다.",
+      "source_urls": [
+        "https://robotisrecruiter.ninehire.site/job_posting/3OSdPTXu?lang=en"
+      ],
+      "evidence_locator": "근무조건 및 채용절차",
+      "claim_type": "confirmed_fact"
+    }
+  ],
+  "sources": [
+    {
+      "title": "[로보티즈AI] 제조현장 롱호리즌 행동계획, 제어 엔지니어 모집",
+      "publisher": "로보티즈",
+      "source_type": "official_company_job_posting",
+      "url": "https://robotisrecruiter.ninehire.site/job_posting/3OSdPTXu?lang=en",
+      "normalized_url": "https://robotisrecruiter.ninehire.site/job_posting/3OSdPTXu?lang=en",
+      "published_date": null,
+      "accessed_at": "2027-01-01T07:58:03+09:00",
+      "verification_scope": "모집분야·담당업무·지원자격·우대사항·근무조건·접수방법·마감상태 확인",
+      "evidence_locator": "공고 본문 전체"
+    }
+  ],
+  "notice": {
+    "eligibility": "로봇·AI·컴퓨터·전자·제어·기계 등 관련 분야 학사 이상 또는 이에 준하는 역량. Python 또는 C++ 기반 실제 로봇·설비 연동 경험 등 상세요건은 공식 공고 참조.",
+    "support": "정규직(수습계약 3개월) 제조·물류 행동제어 롱호리즌 엔지니어 채용",
+    "deadline": "채용 시 마감",
+    "application_url": "https://robotisrecruiter.ninehire.site/job_posting/3OSdPTXu?lang=en",
+    "current_status": "2027-01-01 조회 시 공식 채용 페이지에 Open until filled로 표시",
+    "university_eligibility_verified": false
+  },
+  "analysis": {
+    "relevance": "제조·물류 로봇의 장기 작업계획, 상태 추적, 스킬 실행, 실패 복구 및 설비 연동 역량을 구체적으로 확인할 수 있는 기업 채용 사례",
+    "interpretations": [
+      "제조 로봇의 AI 직무는 단일 모델 추론보다 작업 목표 분해·정책 선택·실행 제어·복구·설비 인터페이스를 통합하는 시스템 역량을 요구한다.",
+      "해당 공고는 실제 시스템 구현과 검증 경험을 요구하는 기업 채용 사례이며, 사업단 학생의 취업자격이나 산업 전체의 채용 추세로 일반화할 수 없다."
+    ],
+    "proposed_action": "로봇·모빌리티 프로젝트의 평가요소에 작업계획·상태전이·재시도 및 재계획·설비 인터페이스·안전 인터록·단계별 성공률과 복구 로그를 포함할 수 있는지 검토한다.",
+    "prerequisites": [
+      "학생 선수역량에 맞춘 작업계획·제어 과제 난이도 조정",
+      "로봇 플랫폼·ROS 2·SDK·설비 인터페이스 실습환경 확인",
+      "교원 전문성 및 산업체 멘토 참여 가능성 확인",
+      "실물 로봇 운용 안전·설비 인터록·데이터 보안·지식재산권 조건 확인",
+      "장비·SW·실습 운영비의 사업비 적격성 확인"
+    ],
+    "limitations": [
+      "공고 게시일·수정일 미표시",
+      "채용 인원·급여 미확인(급여는 면접 후 결정으로만 표시)",
+      "학부생·인턴 전용 채용이 아님",
+      "공고 상태는 조회시점 기준이며 변경될 수 있음"
+    ]
+  },
+  "development": {
+    "use_cases": [
+      "교육과정",
+      "산학프로젝트",
+      "기업수요조사",
+      "취업연계"
+    ],
+    "transferable_mechanism": "제조·물류 작업의 목표와 제약을 단계별 스킬로 분해하고, 관측 상태와 실행 이력에 따라 행동을 선택·검증·복구하는 시스템 개발 과정을 프로젝트형 교육으로 전환",
+    "evidence_fact_ids": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "candidate_partners": [],
+    "resource_requirements": [
+      "Python 또는 C++ 개발환경",
+      "로봇 플랫폼·로봇 SDK·ROS 2",
+      "설비 인터페이스 및 안전 인터록 실습환경",
+      "작업 로그·성공률·실패율·복구율 평가체계"
+    ],
+    "eligibility_checks": [
+      "학생 선수역량 및 교육 난이도",
+      "교원·산업체 멘토 확보 가능성",
+      "장비·SW 비용 및 사업비 집행 적격성",
+      "실물 로봇 안전·데이터 보안·IP 조건"
+    ],
+    "evidence_gaps": [
+      "공고 게시일·수정일·채용 인원 미확인",
+      "학생 인턴십·현장실습 연계 여부 미확인"
+    ],
+    "maturity": "evidence_only"
+  },
+  "related_issue_ids": [
+    "NEWS-20261219-003"
+  ],
+  "report_paths": [
+    "reports/2027/01/2027-01-01.md"
+  ],
+  "changes": [
+    {
+      "changed_at": "2027-01-01T07:58:03+09:00",
+      "run_id": "20270101T075803+0900",
+      "field": "record",
+      "before": null,
+      "after": "신규 등록",
+      "reason": "기존 로보티즈 상황인식 공고와 URL·직무가 다른 별도 행동제어 공고의 공식 원문을 확인",
+      "source_urls": [
+        "https://robotisrecruiter.ninehire.site/job_posting/3OSdPTXu?lang=en"
+      ]
+    }
+  ]
+}

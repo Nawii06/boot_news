@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20270101T075803+0900",
+  "scheduled_at": "2027-01-01T08:00:00+09:00",
+  "cutoff_at": "2027-01-01T08:00:00+09:00",
+  "started_at": "2027-01-01T07:58:03+09:00",
+  "collection_completed_at": "2027-01-01T07:58:03+09:00",
+  "search_window": {
+    "start": "2026-12-31T08:00:00+09:00",
+    "end": "2027-01-01T08:00:00+09:00",
+    "timezone": "Asia/Seoul"
+  },
+  "supplement_windows": [
+    {
+      "start": "2026-12-25T08:00:00+09:00",
+      "end": "2027-01-01T08:00:00+09:00",
+      "reason": "진행 중 공식 채용공고의 현재 상태 및 관련 직무 중복 여부 확인"
+    }
+  ],
+  "search_status": "completed_with_access_gaps",
+  "queries": [
+    {
+      "scope": "direct_bootcamp",
+      "query": "첨단산업 인재양성 부트캠프 교육부 KIAT AI 공고 운영 2026-12-31 2027-01-01",
+      "status": "searched",
+      "result": "기준기간 내 신규 공고·운영 변경 미확인"
+    },
+    {
+      "scope": "national_policy",
+      "query": "AI 인재양성 대학 기업 공동교육 RISE 현장실습 인턴십 전국 2026-12-31 2027-01-01",
+      "status": "searched",
+      "result": "기준기간 내 신규 적격 전국 정책자료 미확인"
+    },
+    {
+      "scope": "regional",
+      "query": "충북 충주 AI 제조AX 로봇 모빌리티 인재양성 산학협력 2026-12-31 2027-01-01",
+      "status": "searched",
+      "result": "기준기간 내 신규 적격 지역자료 미확인; 산업통상부 M.AX 보도자료는 공개시각 불명확으로 보류"
+    },
+    {
+      "scope": "universities",
+      "query": "AI university industry partnership internship field training RISE Korea December 31 2026",
+      "status": "searched",
+      "result": "기준기간 내 신규 적격 대학 공고를 확정하지 못함"
+    },
+    {
+      "scope": "domestic_jobs",
+      "query": "AI engineer manufacturing robotics physical AI long horizon planning Korea official careers 2026-12-31",
+      "status": "searched",
+      "result": "로보티즈 공식 채용 원문에서 제조·물류 롱호리즌 행동제어 직무 확인; 진행 중 공고로 첫 수집"
+    },
+    {
+      "scope": "overseas_policy_industry",
+      "query": "EU OECD AI skills industry university collaboration workforce manufacturing policy December 2026 official",
+      "status": "searched",
+      "result": "OECD·EU·영국 공식자료를 확인했으나 기준기간 내 신규 발표로 확정할 자료 미확인"
+    },
+    {
+      "scope": "cross_domain",
+      "query": "manufacturing AI robotics railway aviation autonomous mobility infrastructure workforce skills official December 2026",
+      "status": "searched",
+      "result": "기준기간 내 신규 적격 자료 미확인"
+    }
+  ],
+  "checked_official_sites": [
+    "로보티즈 공식 채용 원문: https://robotisrecruiter.ninehire.site/job_posting/3OSdPTXu?lang=en",
+    "산업통상부 공식 보도자료: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172605/view?mno=&pageIndex=1",
+    "OECD AI·양자 산학협력 정책브리프: https://www.oecd.org/en/publications/building-ai-and-quantum-skills-and-expertise-through-academia-industry-collaboration_70697aa0-en.html",
+    "UK Advanced Manufacturing Jobs Plan: https://www.gov.uk/government/publications/advanced-manufacturing-jobs-plan",
+    "European Commission AI talent, skills and literacy: https://digital-strategy.ec.europa.eu/en/policies/ai-talent-skills-and-literacy"
+  ],
+  "verification_failures": [
+    {
+      "source": "대상 ChatGPT Page 및 Agent Instructions",
+      "url": "https://chatgpt.com/space/page_669cf84246d08191b51809ad1351969c",
+      "reason": "Page fetch가 비대화형 실행에서 User input required 오류로 종료되어 Page 본문·Agent Instructions·인접 블록 ID·base_sequence 확인 불가; Page 삽입 및 재조회 미실행"
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172605/view?mno=&pageIndex=1",
+      "reason": "2026-12-30 등록, 보도시점은 2026-12-31 조간으로 표시되나 기준시각 08:00 이전 공개 여부를 판별할 정확한 공개시각이 확인되지 않아 신규 이슈 확정 보류"
+    }
+  ],
+  "previous_success_run_id": "20261231T080408+0900",
+  "coverage_gaps": [
+    "대상 ChatGPT Page 및 Agent Instructions 접근 실패로 Page 중복 확인·누적·저장 후 재조회 미수행",
+    "충북·충주 및 전국 대학 공동교육·RISE 분야에서 기준기간 내 신규 적격 원문 미확인",
+    "해외 AI 정책·산업·대학-기업 협력 분야에서 기준기간 내 신규 발표 미확인",
+    "산업통상부 M.AX 보도자료의 공개시각을 확인하지 못해 다음 회차 재확인 필요"
+  ],
+  "issue_ids": {
+    "NEWS-20270101-001": "new"
+  },
+  "counts": {
+    "collected_new": 1,
+    "event_new_24h": 0,
+    "substantive_updates": 0,
+    "unchanged_rechecks": 0,
+    "excluded": 1,
+    "unprocessed": 1
+  },
+  "report_path": "reports/2027/01/2027-01-01.md",
+  "changed_paths": [
+    "records/2027/NEWS-20270101-001.json",
+    "reports/2027/01/2027-01-01.md",
+    "indexes/2027-01.md",
+    "manifests/2027/01/20270101T075803+0900.json"
+  ],
+  "archive_intent": "prepared"
+}

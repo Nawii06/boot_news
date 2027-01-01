@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20270102T080411+0900",
+  "scheduled_at": "2027-01-02T08:00:00+09:00",
+  "cutoff_at": "2027-01-02T08:00:00+09:00",
+  "started_at": "2027-01-02T08:04:11+09:00",
+  "collection_completed_at": "2027-01-02T08:04:11+09:00",
+  "search_window": {
+    "start": "2027-01-01T08:00:00+09:00",
+    "end": "2027-01-02T08:00:00+09:00",
+    "timezone": "Asia/Seoul"
+  },
+  "supplement_windows": [
+    {
+      "start": "2026-12-25T08:00:00+09:00",
+      "end": "2027-01-02T08:00:00+09:00",
+      "reason": "기존 진행 중 공고와 공식 채용 상태 및 중복 확인"
+    }
+  ],
+  "search_status": "completed_with_access_gaps",
+  "queries": [
+    {
+      "scope": "direct_bootcamp",
+      "query": "첨단산업 인재양성 부트캠프 AI 교육부 KIAT 2027 1월 1~2일",
+      "status": "searched",
+      "result": "기준기간 내 신규 공고 미확인; 기존 NEWS-20261209-001 관련 KIAT 공고 2건의 접수기간 재확인"
+    },
+    {
+      "scope": "national_policy",
+      "query": "AI 부트캠프 대학 산학협력 현장실습 인턴십 RISE 전국 2027년 1월",
+      "status": "searched",
+      "result": "기준기간 내 신규 적격 전국 정책자료 원문 미확인"
+    },
+    {
+      "scope": "regional",
+      "query": "충북 충주 AI 제조AX 로봇 모빌리티 정책 인재양성 2027년 1월",
+      "status": "searched",
+      "result": "기준기간 내 신규 적격 지역자료 미확인"
+    },
+    {
+      "scope": "universities",
+      "query": "AI university industry partnership internship field training RISE Korea January 2027",
+      "status": "searched",
+      "result": "기준기간 내 신규 타 대학 공식 프로그램 원문 미확인"
+    },
+    {
+      "scope": "domestic_jobs",
+      "query": "Korea AI hiring job posting robotics autonomous driving manufacturing AI January 2027 official careers",
+      "status": "searched",
+      "result": "기준기간 내 신규 공개일을 확인할 수 있는 적격 공식 채용 원문 미확정; 기존 공고 재분류 안함"
+    },
+    {
+      "scope": "overseas_policy_industry",
+      "query": "EU OECD AI skills workforce policy university industry partnership 2027 January official",
+      "status": "searched",
+      "result": "EU 공식 AI 인재·역량 정책 안내 확인; 기준기간 내 신규 발표 미확인"
+    },
+    {
+      "scope": "cross_domain",
+      "query": "AI manufacturing robotics railway aviation autonomous mobility workforce skills university industry 2027 official",
+      "status": "searched",
+      "result": "기준기간 내 신규 적격 자료 미확인"
+    }
+  ],
+  "checked_official_sites": [
+    "KIAT 2027 첨단인재형·실전인재형 공고 https://www.kiat.or.kr/front/board/boardContentsView.do?MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&contents_id=34c3493b0fcd4d6c8a796b022951795e",
+    "KIAT 2027 문제해결형 공고 https://www.kiat.or.kr/front/board/boardContentsView.do?MenuId=b159c9dac684471b87256f1e25404f5e&board_id=90&contents_id=d7056d94135f46d6b10ce798d34e256f&mode=W",
+    "European Commission AI talent, skills and literacy https://digital-strategy.ec.europa.eu/en/policies/ai-talent-skills-and-literacy",
+    "GitHub repository Nawii06/boot_news default branch main, tree and existing January index/report/manifest"
+  ],
+  "verification_failures": [
+    {
+      "source": "대상 ChatGPT Page 및 Agent Instructions",
+      "url": "https://chatgpt.com/space/page_669cf84246d08191b51809ad1351969c",
+      "reason": "Notion fetch가 비대화형 실행에서 User input required 오류 반환; Page 본문·Agent Instructions·인접 블록 ID·base_sequence·중복 여부 확인 불가. Page 쓰기 및 재조회 미실행"
+    }
+  ],
+  "excluded_candidates": [],
+  "previous_success_run_id": "20270101T075803+0900",
+  "coverage_gaps": [
+    "Page 누적 및 저장 후 재조회 불가: Notion fetch 접근 오류",
+    "충북·충주 분야 기준기간 내 신규 적격 원문 미확인",
+    "국내 기업·공공기관 신규 채용은 기준기간 내 게시일을 검증할 수 있는 적격 공식 원문 미확인",
+    "해외 AI 정책·산업·대학-기업 연계 분야 기준기간 내 신규 발표 미확인"
+  ],
+  "issue_ids": {
+    "NEWS-20261209-001": "unchanged"
+  },
+  "counts": {
+    "collected_new": 0,
+    "event_new_24h": 0,
+    "substantive_updates": 0,
+    "unchanged_rechecks": 1,
+    "excluded": 0,
+    "unprocessed": 0
+  },
+  "report_path": "reports/2027/01/2027-01-02.md",
+  "changed_paths": [
+    "reports/2027/01/2027-01-02.md",
+    "indexes/2027-01.md",
+    "manifests/2027/01/20270102T080411+0900.json"
+  ],
+  "archive_intent": "prepared"
+}
